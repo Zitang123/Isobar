@@ -1,8 +1,8 @@
 # Phase 0 — Feasibility
-Date: 29 November 2026. Status: **conditional go** for blueprint; not yet a qualified training dataset.
+Date: 29 November 2026. Status: **Phase 0 feasibility complete; conditional go for blueprint.** A production-quality training/backtest dataset is not yet qualified, and qualification is a hard Phase 2 prerequisite.
 
 ## Scope and market mechanism
-GB half-hourly settlement is single-price: the published SBP equals SSP. A shortfall is a signed imbalance, not necessarily an always-positive penalty (negative prices exist). For settlement period t, let C be contracted MWh, G realised MWh, K known or illustrative contract price GBP/MWh, and P realised imbalance GBP/MWh. Ignoring fees, costs and contractual detail, revenue is R = K*C + P*(G-C). For a constant 75 MW commitment and 50 MW delivery over one half-hour, C=37.5 MWh, G=25 MWh; the shortfall is 12.5 MWh. At P=£200/MWh, imbalance cashflow is -£2,500. This is not net revenue or profit. Model a hypothetical 100 MW wind portfolio based on capacity-normalised national metered wind, not a real site; match forecast and outturn population before scaling. Retain negative prices and enforce 0 <= G <= physical capacity (investigate any breaches rather than silently clip data).
+GB half-hourly settlement is single-price: the published SBP equals SSP. A shortfall is a signed imbalance, not necessarily an always-positive penalty (negative prices exist). For settlement period t, let C be contracted MWh, G realised MWh, K known or illustrative contract price GBP/MWh, and P realised imbalance GBP/MWh. Ignoring fees, costs and contractual detail, revenue is R = K*C + P*(G-C). For a constant 75 MW commitment and 50 MW delivery over one half-hour, C=37.5 MWh, G=25 MWh; the shortfall is 12.5 MWh. At P=£200/MWh, imbalance cashflow is -£2,500. This is not net revenue or profit. Model a hypothetical 100 MW wind portfolio based on capacity-normalised national metered wind, not a real site; match forecast and outturn population before scaling. Retain negative prices and enforce 0 <= G <= physical capacity in MW × 0.5 hours (MWh) (investigate any breaches rather than silently clip data).
 
 Proposed first decision: choose a next-day half-hourly contracted profile (or a scalar hedge fraction of expected generation) at a fixed D-1 cutoff after verified forecast availability. Fix an illustrative contract price as a clearly labelled assumption unless a genuine as-of executable price source is validated. Market Index Data is a short-term wholesale reference, not necessarily a known day-ahead contract quote. No live trading or claims about actual achievable returns.
 
@@ -38,7 +38,7 @@ Elexon public API documentation says no API key required ([developer portal](htt
 1. Acquire bounded date samples including DST transitions and difficult prices; validate then expand to candidate 2024-2026 common period (actual range determined by evidence).
 2. Audit coverage, uniqueness, missingness, revisions, timezone, local settlement identifiers (46/48/50 periods), actual/forecast population, physical bounds and issue/availability timestamps. Create a frozen split manifest before fitting.
 3. Explicitly verify as-of cutoff or exclude uncertain features. No random train/test split.
-4. Qualify the hypothetical price contract assumptions and financial calculations, including negative prices and no-cost perfect delivery.
+4. Qualify the hypothetical price contract assumptions and financial calculations, including negative prices and zero imbalance cashflow under perfect delivery.
 5. Use conventional baselines first; neural benefit is a hypothesis, not an acceptance criterion.
 
 ## Verdict
