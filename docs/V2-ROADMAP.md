@@ -1,7 +1,7 @@
 # ISOBAR V2 — final development and qualification programme
 **Planning decision: 30 November 2026 | Target: 5–31 January 2027 | Programme owner: CTO / CEO approval at gates**
 
-This is the January programme after the six-day December V1 research sprint, not December's Phase 2. Target a finished, independently reproducible, professionally presented risk analytics research platform, with evidence of readiness for a commercial pilot if obtainable. No compulsory V3. No claim of perfection, validated trading performance, or production-grade suitability merely because a deadline has passed. Commercial validation depends on representative contracts, data, operating conditions and actual user feedback; if unavailable, ship a clearly scoped research-grade release and record the specific unmet commercial gate. Preserve V1 and its results before upgrading.
+This is the January programme after the six-day December V1 research sprint, not December's Phase 2. Target a finished, independently reproducible, professionally presented risk analytics research platform, with evidence of readiness for a commercial pilot if obtainable. V2 is the final research version; no V3. No claim of perfection, validated trading performance, or production-grade suitability merely because a deadline has passed. Commercial validation depends on representative contracts, data, operating conditions and actual user feedback; if unavailable, ship a clearly scoped research-grade release and record the specific unmet commercial gate. Preserve V1 and its results before upgrading.
 
 ## Programme calendar (London)
 | Dates | Workstream | Exit gate |
@@ -40,6 +40,11 @@ The CTO must define numerical tolerances, data coverage, evaluation sample size,
 1. Complete the listed gates within the agreed V2 scope; any material failure requires a bounded repair or explicitly narrower release. Verify each repair against the frozen protocol and preserve the original result.
 2. Stop feature development at the signed-off freeze; only fix release blockers during qualification. No infinite polishing, no model chasing, and no retuning on final test data.
 3. Archive the final code/data manifests, model cards, research report, open-source attribution, release notes, operating guide and known limitations. Freeze the tested revision and tag only with CEO approval.
-4. After release, ordinary maintenance, data refreshes, identifiable defects and materially changed market rules are maintenance—not a mandatory new research phase. New features require a separately justified CEO decision.
+4. V2 closes the mathematics/quantitative research project. No further development phases are scheduled; only material defects or an explicit new CEO decision justify revisiting it.
 
 **CEO decision on 5 January:** confirm audited V1 baseline; approve V2 frozen scope, budget, acceptance thresholds and release target. The CTO prepares one self-contained engineering brief per workstream, reviewed on evidence before advancing.
+
+## Post-completion CEO reminder — separate commercial venture
+**Trigger:** the actual V2 final release is approved and the research project is declared finished (not a calendar date). In that final handover, explicitly remind Zitang of his intention to investigate and build a separate commercial ISOBAR venture. Do not schedule or start this work now.
+
+The commercial objective is entrepreneurship: a substantial product that solves validated customer problems, acquires paying customers and generates sustainable revenue. V2 research assets are a potential technical foundation, not proof of demand. The next decision is whether to authorise a business discovery programme covering target buyers and workflows, competing products, observable demand, willingness to pay, distribution, unit economics, procurement and market/regulatory constraints, and technical/commercial viability. Only after evidence and CEO approval should a commercial product scope, build plan or outreach begin. This is not V3 of the research project.
