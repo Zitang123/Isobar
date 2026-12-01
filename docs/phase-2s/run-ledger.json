@@ -1,0 +1,118 @@
+{
+  "bulk_requests_sent": 0,
+  "caps": {
+    "bulk_minutes": 90,
+    "fit_minutes": 60,
+    "post_acquisition_hours": 4,
+    "preflight_minutes": 30,
+    "rss_gib_max": 4,
+    "threads_max": 4
+  },
+  "commands": [
+    {
+      "cmd": "PYTHONPATH=src python3 -m isobar.signal_acquire pilot",
+      "errors_record": "transport.json",
+      "result": "one direct GET attempt, DNS error 8; no provider body"
+    },
+    {
+      "cmd": "authorised Safari downloads + private isobar.signal_acquire browser import",
+      "result": "9/9 pilot receipts and hashes, four unconfirmed transfers reissued once"
+    },
+    {
+      "cmd": "PYTHONPATH=src python3 -m isobar.signal_acquire gate",
+      "exit": 0,
+      "result": "BLOCKED, measured pilot valid, projected archive acquisition exceeds 90 minutes"
+    },
+    {
+      "cmd": "PYTHONPATH=src python3 -m isobar.signal_acquire bulk",
+      "exit": 1,
+      "result": "BLOCKED before bulk transport (expected gate rejection)"
+    },
+    {
+      "cmd": "VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=src python3 -m unittest discover -s tests -v",
+      "elapsed_seconds": 8.239,
+      "exit": 0,
+      "new_data_and_transport": 5,
+      "new_model_and_score": 5,
+      "new_permit": 3,
+      "predecessor_v1_0": 32,
+      "predecessor_v1_1": 22,
+      "tests": 67
+    },
+    {
+      "artifact_hashes": 129,
+      "class": "constructed software fixture",
+      "cmd": "VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=src python3 tests/test_signal_models.py --pilot-fixture",
+      "exit": 0,
+      "independent_run_wall_seconds_rounded": 5.242,
+      "lead_run": {
+        "fit_seconds": 0.15312704199459404,
+        "peak_rss_gib": 0.121337890625,
+        "scope": "synthetic_fixture",
+        "validation_calendar_days": 60,
+        "validation_periods": 2880,
+        "wall_seconds": 5.285251458059065
+      },
+      "matching_validation_digest": "07b41b21b5b899e37d1c387e7c292a635055d5f8a5846dd8c2830454ae84a3cf",
+      "periods_by_offset": [
+        1440,
+        1440
+      ]
+    },
+    {
+      "cmd": "PYTHONPATH=src python3 docs/phase-2/verify.py --raw var/raw",
+      "exit": 0,
+      "result": "original 14 attempts, private receipts, feature audit and negative freeze replayed"
+    },
+    {
+      "cmd": "PYTHONPATH=src python3 docs/phase-2r/verify.py --raw var/raw/v1_1/study-20261201",
+      "exit": 0,
+      "result": "35 attempts, negative freeze, 544220 bytes and 15 independent seeded row fingerprints replayed"
+    },
+    {
+      "cmd": "python3 docs/blueprint/checks/check_math.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 docs/blueprint/checks/check_blueprint.py",
+      "exit": 0
+    },
+    {
+      "cmd": "ruff check src/isobar tests",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 -m compileall -q src/isobar tests",
+      "exit": 0
+    },
+    {
+      "cmd": "PYTHONPATH=src python3 docs/phase-2s/verify.py",
+      "exit": 0,
+      "result": "24 commitments, both offsets, 35 windows, throughput and failed freeze independently reproduced"
+    },
+    {
+      "cmd": "PYTHONPATH=src python3 docs/phase-2s/verify.py --private",
+      "exit": 0,
+      "result": "1211740 private bytes, complete selected coordinates and timestamp-derived eligibility replayed"
+    }
+  ],
+  "incremental_gbp": 0,
+  "interpretation": "Actual captures and coordinate evidence are historical. The 168.14 minutes is an extrapolation with 25% headroom. Numerical model tests and positive test signatures used constructed inputs only.",
+  "market_fit_seconds": 0,
+  "numeric_threads_per_process": 1,
+  "numpy": "2.3.4",
+  "paid_api_calls": 0,
+  "private_paths": {
+    "lineage_and_eligibility": "var/catalog/v1_2/study-20261201",
+    "new_snapshot": "var/raw/v1_2/study-20261201",
+    "real_model_projections": [],
+    "unchanged_predecessor": "var/raw/v1_1/study-20261201"
+  },
+  "python": "3.13.2",
+  "real_validation_days": 0,
+  "schema": "isobar.validation-ledger/1.2",
+  "scipy": "1.17.1",
+  "session_date": "2026-12-01",
+  "test_unsealings": 0,
+  "tzdb": "2026f"
+}

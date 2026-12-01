@@ -1,0 +1,21 @@
+{
+  "by_offset_real_metrics": {
+    "0": null,
+    "30": null
+  },
+  "combined_real_metrics": null,
+  "eligible_real_donor_count": null,
+  "observed_real_paths_generated": 0,
+  "projection_sha256": {},
+  "real_calibration_days": 0,
+  "real_fit_days": 0,
+  "real_model_skill": null,
+  "real_test_days_scored": 0,
+  "real_validation_days": 0,
+  "reason": "Transport and coverage gates failed. Offset comparisons, accuracy, pinball, CRPS, coverage, joint dependence and tail estimates unavailable.",
+  "registry": [
+    "windfor_residual",
+    "seasonal"
+  ],
+  "schema": "isobar.models/1.2"
+}

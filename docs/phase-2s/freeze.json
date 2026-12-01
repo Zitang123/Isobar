@@ -1,0 +1,37 @@
+{
+  "boundaries": null,
+  "candidate_sha256": null,
+  "eligible_days": null,
+  "evidence_class": "retrospective_snapshot_experiment",
+  "issues": [
+    "No qualified chronological window"
+  ],
+  "metadata": {
+    "implementer": "ISOBAR lead engineering agent",
+    "protocol_sha256": "c6f3b20e3b5399bafea254ac00db9ec68f3a02e55a4b68b44b8bebc5ce8e977e",
+    "python": "3.13.2",
+    "run_id": "phase2s-hour-start-20261201",
+    "tzdb": "2026f"
+  },
+  "parent_sha256": {
+    "audit_calendar": "ef91a0780bef1eef8aeafe081c0e94fe401782b05405c1eda5fd52d4859d619c",
+    "brief": "22379b0b903588f2b5f9edcebb37ce8bd6f01aa4b7e3160a6545a0ebd8451e98",
+    "dependency_lock": "724fe44086aef7428c5d066409bd2906ed711058ec4d6c554409c971ca25afe4",
+    "exposures": "b3cb68f0f7863748a6b11ff956f56705bf387be5e2d92c5676796dc1f8a44ab3",
+    "features": "3e63103583e25e2ea87ce072c847a4632784cfe6cd969233e50819fad6c177e4",
+    "implementation": "a847a29f2bef1f29afca2699c71c975c1335c4d26525dbd1766b08cc35138d8c",
+    "model_inputs": "ba71f783a359878831dfeab7e66ad80c58390624c397a3b20a5ebfb2ee6f77dc",
+    "raw_manifest": "b08f38adfbf6a7b9bfddb2d4d753fbff685e6fe5a66af3b763f623457cdf202a",
+    "rights": "045f09f1bd7f7c45463ce213d387f7b7591d6f2fb7c2e4fb756dd6c3fbb82b45",
+    "test_access": "66cba8f50b28cb3d76f896af03f0c27a4f052942ad2e3c992993c185c8d60bf1",
+    "transport": "b139e6de56f3c653396a28082e41868c4ac648e4fd8937faee76dbab84161ef5"
+  },
+  "projection_sha256": {},
+  "protocol_sha256": "c6f3b20e3b5399bafea254ac00db9ec68f3a02e55a4b68b44b8bebc5ce8e977e",
+  "schema": "isobar.signal-freeze/1.2",
+  "search_sha256": "948b36bfaaf422aa1f6f3ab5b666c7acd34fff430eb38dab776564da30da03e4",
+  "selected_tier": null,
+  "signed_review": null,
+  "snapshot_utc": "2026-12-01T18:33:33.333827Z",
+  "state": "INCOMPLETE_NO_FIT"
+}

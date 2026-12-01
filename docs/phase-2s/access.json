@@ -1,0 +1,13 @@
+{
+  "check": "Raw pilot reached private storage; automated timestamp/key, source identity, validity, version and price-equality checks emitted metadata and hashes only. The modeller had no historical projections. No holdout was selected.",
+  "new_dates_machine_checked": 7,
+  "new_numerical_outcomes_viewed_by_people_or_modellers": 0,
+  "permit_issued": false,
+  "real_fit_invocations": 0,
+  "real_model_projection_files": 0,
+  "registered_exposure_count": 6,
+  "scope": "v1.2 archived point-signal pilot",
+  "scoring_events": 0,
+  "test_range": null,
+  "test_target_joins": 0
+}

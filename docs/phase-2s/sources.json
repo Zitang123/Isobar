@@ -1,0 +1,378 @@
+{
+  "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026.",
+  "coverage": "Five exposed hard cases including both clock changes plus a seven-day metadata-only pilot. Aggregate market coverage on the 1,047 other mature days is unknown.",
+  "old": [
+    {
+      "body_bytes": 44214,
+      "capture": "browser_download_first_local_observation",
+      "receipt_sha256": "9ad2e6c43adb6d62de44e0464a7315bdfcdea69c2ce01f7e84cdc9b6a4b5a139",
+      "request": {
+        "first": "2024-01-01",
+        "id": "WINDFOR_2024-01-01_2024-01-01",
+        "last": "2024-01-01",
+        "source": "WINDFOR",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2023-12-30T10%3A00%3A00Z&publishDateTimeTo=2023-12-31T10%3A00%3A00Z"
+      },
+      "retrieved_utc": "2026-12-01T17:46:15.881072+00:00",
+      "rows": 392,
+      "sha256": "072fbc9002631e1e589db5ba7d3f8f958f95c39a62a89f6db5a1b607f30c8d80"
+    },
+    {
+      "body_bytes": 8724,
+      "capture": "browser_download",
+      "receipt_sha256": "94ae5fbdc0b1f6c3426b79cfc647cbd02d0cbf6a8ec9f8b57ed58f33362d554a",
+      "request": {
+        "first": "2024-01-01",
+        "id": "FUELHH_2024-01-01_2024-01-01",
+        "last": "2024-01-01",
+        "source": "FUELHH",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2024-01-01&settlementDateTo=2024-01-01&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-01T17:46:28.055104+00:00",
+      "rows": 48,
+      "sha256": "efbcf0babb3ac40abc9d8ed719a9fad5089c65fceb88aa80902e5d6ca608f3fb"
+    },
+    {
+      "body_bytes": 43141,
+      "capture": "browser_download",
+      "receipt_sha256": "5493898e0bb6489d85fb17e4d943d1b5ab4b2e3efd8a360d295f593bb26705a6",
+      "request": {
+        "first": "2024-01-01",
+        "id": "DISEBSP_2024-01-01_2024-01-01",
+        "last": "2024-01-01",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-01"
+      },
+      "retrieved_utc": "2026-12-01T17:44:47.059292+00:00",
+      "rows": 48,
+      "sha256": "3c6a38804c278c180be340b37c6f27024fd123a5d071029ae1ebce674f3ca276"
+    },
+    {
+      "body_bytes": 43018,
+      "capture": "browser_download",
+      "receipt_sha256": "71e1d73501b389a73d0b6b6c9686aefec9c1fffb49d7bf7fe0d204179168fb66",
+      "request": {
+        "first": "2024-03-31",
+        "id": "WINDFOR_2024-03-31_2024-03-31",
+        "last": "2024-03-31",
+        "source": "WINDFOR",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2024-03-29T10%3A00%3A00Z&publishDateTimeTo=2024-03-30T10%3A00%3A00Z"
+      },
+      "retrieved_utc": "2026-12-01T17:46:31.646817+00:00",
+      "rows": 384,
+      "sha256": "39b7922ab79c9818b7bd280d959ad71bc6ba316cb59cc02d9ada281746c53053"
+    },
+    {
+      "body_bytes": 8332,
+      "capture": "browser_download",
+      "receipt_sha256": "09ca85eeaadcbc86fef4d397aa83cf2c6bd6f128e537ac4dda41f54e6728b614",
+      "request": {
+        "first": "2024-03-31",
+        "id": "FUELHH_2024-03-31_2024-03-31",
+        "last": "2024-03-31",
+        "source": "FUELHH",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2024-03-31&settlementDateTo=2024-03-31&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-01T17:46:35.451659+00:00",
+      "rows": 46,
+      "sha256": "613cd836ac0f77765d6a550d2764a095db6632d3c33112e7be483dc12419df76"
+    },
+    {
+      "body_bytes": 41340,
+      "capture": "browser_download",
+      "receipt_sha256": "4c099cbf0520bb9478857816bb717c238f32bbaa259d2e17b7807009934efd0c",
+      "request": {
+        "first": "2024-03-31",
+        "id": "DISEBSP_2024-03-31_2024-03-31",
+        "last": "2024-03-31",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-03-31"
+      },
+      "retrieved_utc": "2026-12-01T17:44:53.251052+00:00",
+      "rows": 46,
+      "sha256": "4045783ec3b458efe81c3add4f58eae3b3290502c3141768af3547c33b0875e5"
+    },
+    {
+      "body_bytes": 66386,
+      "capture": "browser_download",
+      "receipt_sha256": "81e840f96d602fe9d818d2a5ab5e90c33930d74f922ab38a877de4038cb105a4",
+      "request": {
+        "first": "2024-10-27",
+        "id": "WINDFOR_2024-10-27_2024-10-27",
+        "last": "2024-10-27",
+        "source": "WINDFOR",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2024-10-25T09%3A00%3A00Z&publishDateTimeTo=2024-10-26T09%3A00%3A00Z"
+      },
+      "retrieved_utc": "2026-12-01T17:46:39.029407+00:00",
+      "rows": 592,
+      "sha256": "6b75963550780e8e12139092bc99211dfcc804490b1456f6ebba42516f9c1ffe"
+    },
+    {
+      "body_bytes": 9062,
+      "capture": "browser_download",
+      "receipt_sha256": "51b297523729b2105b3e5ef5db596cb7efbe5a0f5eac5a812b19a52e62f63201",
+      "request": {
+        "first": "2024-10-27",
+        "id": "FUELHH_2024-10-27_2024-10-27",
+        "last": "2024-10-27",
+        "source": "FUELHH",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2024-10-27&settlementDateTo=2024-10-27&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-01T17:44:57.438692+00:00",
+      "rows": 50,
+      "sha256": "19df4217a3e737db8cb5cdaeaed9fd8bd3bc392ca03779c754ea7632b9d8a818"
+    },
+    {
+      "body_bytes": 44748,
+      "capture": "browser_download",
+      "receipt_sha256": "861e955a2114c0ba29964c3a03de82c39a3a285e38ec301c541b713c992b5058",
+      "request": {
+        "first": "2024-10-27",
+        "id": "DISEBSP_2024-10-27_2024-10-27",
+        "last": "2024-10-27",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-10-27"
+      },
+      "retrieved_utc": "2026-12-01T17:46:42.773443+00:00",
+      "rows": 50,
+      "sha256": "d37f6c0c670c05f92f8b05f8e02b2bf373db4dad6beffdb6840f6a97fe387381"
+    },
+    {
+      "body_bytes": 65691,
+      "capture": "browser_download",
+      "receipt_sha256": "7854def0e9edc8ce02f9dc1b6bb9e9ea1349cb12ff648179333943f9c4ad6bb9",
+      "request": {
+        "first": "2025-01-15",
+        "id": "WINDFOR_2025-01-15_2025-01-15",
+        "last": "2025-01-15",
+        "source": "WINDFOR",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2025-01-13T10%3A00%3A00Z&publishDateTimeTo=2025-01-14T10%3A00%3A00Z"
+      },
+      "retrieved_utc": "2026-12-01T17:45:01.640251+00:00",
+      "rows": 584,
+      "sha256": "b3524178de6fdbec650ca94592f0f4ea69b5f5c47d4e6f44e93517428e2b7f4a"
+    },
+    {
+      "body_bytes": 8689,
+      "capture": "browser_download",
+      "receipt_sha256": "39c335b36a3481a15e671e26942cb98a201cfa21ef9e440f5c97915f68663d6b",
+      "request": {
+        "first": "2025-01-15",
+        "id": "FUELHH_2025-01-15_2025-01-15",
+        "last": "2025-01-15",
+        "source": "FUELHH",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2025-01-15&settlementDateTo=2025-01-15&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-01T17:46:45.850738+00:00",
+      "rows": 48,
+      "sha256": "7455f244a36416b99ce943899b402df1e6e58d6afa6e07958fb70fb3d55ae61e"
+    },
+    {
+      "body_bytes": 43409,
+      "capture": "browser_download",
+      "receipt_sha256": "1e77e998512b34e2b4df0f6b9a86fc7074f8c2f3b8d1db4e375cc1e34cc9ed7f",
+      "request": {
+        "first": "2025-01-15",
+        "id": "DISEBSP_2025-01-15_2025-01-15",
+        "last": "2025-01-15",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2025-01-15"
+      },
+      "retrieved_utc": "2026-12-01T17:45:05.385646+00:00",
+      "rows": 48,
+      "sha256": "45a880fde31cf641952b5686cf5c033f2ea76a9be3d656fdb33646948557f2c9"
+    },
+    {
+      "body_bytes": 65765,
+      "capture": "browser_download",
+      "receipt_sha256": "fa79dca0de6119652175c721d561299446e3e9a7ed87f4b9e0926c9a282e816e",
+      "request": {
+        "first": "2026-11-24",
+        "id": "WINDFOR_2026-11-24_2026-11-24",
+        "last": "2026-11-24",
+        "source": "WINDFOR",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2026-11-22T10%3A00%3A00Z&publishDateTimeTo=2026-11-23T10%3A00%3A00Z"
+      },
+      "retrieved_utc": "2026-12-01T17:46:49.279189+00:00",
+      "rows": 584,
+      "sha256": "d41e4f630aa341388b685000b1e3f896c1138e21561951853e49f0dc975d3b7f"
+    },
+    {
+      "body_bytes": 8737,
+      "capture": "browser_download",
+      "receipt_sha256": "6759b9b8dac2ce441037c3fa1ef55b5973f7c39a26573fb8b4da997dd3e1dca6",
+      "request": {
+        "first": "2026-11-24",
+        "id": "FUELHH_2026-11-24_2026-11-24",
+        "last": "2026-11-24",
+        "source": "FUELHH",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2026-11-24&settlementDateTo=2026-11-24&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-01T17:45:09.610761+00:00",
+      "rows": 48,
+      "sha256": "c7d5077ac9b784d5ea3fd610bdc341477e93199cc0e1b5c1861cd705a2c244ff"
+    },
+    {
+      "body_bytes": 42964,
+      "capture": "browser_download",
+      "receipt_sha256": "772fb11826035607dd48226993701000e81f2b1cf6e0bd6404c2a5fe74ecdd18",
+      "request": {
+        "first": "2026-11-24",
+        "id": "DISEBSP_2026-11-24_2026-11-24",
+        "last": "2026-11-24",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2026-11-24"
+      },
+      "retrieved_utc": "2026-12-01T17:46:52.352286+00:00",
+      "rows": 48,
+      "sha256": "cd5358874996ff5e6da559e70fcb9a44132434dfbef1176879a20c50abe65110"
+    }
+  ],
+  "pilot": [
+    {
+      "body_bytes": 307597,
+      "capture": "browser_download",
+      "receipt_sha256": "18fefae57c6337dc29f7ccfbb51e70735b34859f92dc58458de8e769a41207b4",
+      "request": {
+        "first": "2024-01-08",
+        "id": "WINDFOR_2024-01-08_2024-01-14",
+        "last": "2024-01-14",
+        "source": "WINDFOR",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2024-01-06T10%3A00%3A00Z&publishDateTimeTo=2024-01-13T10%3A00%3A00Z"
+      },
+      "retrieved_utc": "2026-12-01T18:32:56.300506+00:00",
+      "rows": 2744,
+      "sha256": "6294322ce0a3c4f687b094890f6093e9e7fb5170c9122e0dd5ca959f10835495"
+    },
+    {
+      "body_bytes": 60861,
+      "capture": "browser_download",
+      "receipt_sha256": "16fd5d6d6290aaf5bd2460217b94f66ff28560724ef7ad9eae2dba345b673a4b",
+      "request": {
+        "first": "2024-01-08",
+        "id": "FUELHH_2024-01-08_2024-01-14",
+        "last": "2024-01-14",
+        "source": "FUELHH",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2024-01-08&settlementDateTo=2024-01-14&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-01T18:33:23.126532+00:00",
+      "rows": 336,
+      "sha256": "6639abf6da5ec6c91332668dc907737045e1c4be43c68e2f22c427f9be6e13a1"
+    },
+    {
+      "body_bytes": 42712,
+      "capture": "browser_download",
+      "receipt_sha256": "0d2e805b6ef64c7052ad5b9b48aa2e90025834a09e2ae7c125729efb62fd0a42",
+      "request": {
+        "first": "2024-01-08",
+        "id": "DISEBSP_2024-01-08_2024-01-08",
+        "last": "2024-01-08",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-08"
+      },
+      "retrieved_utc": "2026-12-01T18:32:59.372481+00:00",
+      "rows": 48,
+      "sha256": "a29efb8da7a341740d66fd4a73732bb5e802416d7e808ed7f20fe89711c8c412"
+    },
+    {
+      "body_bytes": 42973,
+      "capture": "browser_download",
+      "receipt_sha256": "e6e93e91aa27af7f238eaf5fd9cdaa7c6f1a45b1bac8d3b5dceaa131683fac64",
+      "request": {
+        "first": "2024-01-09",
+        "id": "DISEBSP_2024-01-09_2024-01-09",
+        "last": "2024-01-09",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-09"
+      },
+      "retrieved_utc": "2026-12-01T18:33:25.827995+00:00",
+      "rows": 48,
+      "sha256": "a236e4b4f9ea5015bf31d636af70a1ea4ca16d5405d4f49bf0879c9565390221"
+    },
+    {
+      "body_bytes": 42662,
+      "capture": "browser_download",
+      "receipt_sha256": "acd9b17d9f03c1f4cffebcf977d29a51e237f764e1be49608d04e63a45727190",
+      "request": {
+        "first": "2024-01-10",
+        "id": "DISEBSP_2024-01-10_2024-01-10",
+        "last": "2024-01-10",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-10"
+      },
+      "retrieved_utc": "2026-12-01T18:33:02.081156+00:00",
+      "rows": 48,
+      "sha256": "4e37f96aa8868d572941327041a70d3d7d1b40e5463f00ea94cf17cd4ebb9f99"
+    },
+    {
+      "body_bytes": 42757,
+      "capture": "browser_download",
+      "receipt_sha256": "31a0c5d9b5d36a0c56cda24efab918d7861fa23b59c1b116052da04cdfbde2f3",
+      "request": {
+        "first": "2024-01-11",
+        "id": "DISEBSP_2024-01-11_2024-01-11",
+        "last": "2024-01-11",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-11"
+      },
+      "retrieved_utc": "2026-12-01T18:33:28.851897+00:00",
+      "rows": 48,
+      "sha256": "4486aa8d158391bcec16ef31dc49075352b1de69984d7c731af691882a959967"
+    },
+    {
+      "body_bytes": 42611,
+      "capture": "browser_download_first_local_observation",
+      "receipt_sha256": "1239f4a59d3bed2cc664c392707b2a6a5a730425eb4d505a7011c4e9ddc36401",
+      "request": {
+        "first": "2024-01-12",
+        "id": "DISEBSP_2024-01-12_2024-01-12",
+        "last": "2024-01-12",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-12"
+      },
+      "retrieved_utc": "2026-12-01T18:33:06.301159+00:00",
+      "rows": 48,
+      "sha256": "5a582e1c2899f431536164e0c290e97c14bac111fd5875fbe074f8bc44877ac5"
+    },
+    {
+      "body_bytes": 42580,
+      "capture": "browser_download_first_local_observation",
+      "receipt_sha256": "59d42a4359b819518e1b1f8cd8c2da6a99f6a2f36134d4ae3f329cf0588fa7ba",
+      "request": {
+        "first": "2024-01-13",
+        "id": "DISEBSP_2024-01-13_2024-01-13",
+        "last": "2024-01-13",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-13"
+      },
+      "retrieved_utc": "2026-12-01T18:33:33.250156+00:00",
+      "rows": 48,
+      "sha256": "fc86920331f70d0bd744e212592f95157dc02f657f859eb9d2bdf54e9c927832"
+    },
+    {
+      "body_bytes": 42767,
+      "capture": "browser_download",
+      "receipt_sha256": "1f36c73d9d8985b39f445f9622a431ab740f184c9b247565f878dde2f9a1ed37",
+      "request": {
+        "first": "2024-01-14",
+        "id": "DISEBSP_2024-01-14_2024-01-14",
+        "last": "2024-01-14",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-14"
+      },
+      "retrieved_utc": "2026-12-01T18:33:07.813106+00:00",
+      "rows": 48,
+      "sha256": "9b205febdc7369769ee06835c9f3b28400100b8a9b1000727dccf4045c8e8eef"
+    }
+  ],
+  "rights": "Private source records. Attributed aggregate counts, timing, request IDs and non-reconstructive hashes released. Product distribution outside review.",
+  "rights_parent": "../phase-2r/source-policy.json",
+  "rights_parent_sha256": "045f09f1bd7f7c45463ce213d387f7b7591d6f2fb7c2e4fb756dd6c3fbb82b45",
+  "schema": "isobar.privately-captured-sources/1.2",
+  "snapshot_utc": "2026-12-01T18:33:33.333827+00:00",
+  "source_roles": {
+    "DISEBSP": "latest dated indicative settlement snapshot GBP/MWh; equals SBP/SSP on accepted keys; creation is distinct from documented receipt and original public availability.",
+    "FUELHH": "national WIND average MW during half-hour; hypothetical 1/200 share. Membership can change.",
+    "WINDFOR": "published archived hour-start MW signal with exact UTC release. No physical duration assigned."
+  }
+}

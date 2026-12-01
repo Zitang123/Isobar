@@ -1,0 +1,49 @@
+{
+  "actual_bulk_gets": 0,
+  "actual_bulk_seconds": 0,
+  "archive_complete": false,
+  "authority": [
+    "https://bmrs.elexon.co.uk/api-documentation/endpoint/balancing/settlement/system-prices/%7BsettlementDate%7D",
+    "https://github.com/elexon-data/insights-docs/blob/main/docs/iris_archive.md"
+  ],
+  "browser_end_utc": "2026-12-01T18:33:33.333827+00:00",
+  "browser_start_utc": "2026-12-01T18:32:39.489504+00:00",
+  "browser_ui": {
+    "count_successful_wire_transactions": null,
+    "distinct_requests": 9,
+    "first_local_observation_timestamps": 2,
+    "headers_and_http_status": "not exposed by Safari",
+    "initial_actions": 9,
+    "os_completed_timestamps": 7,
+    "unconfirmed_reissued_once": [
+      "FUELHH_2024-01-08_2024-01-14",
+      "DISEBSP_2024-01-09_2024-01-09",
+      "DISEBSP_2024-01-11_2024-01-11",
+      "DISEBSP_2024-01-13_2024-01-13"
+    ]
+  },
+  "cap_seconds": 5400,
+  "first_to_last_receipt_seconds": 36.94965,
+  "full_plan_count": 1363,
+  "gate": {
+    "elapsed_seconds": 53.844323,
+    "estimated_seconds_with_headroom": 10088.332184305556,
+    "pilot_coordinate_check": true,
+    "remaining_ids": 1349,
+    "route": "browser",
+    "serial_download_route_measured": false,
+    "status": "BLOCKED",
+    "unique_new_requests": 9
+  },
+  "headroom_multiplier": 1.25,
+  "pilot_verified": true,
+  "route_notes": "The dated price route requires one request per day. IRIS preserves individual messages; equivalence to the frozen latest returned price and historical coverage was not demonstrated. No provider rate-limit ceiling or third-party export speed is inferred.",
+  "schema": "isobar.measured-transport/1.2",
+  "serial_http": {
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "utc": "2026-12-01T18:32:33.881897+00:00"
+  },
+  "serial_http_attempts": 1,
+  "serial_http_provider_bytes": 0,
+  "status": "BLOCKED"
+}
