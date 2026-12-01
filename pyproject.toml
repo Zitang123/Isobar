@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==83.0.0", "wheel==0.47.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isobar-research"
+version = "0.2.0"
+description = "Versioned GB wind and indicative imbalance research pipeline"
+requires-python = ">=3.13,<3.14"
+dependencies = ["numpy==2.3.4", "scipy==1.17.1"]
+
+[project.scripts]
+isobar = "isobar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

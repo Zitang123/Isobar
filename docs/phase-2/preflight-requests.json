@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "exposed_dates": [
+    "2018-04-17",
+    "2024-03-31",
+    "2024-10-27",
+    "2025-01-15"
+  ],
+  "limits": {
+    "distinct_requests": 12,
+    "attempts_per_operation": 3,
+    "wall_minutes": 20,
+    "body_limit_bytes": 1048576,
+    "concurrency": 1
+  },
+  "requests": {
+    "matched": {
+      "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222025-01-15%22%7D&limit=3",
+      "source": "NESO",
+      "dataset": "forecast",
+      "date": "2025-01-15",
+      "parser": "neso/1"
+    },
+    "late": {
+      "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&limit=5",
+      "source": "NESO",
+      "dataset": "forecast",
+      "date": null,
+      "parser": "neso/1"
+    },
+    "spring": {
+      "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222024-03-31%22%7D&limit=50",
+      "source": "NESO",
+      "dataset": "forecast",
+      "date": "2024-03-31",
+      "parser": "neso/1"
+    },
+    "autumn": {
+      "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222024-10-27%22%7D&limit=50",
+      "source": "NESO",
+      "dataset": "forecast",
+      "date": "2024-10-27",
+      "parser": "neso/1"
+    },
+    "recent": {
+      "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222026-11-24%22%7D&limit=2",
+      "source": "NESO",
+      "dataset": "forecast",
+      "date": "2026-11-24",
+      "parser": "neso/1"
+    },
+    "prearchive": {
+      "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222018-04-16%22%7D&limit=2",
+      "source": "NESO",
+      "dataset": "forecast",
+      "date": "2018-04-16",
+      "parser": "neso/1"
+    },
+    "outturn": {
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2025-01-15&settlementDateTo=2025-01-15&settlementPeriod=1&fuelType=WIND",
+      "source": "Elexon",
+      "dataset": "wind",
+      "date": "2025-01-15",
+      "parser": "insights/1"
+    },
+    "price": {
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2025-01-15/1",
+      "source": "Elexon",
+      "dataset": "price",
+      "date": "2025-01-15",
+      "parser": "insights/1"
+    },
+    "summary": {
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/summary/2025-01-15/1",
+      "source": "Elexon",
+      "dataset": "price-summary",
+      "date": "2025-01-15",
+      "parser": "insights/1"
+    },
+    "windfor": {
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2025-01-14T08:25Z&publishDateTimeTo=2025-01-14T08:35Z",
+      "source": "Elexon",
+      "dataset": "windfor",
+      "date": "2025-01-15",
+      "parser": "insights/1"
+    },
+    "windfor_wide": {
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2025-01-14T06:00Z&publishDateTimeTo=2025-01-14T10:00Z",
+      "source": "Elexon",
+      "dataset": "windfor",
+      "date": "2025-01-15",
+      "parser": "insights/1"
+    },
+    "fuel_publication": {
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?publishDateTimeFrom=2025-01-15T00:30:00Z&publishDateTimeTo=2025-01-15T00:30:01Z&fuelType=WIND",
+      "source": "Elexon",
+      "dataset": "wind",
+      "date": "2025-01-15",
+      "parser": "insights/1",
+      "expected_start": "2025-01-15T00:00:00Z"
+    }
+  }
+}

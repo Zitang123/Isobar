@@ -1,0 +1,16 @@
+{
+  "python": "3.13.2",
+  "platform": "macosx-10.13-universal2",
+  "packages": {
+    "numpy": "2.3.4",
+    "scipy": "1.17.1",
+    "pip": "26.2.2"
+  },
+  "build_backend": {
+    "setuptools": "83.0.0",
+    "wheel": "0.47.0",
+    "build_python": "3.14.6"
+  },
+  "tzdb": "2026f",
+  "cpu_threads": 1
+}

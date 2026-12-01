@@ -21,3 +21,14 @@ artifacts/
 runs/
 checkpoints/
 .DS_Store
+
+# Phase 2 private observations, audit catalogue, credentials and model artefacts
+/var/raw/
+/var/catalog/
+/var/private-runs/
+/var/cache/
+/var/credentials/
+/var/weights/
+/var/restricted/
+*.egg-info/
+build/
