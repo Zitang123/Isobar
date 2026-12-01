@@ -1,0 +1,18 @@
+{
+  "model_registry": [
+    "windfor_residual",
+    "seasonal"
+  ],
+  "optional_persistence": "unavailable: no separately admitted published prior wind or observable outturn",
+  "ordered_utc_key_sha256": null,
+  "projection_sha256": {},
+  "real_calibration_days": 0,
+  "real_decision_outputs": null,
+  "real_donor_count": null,
+  "real_fit_days": 0,
+  "real_metrics": null,
+  "real_test_days_opened": 0,
+  "real_validation_days": 0,
+  "statistics_scope": "Uncomputed. No historical model or scenario evidence exists.",
+  "status": "BLOCKED"
+}

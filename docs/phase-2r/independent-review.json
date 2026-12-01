@@ -1,0 +1,310 @@
+{
+  "schema": "isobar.phase2r.independent-review/1.1",
+  "reviewed_utc": "2026-12-01T17:48:55.203098Z",
+  "decision": "WITHHOLD_FIT_APPROVAL",
+  "class": "Independent computational review of genuine provider files on six preregistered exposure dates including one historical carryforward. Five 2R dates probed. No human approval, unseen outcomes, model fit or validation.",
+  "provenance": "Exact saved response bytes and immutable local receipt hashes recalculated from five exposed daily probes × three source endpoints. Capture method may give the first documented local observation rather than original download time. Original HTTP headers or wire status are not inferred.",
+  "total_response_rows": 3016,
+  "date_probes": [
+    {
+      "day": "2024-01-01",
+      "cutoff_utc": "2023-12-31T10:00:00Z",
+      "expected_half_hours": 48,
+      "expected_native_hourly_keys": 24,
+      "precutoff_hour_keys": 24,
+      "missing_utc_hour_keys": [],
+      "selected_publication_utc": [
+        "2023-12-31T09:30:00Z"
+      ],
+      "native_versions_in_day": 8,
+      "windfor_rows_without_endTime": 392,
+      "wind_target_keys": 48,
+      "price_target_keys": 48,
+      "matching_halfhour_keys_if_applicability_were_approved": 48,
+      "negative_price_slots": 4,
+      "generation_above_contract_cap_slots": 0,
+      "seeded_row_trace": {
+        "key_utc": "2024-01-01T06:00:00Z",
+        "forecast_publication_utc": "2023-12-31T09:30:00Z",
+        "wind_target_publication_utc": "2024-01-01T06:30:00Z",
+        "price_target_creation_utc": "2024-01-01T06:52:10Z",
+        "3_source_row_fingerprints_sha256": {
+          "WINDFOR": "70142b29dd22c3b7f4d1663f78204dd21628d0dca18499c1c2f23c5e8a9ca165",
+          "FUELHH": "e7eeb6b2eda565b07bae77d4fc633cceaaad0607d396f05710320bab2ac575cb",
+          "DISEBSP": "4ba8190f1772396e5d2a097c3f2ee486823832a6fa29b558003ec149b3355d57"
+        }
+      },
+      "parents": {
+        "WINDFOR": {
+          "rows": 392,
+          "body_bytes": 44214,
+          "body_sha256": "072fbc9002631e1e589db5ba7d3f8f958f95c39a62a89f6db5a1b607f30c8d80",
+          "receipt_sha256": "9ad2e6c43adb6d62de44e0464a7315bdfcdea69c2ce01f7e84cdc9b6a4b5a139",
+          "retrieved_utc": "2026-12-01T17:46:15.881072+00:00",
+          "capture": "browser_download_first_local_observation"
+        },
+        "FUELHH": {
+          "rows": 48,
+          "body_bytes": 8724,
+          "body_sha256": "efbcf0babb3ac40abc9d8ed719a9fad5089c65fceb88aa80902e5d6ca608f3fb",
+          "receipt_sha256": "94ae5fbdc0b1f6c3426b79cfc647cbd02d0cbf6a8ec9f8b57ed58f33362d554a",
+          "retrieved_utc": "2026-12-01T17:46:28.055104+00:00",
+          "capture": "browser_download"
+        },
+        "DISEBSP": {
+          "rows": 48,
+          "body_bytes": 43141,
+          "body_sha256": "3c6a38804c278c180be340b37c6f27024fd123a5d071029ae1ebce674f3ca276",
+          "receipt_sha256": "5493898e0bb6489d85fb17e4d943d1b5ab4b2e3efd8a360d295f593bb26705a6",
+          "retrieved_utc": "2026-12-01T17:44:47.059292+00:00",
+          "capture": "browser_download"
+        }
+      }
+    },
+    {
+      "day": "2024-03-31",
+      "cutoff_utc": "2024-03-30T10:00:00Z",
+      "expected_half_hours": 46,
+      "expected_native_hourly_keys": 23,
+      "precutoff_hour_keys": 23,
+      "missing_utc_hour_keys": [],
+      "selected_publication_utc": [
+        "2024-03-30T09:30:00Z"
+      ],
+      "native_versions_in_day": 8,
+      "windfor_rows_without_endTime": 384,
+      "wind_target_keys": 46,
+      "price_target_keys": 46,
+      "matching_halfhour_keys_if_applicability_were_approved": 46,
+      "negative_price_slots": 0,
+      "generation_above_contract_cap_slots": 0,
+      "seeded_row_trace": {
+        "key_utc": "2024-03-31T20:00:00Z",
+        "forecast_publication_utc": "2024-03-30T09:30:00Z",
+        "wind_target_publication_utc": "2024-03-31T20:30:00Z",
+        "price_target_creation_utc": "2024-04-01T20:44:21Z",
+        "3_source_row_fingerprints_sha256": {
+          "WINDFOR": "052dcbf8f091f58f0136fec0ccc087afc263b24a0def093ffada0fb843a12c81",
+          "FUELHH": "738a4156901c22cfc0383380d8d90529539dc133984d46c6de0e7dc1a25f94e4",
+          "DISEBSP": "6938e5bbb03efd4dc8dc1d7e092146e5194ad11cd01e8e12fc5db92c77c1966f"
+        }
+      },
+      "parents": {
+        "WINDFOR": {
+          "rows": 384,
+          "body_bytes": 43018,
+          "body_sha256": "39b7922ab79c9818b7bd280d959ad71bc6ba316cb59cc02d9ada281746c53053",
+          "receipt_sha256": "71e1d73501b389a73d0b6b6c9686aefec9c1fffb49d7bf7fe0d204179168fb66",
+          "retrieved_utc": "2026-12-01T17:46:31.646817+00:00",
+          "capture": "browser_download"
+        },
+        "FUELHH": {
+          "rows": 46,
+          "body_bytes": 8332,
+          "body_sha256": "613cd836ac0f77765d6a550d2764a095db6632d3c33112e7be483dc12419df76",
+          "receipt_sha256": "09ca85eeaadcbc86fef4d397aa83cf2c6bd6f128e537ac4dda41f54e6728b614",
+          "retrieved_utc": "2026-12-01T17:46:35.451659+00:00",
+          "capture": "browser_download"
+        },
+        "DISEBSP": {
+          "rows": 46,
+          "body_bytes": 41340,
+          "body_sha256": "4045783ec3b458efe81c3add4f58eae3b3290502c3141768af3547c33b0875e5",
+          "receipt_sha256": "4c099cbf0520bb9478857816bb717c238f32bbaa259d2e17b7807009934efd0c",
+          "retrieved_utc": "2026-12-01T17:44:53.251052+00:00",
+          "capture": "browser_download"
+        }
+      }
+    },
+    {
+      "day": "2024-10-27",
+      "cutoff_utc": "2024-10-26T09:00:00Z",
+      "expected_half_hours": 50,
+      "expected_native_hourly_keys": 25,
+      "precutoff_hour_keys": 25,
+      "missing_utc_hour_keys": [],
+      "selected_publication_utc": [
+        "2024-10-26T08:30:00Z"
+      ],
+      "native_versions_in_day": 8,
+      "windfor_rows_without_endTime": 592,
+      "wind_target_keys": 50,
+      "price_target_keys": 50,
+      "matching_halfhour_keys_if_applicability_were_approved": 50,
+      "negative_price_slots": 6,
+      "generation_above_contract_cap_slots": 0,
+      "seeded_row_trace": {
+        "key_utc": "2024-10-27T12:00:00Z",
+        "forecast_publication_utc": "2024-10-26T08:30:00Z",
+        "wind_target_publication_utc": "2024-10-27T12:30:00Z",
+        "price_target_creation_utc": "2024-10-28T12:44:24Z",
+        "3_source_row_fingerprints_sha256": {
+          "WINDFOR": "e4f6d4f52556a5d3c8eee162b6fa556743d1b251449490cca22c8ed6e353beaa",
+          "FUELHH": "0a5504d35c4740da03208c6651c1821807dab73d0f1225e9bfb484694e453060",
+          "DISEBSP": "bd8f9d7728c28378b94738904d6c456c20153bd7b3cebb2a0d9886ffe5bc515f"
+        }
+      },
+      "parents": {
+        "WINDFOR": {
+          "rows": 592,
+          "body_bytes": 66386,
+          "body_sha256": "6b75963550780e8e12139092bc99211dfcc804490b1456f6ebba42516f9c1ffe",
+          "receipt_sha256": "81e840f96d602fe9d818d2a5ab5e90c33930d74f922ab38a877de4038cb105a4",
+          "retrieved_utc": "2026-12-01T17:46:39.029407+00:00",
+          "capture": "browser_download"
+        },
+        "FUELHH": {
+          "rows": 50,
+          "body_bytes": 9062,
+          "body_sha256": "19df4217a3e737db8cb5cdaeaed9fd8bd3bc392ca03779c754ea7632b9d8a818",
+          "receipt_sha256": "51b297523729b2105b3e5ef5db596cb7efbe5a0f5eac5a812b19a52e62f63201",
+          "retrieved_utc": "2026-12-01T17:44:57.438692+00:00",
+          "capture": "browser_download"
+        },
+        "DISEBSP": {
+          "rows": 50,
+          "body_bytes": 44748,
+          "body_sha256": "d37f6c0c670c05f92f8b05f8e02b2bf373db4dad6beffdb6840f6a97fe387381",
+          "receipt_sha256": "861e955a2114c0ba29964c3a03de82c39a3a285e38ec301c541b713c992b5058",
+          "retrieved_utc": "2026-12-01T17:46:42.773443+00:00",
+          "capture": "browser_download"
+        }
+      }
+    },
+    {
+      "day": "2025-01-15",
+      "cutoff_utc": "2025-01-14T10:00:00Z",
+      "expected_half_hours": 48,
+      "expected_native_hourly_keys": 24,
+      "precutoff_hour_keys": 24,
+      "missing_utc_hour_keys": [],
+      "selected_publication_utc": [
+        "2025-01-14T09:30:00Z"
+      ],
+      "native_versions_in_day": 8,
+      "windfor_rows_without_endTime": 584,
+      "wind_target_keys": 48,
+      "price_target_keys": 48,
+      "matching_halfhour_keys_if_applicability_were_approved": 48,
+      "negative_price_slots": 0,
+      "generation_above_contract_cap_slots": 0,
+      "seeded_row_trace": {
+        "key_utc": "2025-01-15T20:00:00Z",
+        "forecast_publication_utc": "2025-01-14T09:30:00Z",
+        "wind_target_publication_utc": "2025-01-15T20:30:00Z",
+        "price_target_creation_utc": "2025-01-16T20:44:38Z",
+        "3_source_row_fingerprints_sha256": {
+          "WINDFOR": "fdfd1d8c12c3f7910c5b0c3cffc6840b4e695f2ebd848811667da728aa7e8f28",
+          "FUELHH": "c6c041a4bfde15f11f0a61346dc0b1ec44e9f87ad86238e23c4e13e20b0ecd24",
+          "DISEBSP": "12999149ccdd60f18fd339d55124beb23aca7d73577ef374a0968821cff4da03"
+        }
+      },
+      "parents": {
+        "WINDFOR": {
+          "rows": 584,
+          "body_bytes": 65691,
+          "body_sha256": "b3524178de6fdbec650ca94592f0f4ea69b5f5c47d4e6f44e93517428e2b7f4a",
+          "receipt_sha256": "7854def0e9edc8ce02f9dc1b6bb9e9ea1349cb12ff648179333943f9c4ad6bb9",
+          "retrieved_utc": "2026-12-01T17:45:01.640251+00:00",
+          "capture": "browser_download"
+        },
+        "FUELHH": {
+          "rows": 48,
+          "body_bytes": 8689,
+          "body_sha256": "7455f244a36416b99ce943899b402df1e6e58d6afa6e07958fb70fb3d55ae61e",
+          "receipt_sha256": "39c335b36a3481a15e671e26942cb98a201cfa21ef9e440f5c97915f68663d6b",
+          "retrieved_utc": "2026-12-01T17:46:45.850738+00:00",
+          "capture": "browser_download"
+        },
+        "DISEBSP": {
+          "rows": 48,
+          "body_bytes": 43409,
+          "body_sha256": "45a880fde31cf641952b5686cf5c033f2ea76a9be3d656fdb33646948557f2c9",
+          "receipt_sha256": "1e77e998512b34e2b4df0f6b9a86fc7074f8c2f3b8d1db4e375cc1e34cc9ed7f",
+          "retrieved_utc": "2026-12-01T17:45:05.385646+00:00",
+          "capture": "browser_download"
+        }
+      }
+    },
+    {
+      "day": "2026-11-24",
+      "cutoff_utc": "2026-11-23T10:00:00Z",
+      "expected_half_hours": 48,
+      "expected_native_hourly_keys": 24,
+      "precutoff_hour_keys": 24,
+      "missing_utc_hour_keys": [],
+      "selected_publication_utc": [
+        "2026-11-23T09:30:00Z"
+      ],
+      "native_versions_in_day": 8,
+      "windfor_rows_without_endTime": 584,
+      "wind_target_keys": 48,
+      "price_target_keys": 48,
+      "matching_halfhour_keys_if_applicability_were_approved": 48,
+      "negative_price_slots": 0,
+      "generation_above_contract_cap_slots": 0,
+      "seeded_row_trace": {
+        "key_utc": "2026-11-24T18:00:00Z",
+        "forecast_publication_utc": "2026-11-23T09:30:00Z",
+        "wind_target_publication_utc": "2026-11-24T18:30:00Z",
+        "price_target_creation_utc": "2026-11-25T18:44:30Z",
+        "3_source_row_fingerprints_sha256": {
+          "WINDFOR": "6ed13330d989b269806957095a20363eb90d80e50986892ce4b2312722f19bae",
+          "FUELHH": "a41e0458077f9de4b3d5579aa8cbba5999c3f63b30eb89828c3d22956cb8785c",
+          "DISEBSP": "c82a636ea8688d3fa5a9eda105f3c010faf53101f286c7ecbeade5a3d23e4654"
+        }
+      },
+      "parents": {
+        "WINDFOR": {
+          "rows": 584,
+          "body_bytes": 65765,
+          "body_sha256": "d41e4f630aa341388b685000b1e3f896c1138e21561951853e49f0dc975d3b7f",
+          "receipt_sha256": "fa79dca0de6119652175c721d561299446e3e9a7ed87f4b9e0926c9a282e816e",
+          "retrieved_utc": "2026-12-01T17:46:49.279189+00:00",
+          "capture": "browser_download"
+        },
+        "FUELHH": {
+          "rows": 48,
+          "body_bytes": 8737,
+          "body_sha256": "c7d5077ac9b784d5ea3fd610bdc341477e93199cc0e1b5c1861cd705a2c244ff",
+          "receipt_sha256": "6759b9b8dac2ce441037c3fa1ef55b5973f7c39a26573fb8b4da997dd3e1dca6",
+          "retrieved_utc": "2026-12-01T17:45:09.610761+00:00",
+          "capture": "browser_download"
+        },
+        "DISEBSP": {
+          "rows": 48,
+          "body_bytes": 42964,
+          "body_sha256": "cd5358874996ff5e6da559e70fcb9a44132434dfbef1176879a20c50abe65110",
+          "receipt_sha256": "772fb11826035607dd48226993701000e81f2b1cf6e0bd6404c2a5fe74ecdd18",
+          "retrieved_utc": "2026-12-01T17:46:52.352286+00:00",
+          "capture": "browser_download"
+        }
+      }
+    }
+  ],
+  "sampling": "For each day choose the common native-hour UTC timestamp with minimum hex SHA256(UTF-8 isobar-2r/audit/1729/<ISO local date>|<UTC YYYY-MM-DDTHH:MM:SSZ>). Recompute three independent latest-version row digests over compact sorted UTF-8 JSON. UTC, local date, true half-hour SP, source time and unique versions reconciled as separate checks. All target dates pre-exposed.",
+  "provider_semantics": {
+    "verdict": "HOURLY_TIMESTAMP_CADENCE_SHOWN; FULL_HOUR_APPLICABILITY_UNVERIFIED",
+    "interpretation": "The observed publication-time series provides MW forecasts at hourly timestamps. None of the saved WINDFOR rows carries an explicit endTime. The observed key spacing and 23/25-hour DST counts cannot establish an interval average or continued applicability for the following half-hour. The exact two-half-hour forecaster required by the approved study remains unqualified.",
+    "evidence": [
+      {
+        "url": "https://bmrs.elexon.co.uk/wind-generation",
+        "basis": "Elexon Insights describes hourly forecasts, operationally metered sites and chart comparison to outturn; it does not state a forecast at hour start applies unchanged to both settlement periods."
+      },
+      {
+        "url": "https://www.elexon.co.uk/bsc/glossary/wind-generation-forecast/",
+        "basis": "Elexon glossary describes 49 forecast values across a 48-hour span with both endpoints named. This establishes forecast timestamps, not a support interval."
+      },
+      {
+        "url": "https://bscdocs.elexon.co.uk/bsc-module/interface-definition-documents/neta-interface-definition-and-design-document-part-1-interfaces-with-bsc-parties-and-their-agents",
+        "basis": "Official indexed WINDFOR message text describes forecasts for specified half-hour periods. Digital BSC landing page identified V66.0 effective 5 November 2026. Section numbering varies by revision; no verified successor rule extending a value through the following :30 interval was located."
+      },
+      {
+        "url": "https://www.elexon.co.uk/documents/groups/isg/2022-meetings-isg/253-may/isg253-04b-cp1562-neta-idd-part-1-redline-text-v49/",
+        "basis": "Historical IDD v49.3 redline section 4.12.5.20 also specifies selected half-hour periods. It is historical technical evidence, not authority for every 2024–26 API version."
+      }
+    ]
+  },
+  "qualification": "Target snapshots reproduce returned values and timestamps. Their original historical public availability is not established by retrospective DISEBSP creation. No signed fit permit, full-archive coverage inference or holdout join. A held hourly-point feature could be a different, explicitly approved statistical convention; it cannot be asserted as provider-native support under v1.1.",
+  "attribution": "Contains BMRS data © Elexon Limited copyright and database right 2026."
+}

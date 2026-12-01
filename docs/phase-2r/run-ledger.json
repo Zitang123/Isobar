@@ -1,0 +1,129 @@
+{
+  "code_budget": {
+    "cpu_threads_max": 4,
+    "fit_minutes_max": 60,
+    "market_calibration_days": 0,
+    "market_fit_cpu_seconds": 0,
+    "market_test_joins": 0,
+    "market_validation_days": 0,
+    "numeric_threads_used_per_test_process": 1,
+    "post_acquisition_wall_hours_max": 4,
+    "rss_gib_max": 4,
+    "session_clock": "17:42Z exposure registration to approximately 18:02Z final local verification, excluding subsequent remote publication."
+  },
+  "commands": [
+    {
+      "command": "PYTHONPATH=src python3 -m isobar.recovery_acquire plan",
+      "outcome": "15 pinned preflight requests"
+    },
+    {
+      "command": "PYTHONPATH=src python3 -m isobar.recovery_acquire import-browser",
+      "outcome": "15 source-matched, hashed private provider files after browser acquisition"
+    },
+    {
+      "command": "PYTHONPATH=src python3 -m isobar.recovery_acquire bulk",
+      "expected_exit": 1,
+      "observed_exit": 1,
+      "outcome": "BLOCKED: ['UNVERIFIED_TWO_SETTLEMENT_PERIODS'] before transport"
+    },
+    {
+      "command": "VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=src python3 -m unittest discover -s tests -v",
+      "exit": 0,
+      "original_tests": 32,
+      "recovery_data": 6,
+      "recovery_freeze": 8,
+      "recovery_models": 8,
+      "tests_total": 54,
+      "unittest_reported_seconds": 4.523
+    },
+    {
+      "classification": "invented software fixture; no market scores published",
+      "command": "VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=src python3 tests/test_recovery_models.py --pilot-fixture",
+      "exit": 0,
+      "generated_artifacts_per_run": 129,
+      "matching_score_file_sha256": "8d9d34fb99e0a6a71df7b52a67da99b0520ef4021f401e2f1e39965131db9bec",
+      "root_fixture_run": {
+        "fit_seconds": 0.15431929100304842,
+        "peak_rss_gib": 0.1187591552734375,
+        "scope": "synthetic_fixture",
+        "validation_periods": 2880,
+        "wall_seconds": 5.343135040951893
+      },
+      "specialist_fixture_run": {
+        "peak_rss_gib_rounded": 0.117,
+        "wall_seconds_rounded": 5.352
+      }
+    },
+    {
+      "command": "PYTHONPATH=src python3 docs/phase-2/verify.py --raw var/raw",
+      "exit": 0,
+      "outcome": "original public artifacts, 14 rejected layouts and private receipts replay"
+    },
+    {
+      "command": "ruff check src/isobar tests docs/phase-2r/verify.py",
+      "exit": 0
+    },
+    {
+      "command": "python3 -m compileall -q src/isobar tests docs/phase-2r/verify.py",
+      "exit": 0
+    },
+    {
+      "command": "python3 docs/blueprint/checks/check_math.py",
+      "exit": 0,
+      "outcome": "7 settlement oracles, 4 bound rejections, 3 ES oracles, 3 DST calendars and flat-objective identity"
+    },
+    {
+      "command": "python3 docs/blueprint/checks/check_blueprint.py",
+      "exit": 0,
+      "outcome": "67 links; model-free design and numerical fixture checks passed"
+    },
+    {
+      "command": "PYTHONPATH=src python3 docs/phase-2r/verify.py",
+      "exit": 0,
+      "outcome": "15 receipt/body commitments, six exposures, 35 chronological attempts and byte-identical negative freeze"
+    },
+    {
+      "command": "PYTHONPATH=src python3 docs/phase-2r/verify.py --raw var/raw/v1_1/study-20261201",
+      "exit": 0,
+      "outcome": "544220 original response bytes, 600 selected native key-version commitments and five seeded three-source traces replayed offline"
+    }
+  ],
+  "expenditure_incremental_gbp": 0,
+  "gpu_hours": 0,
+  "paid_calls": 0,
+  "preflight": {
+    "actual_bulk_requests": 0,
+    "actual_bulk_seconds": 0,
+    "bulk_limit_minutes": 90,
+    "cap_minutes": 30,
+    "exposures_registered_utc": "2026-12-01T17:42:00Z",
+    "full_bulk_plan_unique_request_ids": 1363,
+    "last_captured_utc": "2026-12-01T17:46:52.352286+00:00",
+    "method": "One shell DNS failure. Approved browser transfers issued for 15 unique provider URLs; eight unconfirmed downloads repeated once. Private receipts identify 14 OS-stamped downloads and one first local observation. No wire status inferred.",
+    "reviewed_source_gate_by_utc": "2026-12-01T17:53:00Z",
+    "stored_bytes": 544220
+  },
+  "private_storage": {
+    "bodies_and_receipts": "var/raw/v1_1/study-20261201/{objects,receipts}/",
+    "catalog_commitments": "native-lineage.json",
+    "real_model_outputs": [],
+    "selected_row_catalog": "var/catalog/v1_1/study-20261201/native-lineage.json"
+  },
+  "runtime": {
+    "build_backend": {
+      "build_python": "3.14.6",
+      "setuptools": "83.0.0",
+      "wheel": "0.47.0"
+    },
+    "cpu_threads": 1,
+    "packages": {
+      "numpy": "2.3.4",
+      "pip": "26.2.2",
+      "scipy": "1.17.1"
+    },
+    "platform": "macosx-10.13-universal2",
+    "python": "3.13.2",
+    "tzdb": "2026f"
+  },
+  "study": "Phase 2R, 2026-12-01"
+}

@@ -1,0 +1,62 @@
+{
+  "DISEBSP_2024-01-01_2024-01-01": {
+    "selected_native_keys": 48,
+    "sha256": "4919730a48eaa0de5a6ed44af00d4c21e95267a07a2e19cf6aa810e1db5011c8"
+  },
+  "DISEBSP_2024-03-31_2024-03-31": {
+    "selected_native_keys": 46,
+    "sha256": "39c43f8f8ed61d4727eddfd1a6c69691c8ea021fc0550f93b4bec187d3f0eb1a"
+  },
+  "DISEBSP_2024-10-27_2024-10-27": {
+    "selected_native_keys": 50,
+    "sha256": "3c662c2cd299f9088bfb966ac62f2b02b2af150de2dd61a4b16d0f10e7ed192e"
+  },
+  "DISEBSP_2025-01-15_2025-01-15": {
+    "selected_native_keys": 48,
+    "sha256": "0a0dcd88975ce92fdc3315c151dab8f5f6727950d92dceb3ab01b0f9bc5418be"
+  },
+  "DISEBSP_2026-11-24_2026-11-24": {
+    "selected_native_keys": 48,
+    "sha256": "7c168d97c1af98da4c50ac0f08a1ff5c32de7fb6b947741984f5eaa9ba58385b"
+  },
+  "FUELHH_2024-01-01_2024-01-01": {
+    "selected_native_keys": 48,
+    "sha256": "07e821abe52b89b5448978f22f408d2da8f787651b593162693194338b551487"
+  },
+  "FUELHH_2024-03-31_2024-03-31": {
+    "selected_native_keys": 46,
+    "sha256": "485753a35ea45169f15cc762b768f3a37f881c1606c8fc760069de5b71ca63bd"
+  },
+  "FUELHH_2024-10-27_2024-10-27": {
+    "selected_native_keys": 50,
+    "sha256": "c3a8f79960254ced138fed95e9e657b5cb7aac87a34596626184e0469051e5d3"
+  },
+  "FUELHH_2025-01-15_2025-01-15": {
+    "selected_native_keys": 48,
+    "sha256": "ced7c3087cf5ebd0ebb8fc36ba98acaad0e9750a60a8178cc9489a8a631ee220"
+  },
+  "FUELHH_2026-11-24_2026-11-24": {
+    "selected_native_keys": 48,
+    "sha256": "66b01b80347e1d456867914aae99aeb862044db9c51315fac0607a5d3f078f61"
+  },
+  "WINDFOR_2024-01-01_2024-01-01": {
+    "selected_native_keys": 24,
+    "sha256": "c021e4dc0ffd53c00b1ae87703db5b23c514064f9e4b19b327b3d4890b4334f1"
+  },
+  "WINDFOR_2024-03-31_2024-03-31": {
+    "selected_native_keys": 23,
+    "sha256": "8b5a4ab0bb33aa1193280ab877b58e0dd522ce00e18965d3adfb0626c474ebba"
+  },
+  "WINDFOR_2024-10-27_2024-10-27": {
+    "selected_native_keys": 25,
+    "sha256": "6722e33ed686f3d2663097c2b6320e837cc5a7b3c231d56a6057da174c932bb6"
+  },
+  "WINDFOR_2025-01-15_2025-01-15": {
+    "selected_native_keys": 24,
+    "sha256": "9948d21dd45b298b14a4774f3b42833fdd0e6521a0d2731972d93e601f665fc0"
+  },
+  "WINDFOR_2026-11-24_2026-11-24": {
+    "selected_native_keys": 24,
+    "sha256": "08d65a6d224ad9ad21f7538f0fe05e4b9410031d6adae4038e86b3db869ccd6a"
+  }
+}

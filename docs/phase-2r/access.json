@@ -1,0 +1,19 @@
+{
+  "bulk_market_requests": 0,
+  "fit_permit_issued": false,
+  "historical_validation_invocations": 0,
+  "model_projection_files_created": 0,
+  "raw_reads": "Auditor/independent reviewer only: five preregistered outcome-exposed days. No unseen candidate-day target downloaded. Positive production vault separation was not exercised.",
+  "registered_outcome_exposed_dates": [
+    "2018-04-17",
+    "2024-01-01",
+    "2024-03-31",
+    "2024-10-27",
+    "2025-01-15",
+    "2026-11-24"
+  ],
+  "status": "NO_SELECTED_TEST_RANGE",
+  "test_range": null,
+  "test_scoring_events": 0,
+  "test_target_joins": 0
+}

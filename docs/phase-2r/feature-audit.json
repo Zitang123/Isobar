@@ -1,0 +1,21 @@
+{
+  "admissible_common_half_hours": 0,
+  "admitted_feature_projection": null,
+  "candidate_half_hours_if_two_period_support_were_proven": 240,
+  "feature_families": [
+    "WINDFOR",
+    "calendar",
+    "horizon"
+  ],
+  "hour_interval_semantics_verified": false,
+  "native_cutoff_qualified_hours": 120,
+  "native_expected_hours": 120,
+  "native_interval_assumption": "Unapproved. No interpolation or implicit hold. Entire days remain ineligible.",
+  "no_target_lags": true,
+  "price_target_half_hours": 240,
+  "schema": "isobar.features/1.1",
+  "snapshot_utc": "2026-12-01T17:49:00Z",
+  "source_ledger_sha256": "8949e593acfae7184c3e8f1578709d40b735bad6a3a36466ba06a8fe2ac0abfd",
+  "status": "BLOCKED",
+  "wind_target_half_hours": 240
+}

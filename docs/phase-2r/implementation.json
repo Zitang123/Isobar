@@ -1,0 +1,29 @@
+{
+  "base_main": "207cb2f74adf28d816c2022dc3dcf28789ee00bc",
+  "code_commit": "b44533d9a79a940d3effd9235f5f658ec684bed3",
+  "code_tree": "c897b7611be7628544c513213eddb93a89d3a8f7",
+  "dependency_lock_sha256": "724fe44086aef7428c5d066409bd2906ed711058ec4d6c554409c971ca25afe4",
+  "freeze_metadata": {
+    "implementer": "ISOBAR lead engineering agent",
+    "protocol_sha256": "32c478fa47a53a48fde5ad44152797d1d4c3d165b5f40e15a9d7d858ca15608b",
+    "python": "3.13.2",
+    "run_id": "phase2r-20261201-snapshot",
+    "tzdb": "2026f"
+  },
+  "runtime": {
+    "build_backend": {
+      "build_python": "3.14.6",
+      "setuptools": "83.0.0",
+      "wheel": "0.47.0"
+    },
+    "cpu_threads": 1,
+    "packages": {
+      "numpy": "2.3.4",
+      "pip": "26.2.2",
+      "scipy": "1.17.1"
+    },
+    "platform": "macosx-10.13-universal2",
+    "python": "3.13.2",
+    "tzdb": "2026f"
+  }
+}
