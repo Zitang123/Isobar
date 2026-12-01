@@ -1,0 +1,41 @@
+{
+  "schema": "isobar.phase1.source-check/1",
+  "capture": "Complete displayed JSON string as UTF-8 (browser accessibility text); content hash before parsing, transport bytes unverified.",
+  "provider_note": "Supported by National Energy SO Open Data. Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "samples": [
+    {
+      "id": "neso_late",
+      "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&limit=5",
+      "captured_utc": "2026-12-01T16:37:08.470Z",
+      "sha256_displayed_json": "00b7227083bf75c128bf99124e1bc30c8afca609730610f08a8b0d4e33818614",
+      "display_bytes": 2822,
+      "rows_returned": 5,
+      "reported_total": 151419
+    },
+    {
+      "id": "neso_day",
+      "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222025-01-15%22%7D&limit=3",
+      "captured_utc": "2026-12-01T16:37:08.469Z",
+      "sha256_displayed_json": "e1b9e9c7f47904cf35b0d393fbbfe58cf32f92caf98a3935472401d2b0ea209b",
+      "display_bytes": 2606,
+      "rows_returned": 3,
+      "reported_total": 48
+    },
+    {
+      "id": "elexon_prices",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2025-01-15",
+      "captured_utc": "2026-12-01T16:37:08.470Z",
+      "sha256_displayed_json": "45a880fde31cf641952b5686cf5c033f2ea76a9be3d656fdb33646948557f2c9",
+      "display_bytes": 43409,
+      "rows_returned": 48
+    },
+    {
+      "id": "elexon_wind",
+      "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2025-01-15&settlementDateTo=2025-01-15&settlementPeriod=1&fuelType=WIND",
+      "captured_utc": "2026-12-01T16:37:08.470Z",
+      "sha256_displayed_json": "e95e36c6ac79b02991e9ca4e367322821753660acafb4f3bd79da713c823794f",
+      "display_bytes": 190,
+      "rows_returned": 1
+    }
+  ]
+}

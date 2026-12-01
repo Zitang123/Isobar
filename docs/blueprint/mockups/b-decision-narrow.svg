@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="390" height="1172" viewBox="0 0 390 1172">
+<title id="title">ISOBAR · Decision · editorial workspace</title><desc id="desc">ILLUSTRATIVE—NOT MODEL OUTPUT. Compare daily revenue with the mean loss in the worst 5% of outcomes. Static design. All numeric examples derive from the visual fixture defined in VISUAL.md.</desc>
+<rect x="0" y="0" width="390" height="1172" rx="0" fill="#F5F3EB"/>
+<rect x="0" y="0" width="390" height="65" rx="0" fill="#123B34"/>
+<path d="M20,42c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,38c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,34c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,30c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<text x="59.0" y="42.0" font-family="Helvetica Neue" font-size="25" font-weight="700" fill="#FCFBF6" text-anchor="start" letter-spacing="0.7">ISOBAR</text>
+<text x="277.0" y="39.0" font-family="Menlo" font-size="11" font-weight="500" fill="#DFEDAC" text-anchor="start" letter-spacing="0.45">GB  /  WIND</text>
+<text x="20.0" y="94.0" font-family="Helvetica Neue" font-size="17" font-weight="650" fill="#172E2A" text-anchor="start" letter-spacing="0">Decision</text>
+<text x="370.0" y="94.0" font-family="Helvetica Neue" font-size="14" font-weight="500" fill="#425D55" text-anchor="end" letter-spacing="0">Sections  ▾</text>
+<path d="M0.0,110.0 L390.0,110.0" fill="none" stroke="#B9C6BC" stroke-width="1" stroke-linejoin="round"/>
+<text x="20.0" y="139.0" font-family="Menlo" font-size="11" font-weight="500" fill="#9E4730" text-anchor="start" letter-spacing="0.45">ILLUSTRATIVE—NOT MODEL OUTPUT</text>
+<text x="20.0" y="192.0" font-family="STIX Two Text" font-size="36" font-weight="500" fill="#172E2A" text-anchor="start" letter-spacing="0">Choosing a contract.</text>
+<text x="20.0" y="220.0" font-family="Helvetica Neue" font-size="15" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Compare daily revenue with the mean loss</text>
+<text x="20.0" y="240.0" font-family="Helvetica Neue" font-size="15" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">in the worst 5% of outcomes.</text>
+<rect x="20" y="266" width="350" height="114" rx="2" fill="#E9EEE2"/>
+<text x="32.0" y="284.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">DELIVERY DAY</text>
+<text x="32.0" y="304.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">15 Jan 2025  ▾</text>
+<text x="203.0" y="284.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">PORTFOLIO</text>
+<text x="203.0" y="304.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">100 MW · GB wind</text>
+<text x="32.0" y="338.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">ASSUMED PRICE</text>
+<text x="32.0" y="358.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">£70/MWh</text>
+<text x="203.0" y="338.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">CANDIDATE CUTOFF</text>
+<text x="203.0" y="358.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">14 Jan · 10:00 GMT</text>
+<path d="M30.0,322.0 L360.0,322.0" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<rect x="20" y="402" width="350" height="365" rx="2" fill="#FCFBF6" stroke="#B9C6BC"/>
+<text x="34.0" y="429.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">DECISION SPACE</text>
+<text x="34.0" y="462.0" font-family="STIX Two Text" font-size="25" font-weight="500" fill="#172E2A" text-anchor="start" letter-spacing="0">The strategy frontier</text>
+<text x="34.0" y="488.0" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Mean daily revenue · £ thousands</text>
+<path d="M80.0,628.0 L342.0,628.0" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<text x="73.0" y="632.0" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">16</text>
+<path d="M80.0,599.8 L342.0,599.8" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<text x="73.0" y="603.8" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">24</text>
+<path d="M80.0,571.5 L342.0,571.5" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<text x="73.0" y="575.5" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">32</text>
+<path d="M80.0,543.2 L342.0,543.2" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<text x="73.0" y="547.2" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">40</text>
+<path d="M80.0,515.0 L342.0,515.0" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<text x="73.0" y="519.0" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">48</text>
+<text x="80.0" y="643.0" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="middle" letter-spacing="0">−20</text>
+<text x="184.8" y="643.0" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="middle" letter-spacing="0">0</text>
+<text x="342.0" y="643.0" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="middle" letter-spacing="0">30</text>
+<path d="M184.8,515.0 L184.8,628.0" fill="none" stroke="#425D55" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<path d="M322.3,606.0 L317.7,605.3 L313.2,604.6 L308.7,604.0 L304.2,603.3 L299.7,602.7 L295.2,602.0 L290.7,601.3 L286.2,600.7 L281.7,600.0 L277.2,599.3 L272.7,598.7 L268.2,598.0 L263.7,597.4 L259.2,596.7 L254.7,596.0 L250.2,595.4 L245.7,594.7 L241.2,594.0 L236.7,593.4 L232.2,592.7 L227.7,592.1 L223.2,591.4 L218.7,590.7 L214.2,590.1 L209.7,589.4 L205.2,588.7 L200.7,588.1 L196.2,587.4 L191.7,586.8 L187.2,586.1 L182.7,585.4 L178.2,584.8 L173.6,584.1 L169.1,583.4 L164.6,582.8 L160.1,582.1 L155.6,581.5 L151.1,580.8 L146.6,580.1 L142.1,579.5 L137.6,578.8 L133.1,578.1 L128.6,577.5 L124.1,576.8 L119.6,576.2 L115.1,575.5 L110.6,574.8 L106.1,574.2 L101.6,573.5 L97.1,572.9 L94.2,572.2 L98.8,571.5 L103.3,570.9 L107.9,570.2 L112.5,569.5 L117.0,568.9 L121.6,568.2 L126.1,567.6 L130.7,566.9 L135.2,566.2 L139.8,565.6 L144.4,564.9 L148.9,564.2 L153.5,563.6 L158.0,562.9 L162.6,562.3 L167.1,561.6 L171.7,560.9 L176.3,560.3 L180.8,559.6 L185.4,558.9 L189.9,558.3 L194.5,557.6 L199.0,557.0 L203.6,556.3 L208.2,555.6 L212.7,555.0 L217.3,554.3 L221.8,553.6 L226.4,553.0 L230.9,552.3 L235.5,551.7 L240.1,551.0 L244.6,550.3 L249.2,549.7 L253.7,549.0 L258.3,548.3 L262.8,547.7 L267.4,547.0 L272.0,546.4 L276.5,545.7 L281.1,545.0 L285.6,544.4 L290.2,543.7 L294.7,543.0 L299.3,542.4 L303.9,541.7 L308.4,541.1 L313.0,540.4 L317.5,539.7" fill="none" stroke="#718678" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<path d="M94.2,572.2 L98.8,571.5 L103.3,570.9 L107.9,570.2 L112.5,569.5 L117.0,568.9 L121.6,568.2 L126.1,567.6 L130.7,566.9 L135.2,566.2 L139.8,565.6 L144.4,564.9 L148.9,564.2 L153.5,563.6 L158.0,562.9 L162.6,562.3 L167.1,561.6 L171.7,560.9 L176.3,560.3 L180.8,559.6 L185.4,558.9 L189.9,558.3 L194.5,557.6 L199.0,557.0 L203.6,556.3 L208.2,555.6 L212.7,555.0 L217.3,554.3 L221.8,553.6 L226.4,553.0 L230.9,552.3 L235.5,551.7 L240.1,551.0 L244.6,550.3 L249.2,549.7 L253.7,549.0 L258.3,548.3 L262.8,547.7 L267.4,547.0 L272.0,546.4 L276.5,545.7 L281.1,545.0 L285.6,544.4 L290.2,543.7 L294.7,543.0 L299.3,542.4 L303.9,541.7 L308.4,541.1 L313.0,540.4 L317.5,539.7" fill="none" stroke="#006859" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="94.2" cy="572.2" r="5" fill="#FCFBF6" stroke="#006859" stroke-width="2.6"/>
+<text x="34.0" y="668.0" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">95% CVaR of daily loss · £ thousands →</text>
+<path d="M34.0,704.0 L51.0,704.0" fill="none" stroke="#006859" stroke-width="2.8" stroke-linejoin="round"/>
+<text x="57.0" y="708.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Efficient</text>
+<circle cx="126.0" cy="704.0" r="4" fill="#FCFBF6" stroke="#006859" stroke-width="2"/>
+<text x="136.0" y="708.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Selected policy</text>
+<path d="M237.0,704.0 L253.0,704.0" fill="none" stroke="#718678" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<text x="260.0" y="708.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Dominated</text>
+<text x="34.0" y="742.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Four equal-weight fixture paths · 101 policies</text>
+<rect x="20" y="785" width="350" height="353" rx="2" fill="#123B34"/>
+<text x="36.0" y="813.0" font-family="Menlo" font-size="11" font-weight="500" fill="#DFEDAC" text-anchor="start" letter-spacing="0.45">RISK PREFERENCE</text>
+<text x="36.0" y="849.0" font-family="STIX Two Text" font-size="27" font-weight="500" fill="#FCFBF6" text-anchor="start" letter-spacing="0">Selected policy</text>
+<text x="36.0" y="909.0" font-family="STIX Two Text" font-size="43" font-weight="400" fill="#DFEDAC" text-anchor="start" letter-spacing="0">λ = 0.25  ▾</text>
+<text x="36.0" y="935.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#FCFBF6" text-anchor="start" letter-spacing="0">Mean revenue less λ × CVaR(loss)</text>
+<text x="36.0" y="973.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Selected hedge ratio</text>
+<text x="354.0" y="973.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">51%</text>
+<path d="M36.0,985.0 L354.0,985.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="36.0" y="1008.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Mean daily revenue</text>
+<text x="354.0" y="1008.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">£31,805</text>
+<path d="M36.0,1020.0 L354.0,1020.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="36.0" y="1043.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">95% CVaR of daily loss</text>
+<text x="354.0" y="1043.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">−£17,285</text>
+<path d="M36.0,1055.0 L354.0,1055.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<rect x="36" y="1079" width="318" height="42" rx="2" fill="#DFEDAC"/>
+<text x="51.0" y="1105.0" font-family="Helvetica Neue" font-size="14" font-weight="600" fill="#123B34" text-anchor="start" letter-spacing="0">Inspect benchmarks</text>
+<text x="339.0" y="1105.0" font-family="Helvetica Neue" font-size="17" font-weight="500" fill="#123B34" text-anchor="end" letter-spacing="0">→</text>
+<text x="20.0" y="1159.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">ISOBAR  ·  RESEARCH DESIGN</text>
+</svg>

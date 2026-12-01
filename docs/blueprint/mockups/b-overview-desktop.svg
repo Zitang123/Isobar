@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1260" height="825" viewBox="0 0 1260 825">
+<title id="title">ISOBAR · Overview · editorial workspace</title><desc id="desc">ILLUSTRATIVE—NOT MODEL OUTPUT. Choose a half-hourly contract for a hypothetical GB wind portfolio. Static design. All numeric examples derive from the visual fixture defined in VISUAL.md.</desc>
+<rect x="0" y="0" width="1260" height="825" rx="0" fill="#F5F3EB"/>
+<rect x="0" y="0" width="1260" height="75" rx="0" fill="#123B34"/>
+<path d="M48,45c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M48,41c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M48,37c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M48,33c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<text x="87.0" y="48.0" font-family="Helvetica Neue" font-size="30" font-weight="700" fill="#FCFBF6" text-anchor="start" letter-spacing="0.7">ISOBAR</text>
+<path d="M241.0,24.0 L241.0,52.0" fill="none" stroke="#658479" stroke-width="1" stroke-linejoin="round"/>
+<text x="263.0" y="45.0" font-family="Helvetica Neue" font-size="15" font-weight="400" fill="#E1EBDD" text-anchor="start" letter-spacing="0">Energy research workspace</text>
+<text x="982.0" y="44.0" font-family="Menlo" font-size="12" font-weight="500" fill="#DFEDAC" text-anchor="start" letter-spacing="0.45">GREAT BRITAIN   •   WIND</text>
+<text x="48.0" y="113.0" font-family="Helvetica Neue" font-size="16" font-weight="650" fill="#006859" text-anchor="start" letter-spacing="0">Overview</text>
+<path d="M48.0,128.0 L120.0,128.0" fill="none" stroke="#006859" stroke-width="3" stroke-linejoin="round"/>
+<text x="158.0" y="113.0" font-family="Helvetica Neue" font-size="16" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Forecast</text>
+<text x="264.0" y="113.0" font-family="Helvetica Neue" font-size="16" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Scenarios</text>
+<text x="376.0" y="113.0" font-family="Helvetica Neue" font-size="16" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Decision</text>
+<text x="476.0" y="113.0" font-family="Helvetica Neue" font-size="16" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Benchmarks</text>
+<text x="607.0" y="113.0" font-family="Helvetica Neue" font-size="16" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Evidence</text>
+<path d="M0.0,130.0 L1260.0,130.0" fill="none" stroke="#B9C6BC" stroke-width="1" stroke-linejoin="round"/>
+<text x="48.0" y="168.0" font-family="Menlo" font-size="12" font-weight="500" fill="#9E4730" text-anchor="start" letter-spacing="0.45">ILLUSTRATIVE—NOT MODEL OUTPUT</text>
+<text x="48.0" y="238.0" font-family="STIX Two Text" font-size="56" font-weight="500" fill="#172E2A" text-anchor="start" letter-spacing="0">The day ahead.</text>
+<text x="48.0" y="272.0" font-family="Helvetica Neue" font-size="18" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Choose a half-hourly contract for a hypothetical GB wind portfolio.</text>
+<rect x="48" y="298" width="1164" height="76" rx="2" fill="#E9EEE2"/>
+<text x="66.0" y="322.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">DELIVERY DAY</text>
+<text x="66.0" y="349.0" font-family="Helvetica Neue" font-size="19" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">15 Jan 2025  ▾</text>
+<text x="355.0" y="322.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">PORTFOLIO</text>
+<text x="355.0" y="349.0" font-family="Helvetica Neue" font-size="19" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">100 MW · GB wind</text>
+<text x="644.0" y="322.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">ASSUMED PRICE</text>
+<text x="644.0" y="349.0" font-family="Helvetica Neue" font-size="19" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">£70/MWh</text>
+<text x="933.0" y="322.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">CANDIDATE CUTOFF</text>
+<text x="933.0" y="349.0" font-family="Helvetica Neue" font-size="19" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">14 Jan · 10:00 GMT</text>
+<path d="M337.0,313.0 L337.0,359.0" fill="none" stroke="#B9C6BC" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M626.0,313.0 L626.0,359.0" fill="none" stroke="#B9C6BC" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M915.0,313.0 L915.0,359.0" fill="none" stroke="#B9C6BC" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="48" y="398" width="742" height="363" rx="2" fill="#FCFBF6" stroke="#B9C6BC"/>
+<text x="71.0" y="425.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">DELIVERY ENERGY</text>
+<text x="71.0" y="458.0" font-family="STIX Two Text" font-size="31" font-weight="500" fill="#172E2A" text-anchor="start" letter-spacing="0">Generation through the day</text>
+<text x="71.0" y="485.0" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">MWh per half-hour  ·  100 MW capacity</text>
+<path d="M117.0,635.0 L758.0,635.0" fill="none" stroke="#B9C6BC" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="110.0" y="639.0" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">0</text>
+<path d="M117.0,576.5 L758.0,576.5" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<text x="110.0" y="580.5" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">25</text>
+<path d="M117.0,518.0 L758.0,518.0" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<text x="110.0" y="522.0" font-family="Menlo" font-size="11" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">50</text>
+<text x="117.0" y="651.0" font-family="Menlo" font-size="10" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">00:00</text>
+<text x="280.7" y="651.0" font-family="Menlo" font-size="10" font-weight="400" fill="#425D55" text-anchor="middle" letter-spacing="0">06:00</text>
+<text x="444.3" y="651.0" font-family="Menlo" font-size="10" font-weight="400" fill="#425D55" text-anchor="middle" letter-spacing="0">12:00</text>
+<text x="608.0" y="651.0" font-family="Menlo" font-size="10" font-weight="400" fill="#425D55" text-anchor="middle" letter-spacing="0">18:00</text>
+<text x="758.0" y="651.0" font-family="Menlo" font-size="10" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">23:30</text>
+<path d="M117.0,617.5 L130.6,617.1 L144.3,616.7 L157.9,616.2 L171.6,615.7 L185.2,615.1 L198.8,614.5 L212.5,614.0 L226.1,613.5 L239.7,613.1 L253.4,612.8 L267.0,612.7 L280.7,612.6 L294.3,612.7 L307.9,612.8 L321.6,613.1 L335.2,613.5 L348.9,614.0 L362.5,614.5 L376.1,615.1 L389.8,615.7 L403.4,616.2 L417.0,616.7 L430.7,617.1 L444.3,617.5 L458.0,617.8 L471.6,618.0 L485.2,618.1 L498.9,618.1 L512.5,618.1 L526.1,618.0 L539.8,617.9 L553.4,617.8 L567.1,617.7 L580.7,617.6 L594.3,617.5 L608.0,617.5 L621.6,617.5 L635.3,617.6 L648.9,617.7 L662.5,617.8 L676.2,617.9 L689.8,618.0 L703.4,618.1 L717.1,618.1 L730.7,618.1 L744.4,618.0 L758.0,617.8 L758.0,575.5 L744.4,576.3 L730.7,576.7 L717.1,576.9 L703.4,576.7 L689.8,576.4 L676.2,576.0 L662.5,575.5 L648.9,575.1 L635.3,574.7 L621.6,574.5 L608.0,574.4 L594.3,574.5 L580.7,574.7 L567.1,575.1 L553.4,575.5 L539.8,576.0 L526.1,576.4 L512.5,576.7 L498.9,576.9 L485.2,576.7 L471.6,576.3 L458.0,575.5 L444.3,574.4 L430.7,572.9 L417.0,571.2 L403.4,569.2 L389.8,567.0 L376.1,564.8 L362.5,562.5 L348.9,560.4 L335.2,558.5 L321.6,556.9 L307.9,555.7 L294.3,555.0 L280.7,554.7 L267.0,555.0 L253.4,555.7 L239.7,556.9 L226.1,558.5 L212.5,560.4 L198.8,562.5 L185.2,564.8 L171.6,567.0 L157.9,569.2 L144.3,571.2 L130.6,572.9 L117.0,574.4Z" fill="#D8E8D9" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M117.0,617.5 L130.6,617.1 L144.3,616.7 L157.9,616.2 L171.6,615.7 L185.2,615.1 L198.8,614.5 L212.5,614.0 L226.1,613.5 L239.7,613.1 L253.4,612.8 L267.0,612.7 L280.7,612.6 L294.3,612.7 L307.9,612.8 L321.6,613.1 L335.2,613.5 L348.9,614.0 L362.5,614.5 L376.1,615.1 L389.8,615.7 L403.4,616.2 L417.0,616.7 L430.7,617.1 L444.3,617.5 L458.0,617.8 L471.6,618.0 L485.2,618.1 L498.9,618.1 L512.5,618.1 L526.1,618.0 L539.8,617.9 L553.4,617.8 L567.1,617.7 L580.7,617.6 L594.3,617.5 L608.0,617.5 L621.6,617.5 L635.3,617.6 L648.9,617.7 L662.5,617.8 L676.2,617.9 L689.8,618.0 L703.4,618.1 L717.1,618.1 L730.7,618.1 L744.4,618.0 L758.0,617.8" fill="none" stroke="#B9C6BC" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M117.0,574.4 L130.6,572.9 L144.3,571.2 L157.9,569.2 L171.6,567.0 L185.2,564.8 L198.8,562.5 L212.5,560.4 L226.1,558.5 L239.7,556.9 L253.4,555.7 L267.0,555.0 L280.7,554.7 L294.3,555.0 L307.9,555.7 L321.6,556.9 L335.2,558.5 L348.9,560.4 L362.5,562.5 L376.1,564.8 L389.8,567.0 L403.4,569.2 L417.0,571.2 L430.7,572.9 L444.3,574.4 L458.0,575.5 L471.6,576.3 L485.2,576.7 L498.9,576.9 L512.5,576.7 L526.1,576.4 L539.8,576.0 L553.4,575.5 L567.1,575.1 L580.7,574.7 L594.3,574.5 L608.0,574.4 L621.6,574.5 L635.3,574.7 L648.9,575.1 L662.5,575.5 L676.2,576.0 L689.8,576.4 L703.4,576.7 L717.1,576.9 L730.7,576.7 L744.4,576.3 L758.0,575.5" fill="none" stroke="#B9C6BC" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M117.0,596.0 L130.6,595.1 L144.3,594.0 L157.9,592.7 L171.6,591.3 L185.2,589.9 L198.8,588.4 L212.5,587.0 L226.1,585.8 L239.7,584.8 L253.4,584.0 L267.0,583.6 L280.7,583.4 L294.3,583.6 L307.9,584.0 L321.6,584.8 L335.2,585.8 L348.9,587.0 L362.5,588.4 L376.1,589.9 L389.8,591.3 L403.4,592.7 L417.0,594.0 L430.7,595.1 L444.3,596.0 L458.0,596.8 L471.6,597.3 L485.2,597.5 L498.9,597.6 L512.5,597.5 L526.1,597.3 L539.8,597.1 L553.4,596.8 L567.1,596.5 L580.7,596.2 L594.3,596.1 L608.0,596.0 L621.6,596.1 L635.3,596.2 L648.9,596.5 L662.5,596.8 L676.2,597.1 L689.8,597.3 L703.4,597.5 L717.1,597.6 L730.7,597.5 L744.4,597.3 L758.0,596.8" fill="none" stroke="#006859" stroke-width="2.7" stroke-linejoin="round"/>
+<path d="M117.0,591.7 L130.6,590.7 L144.3,589.4 L157.9,588.0 L171.6,586.4 L185.2,584.8 L198.8,583.2 L212.5,581.7 L226.1,580.4 L239.7,579.2 L253.4,578.4 L267.0,577.8 L280.7,577.7 L294.3,577.8 L307.9,578.4 L321.6,579.2 L335.2,580.4 L348.9,581.7 L362.5,583.2 L376.1,584.8 L389.8,586.4 L403.4,588.0 L417.0,589.4 L430.7,590.7 L444.3,591.7 L458.0,592.5 L471.6,593.1 L485.2,593.4 L498.9,593.5 L512.5,593.4 L526.1,593.2 L539.8,592.9 L553.4,592.5 L567.1,592.2 L580.7,591.9 L594.3,591.8 L608.0,591.7 L621.6,591.8 L635.3,591.9 L648.9,592.2 L662.5,592.5 L676.2,592.9 L689.8,593.2 L703.4,593.4 L717.1,593.5 L730.7,593.4 L744.4,593.1 L758.0,592.5" fill="none" stroke="#9E4730" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M444.3,518.0 L444.3,635.0" fill="none" stroke="#425D55" stroke-width="0.8" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<circle cx="444.3" cy="596.0" r="3.8" fill="#006859" stroke="#FCFBF6" stroke-width="1.1"/>
+<path d="M71.0,674.0 L86.0,674.0" fill="none" stroke="#83A992" stroke-width="2.7" stroke-linejoin="round"/>
+<text x="92.0" y="678.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">10–90% band</text>
+<path d="M189.0,674.0 L204.0,674.0" fill="none" stroke="#006859" stroke-width="2.7" stroke-linejoin="round"/>
+<text x="210.0" y="678.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Median</text>
+<path d="M272.0,674.0 L287.0,674.0" fill="none" stroke="#9E4730" stroke-width="2.7" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="293.0" y="678.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Contract basis</text>
+<path d="M71.0,696.0 L767.0,696.0" fill="none" stroke="#B9C6BC" stroke-width="1" stroke-linejoin="round"/>
+<text x="71.0" y="723.0" font-family="Helvetica Neue" font-size="13" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">GMT · 48 settlement periods</text>
+<text x="767.0" y="723.0" font-family="Menlo" font-size="13" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">Cursor at 12:00 · SP25</text>
+<rect x="809" y="398" width="403" height="363" rx="2" fill="#123B34"/>
+<text x="831.0" y="426.0" font-family="Menlo" font-size="11" font-weight="500" fill="#DFEDAC" text-anchor="start" letter-spacing="0.45">CONTRACT PREVIEW</text>
+<text x="831.0" y="462.0" font-family="STIX Two Text" font-size="30" font-weight="500" fill="#FCFBF6" text-anchor="start" letter-spacing="0">Contract under review</text>
+<text x="831.0" y="522.0" font-family="STIX Two Text" font-size="49" font-weight="400" fill="#DFEDAC" text-anchor="start" letter-spacing="0">51%</text>
+<text x="831.0" y="548.0" font-family="Helvetica Neue" font-size="15" font-weight="400" fill="#FCFBF6" text-anchor="start" letter-spacing="0">of the illustrative contract basis</text>
+<text x="831.0" y="586.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Risk weight λ</text>
+<text x="1190.0" y="586.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">0.25</text>
+<path d="M831.0,598.0 L1190.0,598.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="831.0" y="621.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Midday volume</text>
+<text x="1190.0" y="621.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">9.4 MWh</text>
+<path d="M831.0,633.0 L1190.0,633.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="831.0" y="656.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Contract shape</text>
+<text x="1190.0" y="656.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">One daily hedge ratio</text>
+<path d="M831.0,668.0 L1190.0,668.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<rect x="831" y="692" width="359" height="42" rx="2" fill="#DFEDAC"/>
+<text x="846.0" y="718.0" font-family="Helvetica Neue" font-size="14" font-weight="600" fill="#123B34" text-anchor="start" letter-spacing="0">Inspect forecast</text>
+<text x="1175.0" y="718.0" font-family="Helvetica Neue" font-size="17" font-weight="500" fill="#123B34" text-anchor="end" letter-spacing="0">→</text>
+<path d="M48.0,785.0 L1212.0,785.0" fill="none" stroke="#B9C6BC" stroke-width="1" stroke-linejoin="round"/>
+<text x="48.0" y="806.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">ISOBAR  ·  RESEARCH DESIGN</text>
+<text x="1212.0" y="806.0" font-family="Menlo" font-size="12" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">Illustrative case   ·   Offline review</text>
+</svg>

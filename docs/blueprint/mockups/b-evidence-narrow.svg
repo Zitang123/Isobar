@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="390" height="1172" viewBox="0 0 390 1172">
+<title id="title">ISOBAR · Evidence · editorial workspace</title><desc id="desc">ILLUSTRATIVE—NOT MODEL OUTPUT. Inspect the origin, availability and assumptions behind the selected view. Static design. All numeric examples derive from the visual fixture defined in VISUAL.md.</desc>
+<rect x="0" y="0" width="390" height="1172" rx="0" fill="#F5F3EB"/>
+<rect x="0" y="0" width="390" height="65" rx="0" fill="#123B34"/>
+<path d="M20,42c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,38c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,34c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,30c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<text x="59.0" y="42.0" font-family="Helvetica Neue" font-size="25" font-weight="700" fill="#FCFBF6" text-anchor="start" letter-spacing="0.7">ISOBAR</text>
+<text x="277.0" y="39.0" font-family="Menlo" font-size="11" font-weight="500" fill="#DFEDAC" text-anchor="start" letter-spacing="0.45">GB  /  WIND</text>
+<text x="20.0" y="94.0" font-family="Helvetica Neue" font-size="17" font-weight="650" fill="#172E2A" text-anchor="start" letter-spacing="0">Evidence</text>
+<text x="370.0" y="94.0" font-family="Helvetica Neue" font-size="14" font-weight="500" fill="#425D55" text-anchor="end" letter-spacing="0">Sections  ▾</text>
+<path d="M0.0,110.0 L390.0,110.0" fill="none" stroke="#B9C6BC" stroke-width="1" stroke-linejoin="round"/>
+<text x="20.0" y="139.0" font-family="Menlo" font-size="11" font-weight="500" fill="#9E4730" text-anchor="start" letter-spacing="0.45">ILLUSTRATIVE—NOT MODEL OUTPUT</text>
+<text x="20.0" y="192.0" font-family="STIX Two Text" font-size="36" font-weight="500" fill="#172E2A" text-anchor="start" letter-spacing="0">Trace the decision.</text>
+<text x="20.0" y="220.0" font-family="Helvetica Neue" font-size="15" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Inspect origin, availability and assumptions</text>
+<text x="20.0" y="240.0" font-family="Helvetica Neue" font-size="15" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">behind the selected view.</text>
+<rect x="20" y="266" width="350" height="114" rx="2" fill="#E9EEE2"/>
+<text x="32.0" y="284.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">DELIVERY DAY</text>
+<text x="32.0" y="304.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">15 Jan 2025  ▾</text>
+<text x="203.0" y="284.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">PORTFOLIO</text>
+<text x="203.0" y="304.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">100 MW · GB wind</text>
+<text x="32.0" y="338.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">ASSUMED PRICE</text>
+<text x="32.0" y="358.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">£70/MWh</text>
+<text x="203.0" y="338.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">CANDIDATE CUTOFF</text>
+<text x="203.0" y="358.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">14 Jan · 10:00 GMT</text>
+<path d="M30.0,322.0 L360.0,322.0" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<rect x="20" y="402" width="350" height="365" rx="2" fill="#FCFBF6" stroke="#B9C6BC"/>
+<text x="34.0" y="429.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">PROVENANCE</text>
+<text x="34.0" y="462.0" font-family="STIX Two Text" font-size="25" font-weight="500" fill="#172E2A" text-anchor="start" letter-spacing="0">Evidence register</text>
+<text x="34.0" y="490.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#9E4730" text-anchor="start" letter-spacing="0">Selected view · design fixture</text>
+<text x="34.0" y="533.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Source family</text>
+<text x="356.0" y="533.0" font-family="Menlo" font-size="14" font-weight="500" fill="#172E2A" text-anchor="end" letter-spacing="0">ISOBAR visual fixture</text>
+<path d="M34.0,545.0 L356.0,545.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="570.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Source revision</text>
+<text x="356.0" y="570.0" font-family="Menlo" font-size="14" font-weight="500" fill="#172E2A" text-anchor="end" letter-spacing="0">visual-fixture.v1</text>
+<path d="M34.0,582.0 L356.0,582.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="607.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Model / split</text>
+<text x="356.0" y="607.0" font-family="Menlo" font-size="14" font-weight="500" fill="#172E2A" text-anchor="end" letter-spacing="0">None / none</text>
+<path d="M34.0,619.0 L356.0,619.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="644.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Market release time</text>
+<text x="356.0" y="644.0" font-family="Menlo" font-size="14" font-weight="500" fill="#172E2A" text-anchor="end" letter-spacing="0">Unavailable</text>
+<path d="M34.0,656.0 L356.0,656.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="681.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Raw market data</text>
+<text x="356.0" y="681.0" font-family="Menlo" font-size="14" font-weight="500" fill="#172E2A" text-anchor="end" letter-spacing="0">Absent</text>
+<path d="M34.0,693.0 L356.0,693.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="742.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Source formulas and assumptions in VISUAL.md.</text>
+<rect x="20" y="785" width="350" height="353" rx="2" fill="#123B34"/>
+<text x="36.0" y="813.0" font-family="Menlo" font-size="11" font-weight="500" fill="#DFEDAC" text-anchor="start" letter-spacing="0.45">AS-OF AUDIT</text>
+<text x="36.0" y="849.0" font-family="STIX Two Text" font-size="27" font-weight="500" fill="#FCFBF6" text-anchor="start" letter-spacing="0">Decision-time check</text>
+<text x="36.0" y="908.0" font-family="STIX Two Text" font-size="42" font-weight="400" fill="#DFEDAC" text-anchor="start" letter-spacing="0">Unverified</text>
+<text x="36.0" y="935.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#FCFBF6" text-anchor="start" letter-spacing="0">Historical release time is required.</text>
+<text x="36.0" y="973.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Issue time</text>
+<text x="354.0" y="973.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">Distinct from release</text>
+<path d="M36.0,985.0 L354.0,985.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="36.0" y="1008.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Cutoff</text>
+<text x="354.0" y="1008.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">14 Jan · 10:00 GMT</text>
+<path d="M36.0,1020.0 L354.0,1020.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="36.0" y="1043.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Eligibility</text>
+<text x="354.0" y="1043.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">Exclude until verified</text>
+<path d="M36.0,1055.0 L354.0,1055.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<rect x="36" y="1079" width="318" height="42" rx="2" fill="#DFEDAC"/>
+<text x="51.0" y="1105.0" font-family="Helvetica Neue" font-size="14" font-weight="600" fill="#123B34" text-anchor="start" letter-spacing="0">Return to overview</text>
+<text x="339.0" y="1105.0" font-family="Helvetica Neue" font-size="17" font-weight="500" fill="#123B34" text-anchor="end" letter-spacing="0">→</text>
+<text x="20.0" y="1159.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">ISOBAR  ·  RESEARCH DESIGN</text>
+</svg>

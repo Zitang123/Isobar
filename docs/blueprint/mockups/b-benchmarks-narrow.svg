@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="390" height="1172" viewBox="0 0 390 1172">
+<title id="title">ISOBAR · Benchmarks · editorial workspace</title><desc id="desc">ILLUSTRATIVE—NOT MODEL OUTPUT. Compare models on identical real holdout days once the audit qualifies them. Static design. No held-out metrics exist.</desc>
+<rect x="0" y="0" width="390" height="1172" rx="0" fill="#F5F3EB"/>
+<rect x="0" y="0" width="390" height="65" rx="0" fill="#123B34"/>
+<path d="M20,42c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,38c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,34c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<path d="M20,30c5,0 7,-9 13,-9s8,7 15,6" fill="none" stroke="#DFEDAC" stroke-width="1.7"/>
+<text x="59.0" y="42.0" font-family="Helvetica Neue" font-size="25" font-weight="700" fill="#FCFBF6" text-anchor="start" letter-spacing="0.7">ISOBAR</text>
+<text x="277.0" y="39.0" font-family="Menlo" font-size="11" font-weight="500" fill="#DFEDAC" text-anchor="start" letter-spacing="0.45">GB  /  WIND</text>
+<text x="20.0" y="94.0" font-family="Helvetica Neue" font-size="17" font-weight="650" fill="#172E2A" text-anchor="start" letter-spacing="0">Benchmarks</text>
+<text x="370.0" y="94.0" font-family="Helvetica Neue" font-size="14" font-weight="500" fill="#425D55" text-anchor="end" letter-spacing="0">Sections  ▾</text>
+<path d="M0.0,110.0 L390.0,110.0" fill="none" stroke="#B9C6BC" stroke-width="1" stroke-linejoin="round"/>
+<text x="20.0" y="139.0" font-family="Menlo" font-size="11" font-weight="500" fill="#9E4730" text-anchor="start" letter-spacing="0.45">ILLUSTRATIVE—NOT MODEL OUTPUT</text>
+<text x="20.0" y="192.0" font-family="STIX Two Text" font-size="36" font-weight="500" fill="#172E2A" text-anchor="start" letter-spacing="0">The comparison.</text>
+<text x="20.0" y="220.0" font-family="Helvetica Neue" font-size="15" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Compare models on identical real holdout</text>
+<text x="20.0" y="240.0" font-family="Helvetica Neue" font-size="15" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">days once the audit qualifies them.</text>
+<rect x="20" y="266" width="350" height="114" rx="2" fill="#E9EEE2"/>
+<text x="32.0" y="284.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">DELIVERY DAY</text>
+<text x="32.0" y="304.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">15 Jan 2025  ▾</text>
+<text x="203.0" y="284.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">PORTFOLIO</text>
+<text x="203.0" y="304.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">100 MW · GB wind</text>
+<text x="32.0" y="338.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">ASSUMED PRICE</text>
+<text x="32.0" y="358.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">£70/MWh</text>
+<text x="203.0" y="338.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">CANDIDATE CUTOFF</text>
+<text x="203.0" y="358.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#172E2A" text-anchor="start" letter-spacing="0">14 Jan · 10:00 GMT</text>
+<path d="M30.0,322.0 L360.0,322.0" fill="none" stroke="#B9C6BC" stroke-width="0.65" stroke-linejoin="round"/>
+<rect x="20" y="402" width="350" height="365" rx="2" fill="#FCFBF6" stroke="#B9C6BC"/>
+<text x="34.0" y="429.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">BENCHMARK PROTOCOL</text>
+<text x="34.0" y="462.0" font-family="STIX Two Text" font-size="25" font-weight="500" fill="#172E2A" text-anchor="start" letter-spacing="0">Held-out comparison</text>
+<text x="34.0" y="489.0" font-family="Helvetica Neue" font-size="14" font-weight="550" fill="#9E4730" text-anchor="start" letter-spacing="0">Qualified real-data evaluation pending</text>
+<text x="34.0" y="528.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">CANDIDATE</text>
+<text x="356.0" y="528.0" font-family="Menlo" font-size="11" font-weight="500" fill="#425D55" text-anchor="end" letter-spacing="0">EVIDENCE</text>
+<path d="M34.0,538.0 L356.0,538.0" fill="none" stroke="#B9C6BC" stroke-width="1" stroke-linejoin="round"/>
+<text x="34.0" y="570.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#172E2A" text-anchor="start" letter-spacing="0">Persistence</text>
+<text x="356.0" y="570.0" font-family="Menlo" font-size="13" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">Unscored</text>
+<path d="M34.0,581.0 L356.0,581.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="611.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#172E2A" text-anchor="start" letter-spacing="0">Seasonal reference</text>
+<text x="356.0" y="611.0" font-family="Menlo" font-size="13" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">Unscored</text>
+<path d="M34.0,622.0 L356.0,622.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="652.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#172E2A" text-anchor="start" letter-spacing="0">NESO residual baseline</text>
+<text x="356.0" y="652.0" font-family="Menlo" font-size="13" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">Unscored</text>
+<path d="M34.0,663.0 L356.0,663.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="693.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#172E2A" text-anchor="start" letter-spacing="0">Probabilistic neural</text>
+<text x="356.0" y="693.0" font-family="Menlo" font-size="13" font-weight="400" fill="#425D55" text-anchor="end" letter-spacing="0">Unscored</text>
+<path d="M34.0,704.0 L356.0,704.0" fill="none" stroke="#B9C6BC" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="34.0" y="742.0" font-family="Helvetica Neue" font-size="12" font-weight="400" fill="#425D55" text-anchor="start" letter-spacing="0">Common eligible days and paired intervals required.</text>
+<rect x="20" y="785" width="350" height="353" rx="2" fill="#123B34"/>
+<text x="36.0" y="813.0" font-family="Menlo" font-size="11" font-weight="500" fill="#DFEDAC" text-anchor="start" letter-spacing="0.45">RELEASE RULE</text>
+<text x="36.0" y="849.0" font-family="STIX Two Text" font-size="27" font-weight="500" fill="#FCFBF6" text-anchor="start" letter-spacing="0">Reading the scores</text>
+<text x="36.0" y="908.0" font-family="STIX Two Text" font-size="43" font-weight="400" fill="#DFEDAC" text-anchor="start" letter-spacing="0">Pending</text>
+<text x="36.0" y="935.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#FCFBF6" text-anchor="start" letter-spacing="0">No holdout run or performance claim.</text>
+<text x="36.0" y="973.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Probability scores</text>
+<text x="354.0" y="973.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">Pinball loss</text>
+<path d="M36.0,985.0 L354.0,985.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="36.0" y="1008.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Decision outcome</text>
+<text x="354.0" y="1008.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">Daily revenue / CVaR</text>
+<path d="M36.0,1020.0 L354.0,1020.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="36.0" y="1043.0" font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#CFDED5" text-anchor="start" letter-spacing="0">Evidence</text>
+<text x="354.0" y="1043.0" font-family="Menlo" font-size="14" font-weight="500" fill="#FCFBF6" text-anchor="end" letter-spacing="0">Paired daily intervals</text>
+<path d="M36.0,1055.0 L354.0,1055.0" fill="none" stroke="#557469" stroke-width="0.7" stroke-linejoin="round"/>
+<rect x="36" y="1079" width="318" height="42" rx="2" fill="#DFEDAC"/>
+<text x="51.0" y="1105.0" font-family="Helvetica Neue" font-size="14" font-weight="600" fill="#123B34" text-anchor="start" letter-spacing="0">Inspect evidence</text>
+<text x="339.0" y="1105.0" font-family="Helvetica Neue" font-size="17" font-weight="500" fill="#123B34" text-anchor="end" letter-spacing="0">→</text>
+<text x="20.0" y="1159.0" font-family="Menlo" font-size="10" font-weight="500" fill="#425D55" text-anchor="start" letter-spacing="0.45">ISOBAR  ·  RESEARCH DESIGN</text>
+</svg>
