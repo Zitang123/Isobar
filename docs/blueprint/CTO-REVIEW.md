@@ -1,0 +1,19 @@
+# CTO Phase 1 decision · 1 December 2026
+
+**Technical disposition: APPROVE FOR CEO SIGN-OFF; Phase 2 fitting remains blocked pending data qualification.** Reviewed engineer commit `90faa94a6cb3b8f8b1d1c098f4e34afdf83dc004`. No authorisation to merge or begin Phase 2 until CEO approves the technical protocol and visual direction.
+
+## Independent review evidence
+- Queried the exact GitHub commit/tree and compared Git blob hashes with all 27 local blueprint files: 27/27 matched. Author linked to Zitang123.
+- Re-ran the arithmetic checker (7 settlement cases, 4 bounds, 3 tail examples, 3 DST calendars and flat-objective identity); re-ran the independent protocol appendix (16 ES identities and 101 hedge choices); integrated document, fixture and template checks passed.
+- Replayed all four engineer-private provider captures from `/tmp/isobar-phase1-captured` against the published ledger; all fields and representation hashes matched. This is replay, not a fresh network acquisition. The observed sample supports a join, not historical public availability or matched metering scope.
+- Re-rendered 14 SVGs via the Qt verifier; 666 text elements passed geometry checks, fixture arithmetic agreed (51% hedge, £31,804.924318 mean and −£17,284.724484 loss ES). Visually inspected A/B comparison, B desktop/mobile strategy frontier and evidence page. These are labelled illustrative, not performance. Browser interaction and accessibility remain Phase 5 gates.
+- Review of technical specification and research protocol confirms signed units, sensible constrained hedge formulation, unbiased comparative design in principle, exact ES definition, calibration/dependence protocol, sealed real test, and replaceable V2 core. No trained model or validated realised performance exists.
+
+## Conditions for the Phase 2 brief
+1. Prioritise a **small hard-case source qualification preflight** before bulk acquisition. Version-specific public release by cutoff, D+7 target vintage availability, compatible effective-dated generation/forecast/capacity population and derivative rights must be proven or explicitly fail. Do not relax them merely to obtain data. The strict candidate coverage/split window may prove infeasible; use only the predeclared fallback or bring a documented pre-fit amendment for approval. No model fitting until the protocol freeze is populated and independently checked.
+2. Implement private-storage exclusion before acquiring raw data: the existing root .gitignore does not yet cover the proposed `var/` paths. Add narrow ignores for raw/catalog/private runs, local credentials and generated private artifacts; verify the staged diff contains no raw restricted data, weights or target labels. Preserve permitted manifests and fixture tests.
+3. Confirm exact chronological window arithmetic and guard days after mature target cutoff; preserve outcome-blind calendar selection, known pre-exposed dates, training-only transforms, no holdout tuning and the actual eligibility mask. The 240-day fallback is descriptive-only. Preserve the original evidence if a protocol amendment is required.
+4. Keep V1 focused: statistical references first, one small own-trained probabilistic neural model later, no optional augmentation or pretrained checkpoint by default. Negative or inconclusive performance is valid. No additional spend.
+
+## CEO decision
+Recommend **Direction B — Decision journal**, for its clear decision narrative and evidence traceability. Phase 1 static design passes, not human usability. Approve the hypothetical 100 MW GB portfolio, illustrative contract price £70/MWh (sensitivity £50/£90), daily 95% loss ES, λ=.25, and preregistered real-data comparison. On CEO approval integrate the review branch and issue the bounded Phase 2 acquisition/qualification and baseline brief. Do not advance otherwise.
