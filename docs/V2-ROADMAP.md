@@ -3,6 +3,12 @@
 
 This is the January programme after the six-day December V1 research sprint, not December's Phase 2. Target a finished, independently reproducible, professionally presented risk analytics research platform, with evidence of readiness for a commercial pilot if obtainable. V2 is the final research version; no V3. No claim of perfection, validated trading performance, or production-grade suitability merely because a deadline has passed. Commercial validation depends on representative contracts, data, operating conditions and actual user feedback; if unavailable, ship a clearly scoped research-grade release and record the specific unmet commercial gate. Preserve V1 and its results before upgrading.
 
+## December research closeout and January entry gate
+
+The CTO accepted Phase 2S engineering and closed the V1 historical modelling track for this sprint. The hour-start signal passed pre-cutoff and alignment checks across 12 observed delivery days, including both clock changes. Full-archive coverage is unknown. Direct serial HTTP failed DNS in the project environment. The authorised browser pilot completed nine requests in 53.84 seconds, implying 168.14 minutes for the remaining 1,349 requests with 25% headroom against the 90-minute cap. Bulk acquisition issued zero requests. The independent reviewer withheld fit permission. Historical fits and validation scores remain at zero. [Phase 2S handover](phase-2s/HANDOVER.md)
+
+At January kickoff, reproduce the archived checks and run the existing nine-request serial pilot on an authorised network-enabled host. For the same remaining work, aim for at most 3.20 seconds per request after rounding, and use the exact gate calculation against the current receipt count. A different acquisition budget or provider route requires a documented feasibility decision and source/version reconciliation. Reuse the immutable receipts, sealed outcome-blind split rules and pinned protocol. Use the actual qualified archive and an independent fit permit before any model fit. Neural training remains dependent on a reproduced real-data baseline. If qualification remains infeasible, carry forward the feasibility findings and narrow the release claims accordingly.
+
 ## Programme calendar (London)
 | Dates | Workstream | Exit gate |
 |---|---|---|
