@@ -1,0 +1,110 @@
+{
+  "approved_historical_release_or_vintage_histories": 0,
+  "days": {
+    "2018-04-17": {
+      "excluded_keys": 48,
+      "expected": 48,
+      "jointly_qualified_slots": 0,
+      "observed_utc_keys": {
+        "A": 0,
+        "F": 5,
+        "P": 0,
+        "Q": 5
+      },
+      "reason_counts_overlapping": {
+        "ambiguous_issue_timezone": 5,
+        "missing_origin_safe_lag_G": 48,
+        "missing_origin_safe_lag_P": 48,
+        "missing_record": 48,
+        "no_eligible_version": 48,
+        "unknown_release": 5,
+        "unproved_version_history": 48
+      }
+    },
+    "2024-03-31": {
+      "excluded_keys": 46,
+      "expected": 46,
+      "jointly_qualified_slots": 0,
+      "observed_utc_keys": {
+        "A": 0,
+        "F": 46,
+        "P": 0,
+        "Q": 46
+      },
+      "reason_counts_overlapping": {
+        "ambiguous_issue_timezone": 46,
+        "missing_origin_safe_lag_G": 46,
+        "missing_origin_safe_lag_P": 46,
+        "missing_record": 46,
+        "no_eligible_version": 46,
+        "unknown_release": 46,
+        "unproved_version_history": 46
+      }
+    },
+    "2024-10-27": {
+      "excluded_keys": 50,
+      "expected": 50,
+      "jointly_qualified_slots": 0,
+      "observed_utc_keys": {
+        "A": 0,
+        "F": 50,
+        "P": 0,
+        "Q": 50
+      },
+      "reason_counts_overlapping": {
+        "ambiguous_issue_timezone": 50,
+        "missing_origin_safe_lag_G": 50,
+        "missing_origin_safe_lag_P": 50,
+        "missing_record": 50,
+        "no_eligible_version": 50,
+        "unknown_release": 50,
+        "unproved_version_history": 50
+      }
+    },
+    "2025-01-15": {
+      "excluded_keys": 48,
+      "expected": 48,
+      "jointly_qualified_slots": 0,
+      "observed_utc_keys": {
+        "A": 1,
+        "F": 3,
+        "P": 1,
+        "Q": 3
+      },
+      "reason_counts_overlapping": {
+        "ambiguous_issue_timezone": 3,
+        "missing_origin_safe_lag_G": 48,
+        "missing_origin_safe_lag_P": 48,
+        "missing_record": 47,
+        "no_eligible_version": 48,
+        "unknown_release": 3,
+        "unproved_version_history": 48
+      }
+    },
+    "2026-11-24": {
+      "excluded_keys": 48,
+      "expected": 48,
+      "jointly_qualified_slots": 0,
+      "observed_utc_keys": {
+        "A": 0,
+        "F": 2,
+        "P": 0,
+        "Q": 2
+      },
+      "reason_counts_overlapping": {
+        "ambiguous_issue_timezone": 2,
+        "missing_origin_safe_lag_G": 48,
+        "missing_origin_safe_lag_P": 48,
+        "missing_record": 48,
+        "no_eligible_version": 48,
+        "unknown_release": 2,
+        "unproved_version_history": 48
+      }
+    }
+  },
+  "qualified_population_mappings": 0,
+  "schema": "isobar.probe-feature-audit/1",
+  "scope": "Bounded receipts only; calendar denominators are complete even for probes that requested only a few rows.",
+  "snapshotted_utc": "2026-12-01T17:25:08.107603+00:00",
+  "status": "BLOCKED"
+}

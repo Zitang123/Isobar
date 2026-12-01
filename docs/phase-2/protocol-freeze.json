@@ -1,0 +1,240 @@
+{
+  "after_single_unsealing": {
+    "independent_verification_and_release_class": null,
+    "metrics_exclusions_and_bootstrap_artifact_sha256": null,
+    "resources_environment_and_reproduction_hash": null,
+    "scoring_event_and_exact_target_hash": null
+  },
+  "freeze_before_fit": {
+    "actual_fit_guard_calibration_validation_test_ranges": null,
+    "all_known_exposed_dates_and_reviewer_attestation_sha256": "331f514bb5a5f385c7d7bc118c6def995c0b793afa6c1cee6c3dc22618d84a17",
+    "code_commit_and_dependency_lock_sha256": "68a69e7dad3fe8078b9783b9371b55be71455a051d300f28d282d621d07fa38b",
+    "coverage_audit_and_window_attempts_sha256": "3e904898a6b3fd76bd63c1c5a9b6ebebd8aa796b2166973855ccaee2fb1ab974",
+    "feature_availability_proof_manifest_sha256": "60486d86d35db8879a38ccc22b12b33c3439e6b6db1a42af7c4dbf856bc964e3",
+    "optional_augmentation_enabled_and_reason": {
+      "enabled": false,
+      "reason": "Outside Phase 2"
+    },
+    "optional_comparator_identity_or_explicit_none": "none",
+    "ordered_eligible_days_keys_sha256": null,
+    "protocol_spec_sha256": "9589e33524d628669040c6ad941b80d0e6d78b75487744a85d4a9088bb22cab8",
+    "qualified_population_crosswalk_sha256": null,
+    "raw_and_vintage_manifest_sha256": "1b82476403b56f8c67f21ed46ca8ff4e9acca11db6a37788a08d8f5275749715",
+    "reviewer_and_approval_timestamp_utc": null,
+    "run_id": "p2-20261201",
+    "sealed_target_policy_and_access_ledger_sha256": "331f514bb5a5f385c7d7bc118c6def995c0b793afa6c1cee6c3dc22618d84a17",
+    "source_licence_and_attribution_register_sha256": "a0d4ed87359c1ccd486fd995a1b9b2b3b8261b64de9dc26f7512093a749eaeea",
+    "source_snapshot_utc": "2026-12-01T17:25:08.107603Z",
+    "split_boundaries_sha256": null,
+    "timezone_database_and_runtime_versions": {
+      "python": "3.13.2",
+      "tzdb": "2026f"
+    },
+    "transform_feature_and_model_manifests_sha256": null
+  },
+  "freeze_before_test_scoring": {
+    "decision_outputs_all_test_origins_sha256": null,
+    "final_model_candidate_registry_sha256": null,
+    "independent_reviewer_and_timestamp_utc": null,
+    "model_calibrator_donor_manifest_sha256": null,
+    "paired_calendar_and_bootstrap_config_sha256": null,
+    "validation_evidence_and_all_failures_sha256": null
+  },
+  "freeze_review": {
+    "approval_sha256": null,
+    "candidate_sha256": null,
+    "issues": [
+      "No qualified outcome-blind calendar window",
+      "Missing or unreadable evidence bytes: qualified_population_crosswalk_sha256",
+      "Missing or unreadable evidence bytes: ordered_eligible_days_keys_sha256",
+      "Missing or unreadable evidence bytes: split_boundaries_sha256",
+      "Missing or unreadable evidence bytes: transform_feature_and_model_manifests_sha256"
+    ]
+  },
+  "immutable_rules": {
+    "budget": {
+      "allow_gpu_or_api_requirement": false,
+      "cpu_threads_max": 4,
+      "fit_minutes_max": 60,
+      "incremental_gbp": 0,
+      "mandatory_post_acquisition_wall_hours_max": 4,
+      "max_optional_external_comparators": 1,
+      "rss_gib_max": 4
+    },
+    "calibration": "per target pooled calibration-block randomized PIT CDF with monotone piecewise linear midrank mapping and endpoint anchors",
+    "calibration_days": 180,
+    "candidate_first_day": "2024-01-01",
+    "candidate_last_day": "2026-11-29",
+    "complete_days_fraction_min_per_season_with_at_least_14_calendar_days": 0.9,
+    "complete_days_fraction_min_per_split": 0.95,
+    "complete_primary_predictions_fraction_required": 1,
+    "confirmatory_min_loss_tail_day_equivalents": 15,
+    "confirmatory_min_seven_day_block_equivalents": 30,
+    "continuous_complete_test_days_min": 180,
+    "day_lengths": [
+      46,
+      48,
+      50
+    ],
+    "decision": {
+      "aggregate_utility": "mean(daily revenue)-lambda*ES_0.95(-daily revenue)",
+      "es_boundary": "include fractional mass at tail cutoff",
+      "frontier_lambdas": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1
+      ],
+      "h_max": 1,
+      "h_min": 0,
+      "h_step": 0.01,
+      "loss_alpha": 0.95,
+      "portfolio_mw": 100,
+      "primary_K_gbp_per_mwh_illustrative": 70,
+      "primary_difference": "real-only MLP optimized minus official-residual optimized, on the same frozen historical days",
+      "primary_lambda": 0.25,
+      "reference_strategies": [
+        "zero_contract",
+        "constant_50_mw",
+        "full_official_forecast"
+      ],
+      "secondary_K_gbp_per_mwh_illustrative": [
+        50,
+        90
+      ],
+      "shape": "B=50*F/Q MWh; C=h*B",
+      "tie_rule": "smallest h within tolerance of maximum",
+      "tie_tolerance_gbp_per_day": 0.01
+    },
+    "fit_days_min": 365,
+    "guard_days_each": 8,
+    "known_exposed_days_minimum": [
+      "2025-01-15"
+    ],
+    "label_deadline": "D+7T12:00 local; latest published compatible indicative price and metered energy by that time",
+    "mandatory_models": [
+      "persistence",
+      "seasonal",
+      "official_residual",
+      "mlp_mixture_beta_student_t_real_only"
+    ],
+    "matched_period_fraction_min_per_split": 0.95,
+    "max_consecutive_ineligible_test_days": 3,
+    "model_configuration": {
+      "activation": "tanh",
+      "batch_size_days": 32,
+      "energy_distribution": "zero-one-inflated beta on G/50",
+      "energy_shape_floor": 0.01,
+      "epochs": 20,
+      "hidden_widths": [
+        32,
+        32
+      ],
+      "learning_rate": 0.001,
+      "loss": "equal target-weight marginal NLL; equal slot weight within day, equal day weight",
+      "max_lag_lookback_days": 14,
+      "model_tuning_trials": 0,
+      "optimizer": "Adam",
+      "preprocessing_sd_floor": 1e-06,
+      "price_degrees_of_freedom": 4,
+      "price_distribution": "location-scale Student t on standardized signed price",
+      "price_scale_floor": 0.01,
+      "residual_cell_n_min": 30
+    },
+    "origin": "D-1T10:00 local",
+    "period_hours": 0.5,
+    "population": "hypothetical 100 MW GB wind portfolio scaled by compatible national metered capacity",
+    "rolling_validation_subperiod_days": [
+      30,
+      30,
+      30
+    ],
+    "scenario": {
+      "dst_fallback": "H contiguous UTC half-hours starting at calibration midnight; eligible H-length training windows only; flag approximation",
+      "method": "paired half-hourly calibration PIT paths reordered into calibrated marginal quantiles by donor rank",
+      "paths": 1000,
+      "unique_eligible_start_days_min": 100
+    },
+    "scoring": {
+      "bootstrap_method": "paired overlapping moving calendar-day blocks with masks; percentile interval",
+      "bootstrap_replicates": 2000,
+      "central_90_calibration_warning_abs_error_gt": 0.05,
+      "central_coverage": [
+        0.5,
+        0.8,
+        0.9
+      ],
+      "confidence": 0.95,
+      "confirmatory_rule": "CI lower>0 higher utility; CI upper<0 lower; else inconclusive. All eligibility, tail and stability gates apply.",
+      "joint_energy_score_mc_pairs": 512,
+      "pinball_quantiles": [
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        0.95
+      ],
+      "primary_block_days": 7,
+      "sensitivity_block_days": [
+        3,
+        14
+      ],
+      "sparse_diagnostic_cell_below_days": 30,
+      "tail_regime_training_quantiles": [
+        0.1,
+        0.9
+      ]
+    },
+    "seed_derivation": "First 8 bytes of SHA-256 over UTF-8 JSON array [purpose_seed, UTC_day_or_split_id, variable_or_common, model_or_common, UTC_slot_or_index] serialized with no whitespace, interpreted unsigned big-endian; use PCG64 for NumPy draws and log library version. Model seed is the literal integer. Paired methods share donor draws and bootstrap indices.",
+    "seeds": {
+      "donor_paths": 1731,
+      "joint_energy_score": 1734,
+      "model": 1729,
+      "optional_augmentation": 1735,
+      "paired_bootstrap": 1733,
+      "pit_ties": 1730,
+      "validation_scenario_sensitivity": 1732
+    },
+    "split_order": [
+      "fit",
+      "guard_1",
+      "calibration",
+      "guard_2",
+      "validation",
+      "guard_3",
+      "test"
+    ],
+    "synthetic": {
+      "augmentation_default": false,
+      "controls": "identical optimizer steps, initialization, architecture, real calibration/validation/test, masks, prices, risk, random seeds and scenario budgets",
+      "fixtures_and_stresses_allowed": true,
+      "generator": "fit-only conditional whole-day paired residual transplant onto distinct real training anchor inputs; same season, day type, H and fit mean-basis quintile; energy around official basis, price around fit seasonal centre; reject entire invalid path",
+      "generator_checks": {
+        "max_absolute_event_frequency_difference": 0.03,
+        "max_absolute_spearman_difference": 0.15,
+        "max_proposals_per_anchor": 20,
+        "min_anchor_acceptance": 0.9,
+        "min_donors_per_cell": 10,
+        "undefined_check": "fail"
+      },
+      "optional_synthetic_share_of_minibatch_days": 0.2,
+      "retention_gate": "real test paired bootstrap upper endpoint <0 for normalized equally weighted pinball difference; upper endpoints <=0 for both absolute coverage-error increases and loss-ES increase; main tail-count rule passes",
+      "synthetic_headline_evaluation_allowed": false,
+      "validation_gate": "both pinballs nonworse and at least one better; both absolute 90% coverage errors and loss ES nonworse"
+    },
+    "test_date_overlap_with_preexposed_outcomes_max": 0,
+    "test_days_fallback": 240,
+    "test_days_preferred": 365,
+    "timezone": "Europe/London",
+    "unresolved_physical_or_vintage_conflicts_in_included_rows_max": 0,
+    "validation_days": 90,
+    "window_search": "latest mature calendar end then descending month-ends; 365 then 240 test days at each anchor; only audit flags may select a window"
+  },
+  "proposal_date": "2026-12-01",
+  "schema": "isobar.research-freeze/1.0",
+  "specification": "RESEARCH-PROTOCOL.md",
+  "state": "INCOMPLETE_NO_FIT"
+}

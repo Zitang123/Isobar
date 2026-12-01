@@ -1,0 +1,390 @@
+{
+  "bulk_acquired": false,
+  "probes": {
+    "autumn": {
+      "attribution": "Supported by National Energy SO Open Data",
+      "body_sha256": "5e6aacd7c04b8daf5bcc5e239408a4c6490c2936ea1d31f2d0b4755c5ce0a796",
+      "bytes": 11115,
+      "capture_class": "displayed_json",
+      "decoded_primary_rows": 50,
+      "definitely_late_issues": 0,
+      "first_key": "2024-10-26T23:00:00+00:00",
+      "headers": null,
+      "id": "autumn",
+      "issued_literals": [
+        "2024-10-26T08:49:36"
+      ],
+      "last_key": "2024-10-27T23:30:00+00:00",
+      "provider_reported_total": 50,
+      "public_release_proven_count": 0,
+      "rejections": {},
+      "request": {
+        "dataset": "forecast",
+        "date": "2024-10-27",
+        "parser": "neso/1",
+        "source": "NESO",
+        "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222024-10-27%22%7D&limit=50"
+      },
+      "retrieved_utc": "2026-12-01T17:17:25.369Z",
+      "returned_order_is_chronological": false,
+      "rows": 50,
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 50,
+      "whole_settlement_day_keys": true
+    },
+    "fuel_publication": {
+      "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026.",
+      "body_sha256": "e95e36c6ac79b02991e9ca4e367322821753660acafb4f3bd79da713c823794f",
+      "bytes": 190,
+      "capture_class": "browser_download",
+      "decoded_primary_rows": 1,
+      "first_key": "2025-01-15T00:00:00+00:00",
+      "headers": null,
+      "id": "fuel_publication",
+      "last_key": "2025-01-15T00:00:00+00:00",
+      "rejections": {},
+      "request": {
+        "dataset": "wind",
+        "date": "2025-01-15",
+        "expected_start": "2025-01-15T00:00:00Z",
+        "parser": "insights/1",
+        "source": "Elexon",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?publishDateTimeFrom=2025-01-15T00:30:00Z&publishDateTimeTo=2025-01-15T00:30:01Z&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-01T17:25:08.107603+00:00",
+      "returned_order_is_chronological": true,
+      "rows": 1,
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 1
+    },
+    "late": {
+      "attribution": "Supported by National Energy SO Open Data",
+      "body_sha256": "00b7227083bf75c128bf99124e1bc30c8afca609730610f08a8b0d4e33818614",
+      "bytes": 2822,
+      "capture_class": "displayed_json",
+      "decoded_primary_rows": 5,
+      "definitely_late_issues": 5,
+      "first_key": "2018-04-16T23:00:00+00:00",
+      "headers": null,
+      "id": "late",
+      "issued_literals": [
+        "2018-04-19T08:05:35"
+      ],
+      "last_key": "2018-04-17T01:00:00+00:00",
+      "provider_reported_total": 151419,
+      "public_release_proven_count": 0,
+      "rejections": {},
+      "request": {
+        "dataset": "forecast",
+        "date": null,
+        "parser": "neso/1",
+        "source": "NESO",
+        "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&limit=5"
+      },
+      "retrieved_utc": "2026-12-01T17:17:35.463Z",
+      "returned_order_is_chronological": true,
+      "rows": 5,
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 5,
+      "whole_settlement_day_keys": false
+    },
+    "matched": {
+      "attribution": "Supported by National Energy SO Open Data",
+      "body_sha256": "e1b9e9c7f47904cf35b0d393fbbfe58cf32f92caf98a3935472401d2b0ea209b",
+      "bytes": 2606,
+      "capture_class": "displayed_json",
+      "decoded_primary_rows": 3,
+      "definitely_late_issues": 0,
+      "first_key": "2025-01-15T00:00:00+00:00",
+      "headers": null,
+      "id": "matched",
+      "issued_literals": [
+        "2025-01-14T08:49:37"
+      ],
+      "last_key": "2025-01-15T01:00:00+00:00",
+      "provider_reported_total": 48,
+      "public_release_proven_count": 0,
+      "rejections": {},
+      "request": {
+        "dataset": "forecast",
+        "date": "2025-01-15",
+        "parser": "neso/1",
+        "source": "NESO",
+        "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222025-01-15%22%7D&limit=3"
+      },
+      "retrieved_utc": "2026-12-01T17:17:35.864Z",
+      "returned_order_is_chronological": true,
+      "rows": 3,
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 3,
+      "whole_settlement_day_keys": false
+    },
+    "outturn": {
+      "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026.",
+      "body_sha256": "e95e36c6ac79b02991e9ca4e367322821753660acafb4f3bd79da713c823794f",
+      "bytes": 190,
+      "capture_class": "browser_download",
+      "decoded_primary_rows": 1,
+      "first_key": "2025-01-15T00:00:00+00:00",
+      "headers": null,
+      "id": "outturn",
+      "last_key": "2025-01-15T00:00:00+00:00",
+      "rejections": {},
+      "request": {
+        "dataset": "wind",
+        "date": "2025-01-15",
+        "parser": "insights/1",
+        "source": "Elexon",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2025-01-15&settlementDateTo=2025-01-15&settlementPeriod=1&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-01T17:16:09.273751+00:00",
+      "returned_order_is_chronological": true,
+      "rows": 1,
+      "sample_vintages": [
+        {
+          "calculation_created_utc": null,
+          "publish_utc": "2025-01-15T00:30:00+00:00"
+        }
+      ],
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 1
+    },
+    "prearchive": {
+      "attribution": "Supported by National Energy SO Open Data",
+      "body_sha256": "552881818fc9ccf60e033e885ce5ff1e4191b79a54dc8c9b6816a834fefb3dc4",
+      "bytes": 2066,
+      "capture_class": "displayed_json",
+      "decoded_primary_rows": 0,
+      "definitely_late_issues": 0,
+      "first_key": null,
+      "headers": null,
+      "id": "prearchive",
+      "issued_literals": [],
+      "last_key": null,
+      "provider_reported_total": 0,
+      "public_release_proven_count": 0,
+      "rejections": {},
+      "request": {
+        "dataset": "forecast",
+        "date": "2018-04-16",
+        "parser": "neso/1",
+        "source": "NESO",
+        "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222018-04-16%22%7D&limit=2"
+      },
+      "retrieved_utc": "2026-12-01T17:17:35.182Z",
+      "returned_order_is_chronological": true,
+      "rows": 0,
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 0,
+      "whole_settlement_day_keys": false
+    },
+    "price": {
+      "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026.",
+      "body_sha256": "263d0941e521893e1d8b9e753706fe0f05082051fb256e8ff2b90d5bef03d12a",
+      "bytes": 944,
+      "capture_class": "browser_download",
+      "decoded_primary_rows": 1,
+      "first_key": "2025-01-15T00:00:00+00:00",
+      "headers": null,
+      "id": "price",
+      "last_key": "2025-01-15T00:00:00+00:00",
+      "rejections": {},
+      "request": {
+        "dataset": "price",
+        "date": "2025-01-15",
+        "parser": "insights/1",
+        "source": "Elexon",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2025-01-15/1"
+      },
+      "retrieved_utc": "2026-12-01T17:15:22.108663+00:00",
+      "returned_order_is_chronological": true,
+      "rows": 1,
+      "sample_vintages": [
+        {
+          "calculation_created_utc": "2025-01-16T00:44:43+00:00",
+          "publish_utc": null
+        }
+      ],
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 1
+    },
+    "recent": {
+      "attribution": "Supported by National Energy SO Open Data",
+      "body_sha256": "58b9667a72bc337dbc109246fa3f577e17d4c0b44b08543ec012ba4008fc05ed",
+      "bytes": 2428,
+      "capture_class": "displayed_json",
+      "decoded_primary_rows": 2,
+      "definitely_late_issues": 2,
+      "first_key": "2026-11-24T00:00:00+00:00",
+      "headers": null,
+      "id": "recent",
+      "issued_literals": [
+        "2026-11-24T08:45:00"
+      ],
+      "last_key": "2026-11-24T00:30:00+00:00",
+      "provider_reported_total": 48,
+      "public_release_proven_count": 0,
+      "rejections": {},
+      "request": {
+        "dataset": "forecast",
+        "date": "2026-11-24",
+        "parser": "neso/1",
+        "source": "NESO",
+        "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222026-11-24%22%7D&limit=2"
+      },
+      "retrieved_utc": "2026-12-01T17:17:34.833Z",
+      "returned_order_is_chronological": true,
+      "rows": 2,
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 2,
+      "whole_settlement_day_keys": false
+    },
+    "spring": {
+      "attribution": "Supported by National Energy SO Open Data",
+      "body_sha256": "b83ccba720de949207a7c1823139d88a4d7c908742647e60976e26c6ce4d1122",
+      "bytes": 10387,
+      "capture_class": "displayed_json",
+      "decoded_primary_rows": 46,
+      "definitely_late_issues": 0,
+      "first_key": "2024-03-31T00:00:00+00:00",
+      "headers": null,
+      "id": "spring",
+      "issued_literals": [
+        "2024-03-30T08:50:32"
+      ],
+      "last_key": "2024-03-31T22:30:00+00:00",
+      "provider_reported_total": 46,
+      "public_release_proven_count": 0,
+      "rejections": {},
+      "request": {
+        "dataset": "forecast",
+        "date": "2024-03-31",
+        "parser": "neso/1",
+        "source": "NESO",
+        "url": "https://api.neso.energy/api/3/action/datastore_search?resource_id=7524ec65-f782-4258-aaf8-5b926c17b966&filters=%7B%22Date%22%3A%222024-03-31%22%7D&limit=50"
+      },
+      "retrieved_utc": "2026-12-01T17:17:24.749Z",
+      "returned_order_is_chronological": false,
+      "rows": 46,
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 46,
+      "whole_settlement_day_keys": true
+    },
+    "summary": {
+      "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026.",
+      "body_sha256": "705c0a22c8e318a80dcde448b9407b4609347407b0bfbdf31ffb6158f6c7a522",
+      "bytes": 440,
+      "capture_class": "displayed_json",
+      "decoded_primary_rows": 1,
+      "first_key": "2025-01-15T00:00:00+00:00",
+      "headers": null,
+      "id": "summary",
+      "last_key": "2025-01-15T00:00:00+00:00",
+      "rejections": {},
+      "request": {
+        "dataset": "price-summary",
+        "date": "2025-01-15",
+        "parser": "insights/1",
+        "source": "Elexon",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/summary/2025-01-15/1"
+      },
+      "retrieved_utc": "2026-12-01T17:17:36.660Z",
+      "returned_order_is_chronological": true,
+      "rows": 1,
+      "sample_vintages": [
+        {
+          "calculation_created_utc": "2025-01-16T00:44:43+00:00",
+          "publish_utc": null
+        }
+      ],
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 1
+    },
+    "windfor": {
+      "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026.",
+      "body_sha256": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0",
+      "bytes": 11,
+      "capture_class": "browser_download",
+      "decoded_primary_rows": 0,
+      "first_key": null,
+      "headers": null,
+      "id": "windfor",
+      "last_key": null,
+      "rejections": {},
+      "request": {
+        "dataset": "windfor",
+        "date": "2025-01-15",
+        "parser": "insights/1",
+        "source": "Elexon",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2025-01-14T08:25Z&publishDateTimeTo=2025-01-14T08:35Z"
+      },
+      "retrieved_utc": "2026-12-01T17:16:12.449626+00:00",
+      "returned_order_is_chronological": true,
+      "rows": 0,
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 0
+    },
+    "windfor_wide": {
+      "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026.",
+      "body_sha256": "0510f4d19e3b77bed5d0518367804fbc6c74aeb3c3dfd81467a60dc802f804a3",
+      "bytes": 16406,
+      "capture_class": "browser_download",
+      "decoded_primary_rows": 146,
+      "first_key": "2025-01-13T21:00:00+00:00",
+      "headers": null,
+      "id": "windfor_wide",
+      "last_key": "2025-01-16T21:00:00+00:00",
+      "rejections": {},
+      "request": {
+        "dataset": "windfor",
+        "date": "2025-01-15",
+        "parser": "insights/1",
+        "source": "Elexon",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2025-01-14T06:00Z&publishDateTimeTo=2025-01-14T10:00Z"
+      },
+      "retrieved_utc": "2026-12-01T17:17:04.862734+00:00",
+      "returned_order_is_chronological": false,
+      "rows": 146,
+      "sample_vintages": [
+        {
+          "calculation_created_utc": null,
+          "publish_utc": "2025-01-14T09:30:00+00:00"
+        },
+        {
+          "calculation_created_utc": null,
+          "publish_utc": "2025-01-14T07:30:00+00:00"
+        }
+      ],
+      "schema": 1,
+      "snapshot": "p2-20261201",
+      "status": null,
+      "unique_utc": 73
+    }
+  },
+  "qualified_intervals": 0,
+  "rows_are_probe_counts_not_archive_coverage": true,
+  "schema": "isobar.bounded-preflight/1",
+  "snapshot": "p2-20261201"
+}

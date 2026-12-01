@@ -1,0 +1,1843 @@
+{
+  "days": 1059,
+  "expected_slots": 50832,
+  "interpretation": "Empty admitted mask after Gate A; unprobed dates have unknown raw coverage.",
+  "monthly_denominators": {
+    "2024-01": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2024-02": {
+      "days": 29,
+      "expected_slots": 1392,
+      "qualified_slots": 0
+    },
+    "2024-03": {
+      "days": 31,
+      "expected_slots": 1486,
+      "qualified_slots": 0
+    },
+    "2024-04": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2024-05": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2024-06": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2024-07": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2024-08": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2024-09": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2024-10": {
+      "days": 31,
+      "expected_slots": 1490,
+      "qualified_slots": 0
+    },
+    "2024-11": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2024-12": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2025-01": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2025-02": {
+      "days": 28,
+      "expected_slots": 1344,
+      "qualified_slots": 0
+    },
+    "2025-03": {
+      "days": 31,
+      "expected_slots": 1486,
+      "qualified_slots": 0
+    },
+    "2025-04": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2025-05": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2025-06": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2025-07": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2025-08": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2025-09": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2025-10": {
+      "days": 31,
+      "expected_slots": 1490,
+      "qualified_slots": 0
+    },
+    "2025-11": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2025-12": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2026-01": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2026-02": {
+      "days": 28,
+      "expected_slots": 1344,
+      "qualified_slots": 0
+    },
+    "2026-03": {
+      "days": 31,
+      "expected_slots": 1486,
+      "qualified_slots": 0
+    },
+    "2026-04": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2026-05": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2026-06": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2026-07": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2026-08": {
+      "days": 31,
+      "expected_slots": 1488,
+      "qualified_slots": 0
+    },
+    "2026-09": {
+      "days": 30,
+      "expected_slots": 1440,
+      "qualified_slots": 0
+    },
+    "2026-10": {
+      "days": 31,
+      "expected_slots": 1490,
+      "qualified_slots": 0
+    },
+    "2026-11": {
+      "days": 24,
+      "expected_slots": 1152,
+      "qualified_slots": 0
+    }
+  },
+  "schema": "isobar.negative-qualification/1",
+  "search": {
+    "attempts": [
+      {
+        "anchor": "2026-11-24",
+        "blocks": {
+          "calibration": {
+            "calendar_days": 180,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 180
+            },
+            "expected_slots": 8638,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 180,
+            "seasons_calendar_complete": {
+              "2025-DJF": [
+                17,
+                0
+              ],
+              "2025-JJA": [
+                71,
+                0
+              ],
+              "2025-MAM": [
+                92,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-08-18T09:00:00Z"
+          },
+          "fit": {
+            "calendar_days": 400,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 400
+            },
+            "expected_slots": 19200,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 400,
+            "seasons_calendar_complete": {
+              "2024-DJF": [
+                60,
+                0
+              ],
+              "2024-JJA": [
+                92,
+                0
+              ],
+              "2024-MAM": [
+                92,
+                0
+              ],
+              "2024-SON": [
+                91,
+                0
+              ],
+              "2025-DJF": [
+                65,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-02-11T10:00:00Z"
+          },
+          "test": {
+            "calendar_days": 365,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 365
+            },
+            "expected_slots": 17520,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 365,
+            "seasons_calendar_complete": {
+              "2025-SON": [
+                6,
+                0
+              ],
+              "2026-DJF": [
+                90,
+                0
+              ],
+              "2026-JJA": [
+                92,
+                0
+              ],
+              "2026-MAM": [
+                92,
+                0
+              ],
+              "2026-SON": [
+                85,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-12-01T17:25:08.107603Z"
+          },
+          "validation": {
+            "calendar_days": 90,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 90
+            },
+            "expected_slots": 4322,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 90,
+            "seasons_calendar_complete": {
+              "2025-JJA": [
+                13,
+                0
+              ],
+              "2025-SON": [
+                77,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-11-24T10:00:00Z"
+          }
+        },
+        "fit_calendar_days": 400,
+        "ranges": {
+          "calibration": [
+            "2025-02-12",
+            "2025-08-10"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2025-02-03"
+          ],
+          "guard_1": [
+            "2025-02-04",
+            "2025-02-11"
+          ],
+          "guard_2": [
+            "2025-08-11",
+            "2025-08-18"
+          ],
+          "guard_3": [
+            "2025-11-17",
+            "2025-11-24"
+          ],
+          "test": [
+            "2025-11-25",
+            "2026-11-24"
+          ],
+          "validation": [
+            "2025-08-19",
+            "2025-11-16"
+          ]
+        },
+        "reasons": [
+          "fit:matched_half_hours_below_95pct",
+          "fit:complete_days_below_95pct",
+          "fit:2024-DJF:complete_days_below_90pct",
+          "fit:2024-MAM:complete_days_below_90pct",
+          "fit:2024-JJA:complete_days_below_90pct",
+          "fit:2024-SON:complete_days_below_90pct",
+          "fit:2025-DJF:complete_days_below_90pct",
+          "calibration:matched_half_hours_below_95pct",
+          "calibration:complete_days_below_95pct",
+          "calibration:2025-DJF:complete_days_below_90pct",
+          "calibration:2025-MAM:complete_days_below_90pct",
+          "calibration:2025-JJA:complete_days_below_90pct",
+          "validation:matched_half_hours_below_95pct",
+          "validation:complete_days_below_95pct",
+          "validation:2025-SON:complete_days_below_90pct",
+          "test:matched_half_hours_below_95pct",
+          "test:complete_days_below_95pct",
+          "test:2026-DJF:complete_days_below_90pct",
+          "test:2026-MAM:complete_days_below_90pct",
+          "test:2026-JJA:complete_days_below_90pct",
+          "test:2026-SON:complete_days_below_90pct",
+          "test_complete_run_shorter_than_180_days",
+          "test_gap_longer_than_3_days"
+        ],
+        "test_calendar_days": 365
+      },
+      {
+        "anchor": "2026-11-24",
+        "blocks": {
+          "calibration": {
+            "calendar_days": 180,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 180
+            },
+            "expected_slots": 8642,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 180,
+            "seasons_calendar_complete": {
+              "2025-JJA": [
+                76,
+                0
+              ],
+              "2025-SON": [
+                91,
+                0
+              ],
+              "2026-DJF": [
+                13,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-12-21T10:00:00Z"
+          },
+          "fit": {
+            "calendar_days": 525,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 525
+            },
+            "expected_slots": 25198,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 525,
+            "seasons_calendar_complete": {
+              "2024-DJF": [
+                60,
+                0
+              ],
+              "2024-JJA": [
+                92,
+                0
+              ],
+              "2024-MAM": [
+                92,
+                0
+              ],
+              "2024-SON": [
+                91,
+                0
+              ],
+              "2025-DJF": [
+                90,
+                0
+              ],
+              "2025-JJA": [
+                8,
+                0
+              ],
+              "2025-MAM": [
+                92,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-06-16T09:00:00Z"
+          },
+          "test": {
+            "calendar_days": 240,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 240
+            },
+            "expected_slots": 11522,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 240,
+            "seasons_calendar_complete": {
+              "2026-JJA": [
+                92,
+                0
+              ],
+              "2026-MAM": [
+                63,
+                0
+              ],
+              "2026-SON": [
+                85,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-12-01T17:25:08.107603Z"
+          },
+          "validation": {
+            "calendar_days": 90,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 90
+            },
+            "expected_slots": 4320,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 90,
+            "seasons_calendar_complete": {
+              "2026-DJF": [
+                69,
+                0
+              ],
+              "2026-MAM": [
+                21,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-03-29T09:00:00Z"
+          }
+        },
+        "fit_calendar_days": 525,
+        "ranges": {
+          "calibration": [
+            "2025-06-17",
+            "2025-12-13"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2025-06-08"
+          ],
+          "guard_1": [
+            "2025-06-09",
+            "2025-06-16"
+          ],
+          "guard_2": [
+            "2025-12-14",
+            "2025-12-21"
+          ],
+          "guard_3": [
+            "2026-03-22",
+            "2026-03-29"
+          ],
+          "test": [
+            "2026-03-30",
+            "2026-11-24"
+          ],
+          "validation": [
+            "2025-12-22",
+            "2026-03-21"
+          ]
+        },
+        "reasons": [
+          "fit:matched_half_hours_below_95pct",
+          "fit:complete_days_below_95pct",
+          "fit:2024-DJF:complete_days_below_90pct",
+          "fit:2024-MAM:complete_days_below_90pct",
+          "fit:2024-JJA:complete_days_below_90pct",
+          "fit:2024-SON:complete_days_below_90pct",
+          "fit:2025-DJF:complete_days_below_90pct",
+          "fit:2025-MAM:complete_days_below_90pct",
+          "calibration:matched_half_hours_below_95pct",
+          "calibration:complete_days_below_95pct",
+          "calibration:2025-JJA:complete_days_below_90pct",
+          "calibration:2025-SON:complete_days_below_90pct",
+          "validation:matched_half_hours_below_95pct",
+          "validation:complete_days_below_95pct",
+          "validation:2026-DJF:complete_days_below_90pct",
+          "validation:2026-MAM:complete_days_below_90pct",
+          "test:matched_half_hours_below_95pct",
+          "test:complete_days_below_95pct",
+          "test:2026-MAM:complete_days_below_90pct",
+          "test:2026-JJA:complete_days_below_90pct",
+          "test:2026-SON:complete_days_below_90pct",
+          "test_complete_run_shorter_than_180_days",
+          "test_gap_longer_than_3_days"
+        ],
+        "test_calendar_days": 240
+      },
+      {
+        "anchor": "2026-10-31",
+        "blocks": {
+          "calibration": {
+            "calendar_days": 180,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 180
+            },
+            "expected_slots": 8638,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 180,
+            "seasons_calendar_complete": {
+              "2025-DJF": [
+                41,
+                0
+              ],
+              "2025-JJA": [
+                47,
+                0
+              ],
+              "2025-MAM": [
+                92,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-07-25T09:00:00Z"
+          },
+          "fit": {
+            "calendar_days": 376,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 376
+            },
+            "expected_slots": 18048,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 376,
+            "seasons_calendar_complete": {
+              "2024-DJF": [
+                60,
+                0
+              ],
+              "2024-JJA": [
+                92,
+                0
+              ],
+              "2024-MAM": [
+                92,
+                0
+              ],
+              "2024-SON": [
+                91,
+                0
+              ],
+              "2025-DJF": [
+                41,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-01-18T10:00:00Z"
+          },
+          "test": {
+            "calendar_days": 365,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 365
+            },
+            "expected_slots": 17520,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 365,
+            "seasons_calendar_complete": {
+              "2025-SON": [
+                30,
+                0
+              ],
+              "2026-DJF": [
+                90,
+                0
+              ],
+              "2026-JJA": [
+                92,
+                0
+              ],
+              "2026-MAM": [
+                92,
+                0
+              ],
+              "2026-SON": [
+                61,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-12-01T17:25:08.107603Z"
+          },
+          "validation": {
+            "calendar_days": 90,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 90
+            },
+            "expected_slots": 4320,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 90,
+            "seasons_calendar_complete": {
+              "2025-JJA": [
+                37,
+                0
+              ],
+              "2025-SON": [
+                53,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-10-31T10:00:00Z"
+          }
+        },
+        "fit_calendar_days": 376,
+        "ranges": {
+          "calibration": [
+            "2025-01-19",
+            "2025-07-17"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2025-01-10"
+          ],
+          "guard_1": [
+            "2025-01-11",
+            "2025-01-18"
+          ],
+          "guard_2": [
+            "2025-07-18",
+            "2025-07-25"
+          ],
+          "guard_3": [
+            "2025-10-24",
+            "2025-10-31"
+          ],
+          "test": [
+            "2025-11-01",
+            "2026-10-31"
+          ],
+          "validation": [
+            "2025-07-26",
+            "2025-10-23"
+          ]
+        },
+        "reasons": [
+          "fit:matched_half_hours_below_95pct",
+          "fit:complete_days_below_95pct",
+          "fit:2024-DJF:complete_days_below_90pct",
+          "fit:2024-MAM:complete_days_below_90pct",
+          "fit:2024-JJA:complete_days_below_90pct",
+          "fit:2024-SON:complete_days_below_90pct",
+          "fit:2025-DJF:complete_days_below_90pct",
+          "calibration:matched_half_hours_below_95pct",
+          "calibration:complete_days_below_95pct",
+          "calibration:2025-DJF:complete_days_below_90pct",
+          "calibration:2025-MAM:complete_days_below_90pct",
+          "calibration:2025-JJA:complete_days_below_90pct",
+          "validation:matched_half_hours_below_95pct",
+          "validation:complete_days_below_95pct",
+          "validation:2025-JJA:complete_days_below_90pct",
+          "validation:2025-SON:complete_days_below_90pct",
+          "test:matched_half_hours_below_95pct",
+          "test:complete_days_below_95pct",
+          "test:2025-SON:complete_days_below_90pct",
+          "test:2026-DJF:complete_days_below_90pct",
+          "test:2026-MAM:complete_days_below_90pct",
+          "test:2026-JJA:complete_days_below_90pct",
+          "test:2026-SON:complete_days_below_90pct",
+          "test_complete_run_shorter_than_180_days",
+          "test_gap_longer_than_3_days"
+        ],
+        "test_calendar_days": 365
+      },
+      {
+        "anchor": "2026-10-31",
+        "blocks": {
+          "calibration": {
+            "calendar_days": 180,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 180
+            },
+            "expected_slots": 8642,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 180,
+            "seasons_calendar_complete": {
+              "2025-JJA": [
+                92,
+                0
+              ],
+              "2025-MAM": [
+                8,
+                0
+              ],
+              "2025-SON": [
+                80,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-11-27T10:00:00Z"
+          },
+          "fit": {
+            "calendar_days": 501,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 501
+            },
+            "expected_slots": 24046,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 501,
+            "seasons_calendar_complete": {
+              "2024-DJF": [
+                60,
+                0
+              ],
+              "2024-JJA": [
+                92,
+                0
+              ],
+              "2024-MAM": [
+                92,
+                0
+              ],
+              "2024-SON": [
+                91,
+                0
+              ],
+              "2025-DJF": [
+                90,
+                0
+              ],
+              "2025-MAM": [
+                76,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-05-23T09:00:00Z"
+          },
+          "test": {
+            "calendar_days": 240,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 240
+            },
+            "expected_slots": 11520,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 240,
+            "seasons_calendar_complete": {
+              "2026-JJA": [
+                92,
+                0
+              ],
+              "2026-MAM": [
+                87,
+                0
+              ],
+              "2026-SON": [
+                61,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-12-01T17:25:08.107603Z"
+          },
+          "validation": {
+            "calendar_days": 90,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 90
+            },
+            "expected_slots": 4320,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 90,
+            "seasons_calendar_complete": {
+              "2025-SON": [
+                3,
+                0
+              ],
+              "2026-DJF": [
+                87,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-03-05T10:00:00Z"
+          }
+        },
+        "fit_calendar_days": 501,
+        "ranges": {
+          "calibration": [
+            "2025-05-24",
+            "2025-11-19"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2025-05-15"
+          ],
+          "guard_1": [
+            "2025-05-16",
+            "2025-05-23"
+          ],
+          "guard_2": [
+            "2025-11-20",
+            "2025-11-27"
+          ],
+          "guard_3": [
+            "2026-02-26",
+            "2026-03-05"
+          ],
+          "test": [
+            "2026-03-06",
+            "2026-10-31"
+          ],
+          "validation": [
+            "2025-11-28",
+            "2026-02-25"
+          ]
+        },
+        "reasons": [
+          "fit:matched_half_hours_below_95pct",
+          "fit:complete_days_below_95pct",
+          "fit:2024-DJF:complete_days_below_90pct",
+          "fit:2024-MAM:complete_days_below_90pct",
+          "fit:2024-JJA:complete_days_below_90pct",
+          "fit:2024-SON:complete_days_below_90pct",
+          "fit:2025-DJF:complete_days_below_90pct",
+          "fit:2025-MAM:complete_days_below_90pct",
+          "calibration:matched_half_hours_below_95pct",
+          "calibration:complete_days_below_95pct",
+          "calibration:2025-JJA:complete_days_below_90pct",
+          "calibration:2025-SON:complete_days_below_90pct",
+          "validation:matched_half_hours_below_95pct",
+          "validation:complete_days_below_95pct",
+          "validation:2026-DJF:complete_days_below_90pct",
+          "test:matched_half_hours_below_95pct",
+          "test:complete_days_below_95pct",
+          "test:2026-MAM:complete_days_below_90pct",
+          "test:2026-JJA:complete_days_below_90pct",
+          "test:2026-SON:complete_days_below_90pct",
+          "test_complete_run_shorter_than_180_days",
+          "test_gap_longer_than_3_days"
+        ],
+        "test_calendar_days": 240
+      },
+      {
+        "anchor": "2026-09-30",
+        "blocks": {},
+        "fit_calendar_days": 345,
+        "ranges": {
+          "calibration": [
+            "2024-12-19",
+            "2025-06-16"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2024-12-10"
+          ],
+          "guard_1": [
+            "2024-12-11",
+            "2024-12-18"
+          ],
+          "guard_2": [
+            "2025-06-17",
+            "2025-06-24"
+          ],
+          "guard_3": [
+            "2025-09-23",
+            "2025-09-30"
+          ],
+          "test": [
+            "2025-10-01",
+            "2026-09-30"
+          ],
+          "validation": [
+            "2025-06-25",
+            "2025-09-22"
+          ]
+        },
+        "reasons": [
+          "fit_shorter_than_365_days"
+        ],
+        "test_calendar_days": 365
+      },
+      {
+        "anchor": "2026-09-30",
+        "blocks": {
+          "calibration": {
+            "calendar_days": 180,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 180
+            },
+            "expected_slots": 8640,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 180,
+            "seasons_calendar_complete": {
+              "2025-JJA": [
+                92,
+                0
+              ],
+              "2025-MAM": [
+                39,
+                0
+              ],
+              "2025-SON": [
+                49,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-10-27T10:00:00Z"
+          },
+          "fit": {
+            "calendar_days": 470,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 470
+            },
+            "expected_slots": 22558,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 470,
+            "seasons_calendar_complete": {
+              "2024-DJF": [
+                60,
+                0
+              ],
+              "2024-JJA": [
+                92,
+                0
+              ],
+              "2024-MAM": [
+                92,
+                0
+              ],
+              "2024-SON": [
+                91,
+                0
+              ],
+              "2025-DJF": [
+                90,
+                0
+              ],
+              "2025-MAM": [
+                45,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-04-22T09:00:00Z"
+          },
+          "test": {
+            "calendar_days": 240,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 240
+            },
+            "expected_slots": 11518,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 240,
+            "seasons_calendar_complete": {
+              "2026-DJF": [
+                26,
+                0
+              ],
+              "2026-JJA": [
+                92,
+                0
+              ],
+              "2026-MAM": [
+                92,
+                0
+              ],
+              "2026-SON": [
+                30,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-12-01T17:25:08.107603Z"
+          },
+          "validation": {
+            "calendar_days": 90,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 90
+            },
+            "expected_slots": 4320,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 90,
+            "seasons_calendar_complete": {
+              "2025-SON": [
+                34,
+                0
+              ],
+              "2026-DJF": [
+                56,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-02-02T10:00:00Z"
+          }
+        },
+        "fit_calendar_days": 470,
+        "ranges": {
+          "calibration": [
+            "2025-04-23",
+            "2025-10-19"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2025-04-14"
+          ],
+          "guard_1": [
+            "2025-04-15",
+            "2025-04-22"
+          ],
+          "guard_2": [
+            "2025-10-20",
+            "2025-10-27"
+          ],
+          "guard_3": [
+            "2026-01-26",
+            "2026-02-02"
+          ],
+          "test": [
+            "2026-02-03",
+            "2026-09-30"
+          ],
+          "validation": [
+            "2025-10-28",
+            "2026-01-25"
+          ]
+        },
+        "reasons": [
+          "fit:matched_half_hours_below_95pct",
+          "fit:complete_days_below_95pct",
+          "fit:2024-DJF:complete_days_below_90pct",
+          "fit:2024-MAM:complete_days_below_90pct",
+          "fit:2024-JJA:complete_days_below_90pct",
+          "fit:2024-SON:complete_days_below_90pct",
+          "fit:2025-DJF:complete_days_below_90pct",
+          "fit:2025-MAM:complete_days_below_90pct",
+          "calibration:matched_half_hours_below_95pct",
+          "calibration:complete_days_below_95pct",
+          "calibration:2025-MAM:complete_days_below_90pct",
+          "calibration:2025-JJA:complete_days_below_90pct",
+          "calibration:2025-SON:complete_days_below_90pct",
+          "validation:matched_half_hours_below_95pct",
+          "validation:complete_days_below_95pct",
+          "validation:2025-SON:complete_days_below_90pct",
+          "validation:2026-DJF:complete_days_below_90pct",
+          "test:matched_half_hours_below_95pct",
+          "test:complete_days_below_95pct",
+          "test:2026-DJF:complete_days_below_90pct",
+          "test:2026-MAM:complete_days_below_90pct",
+          "test:2026-JJA:complete_days_below_90pct",
+          "test:2026-SON:complete_days_below_90pct",
+          "test_complete_run_shorter_than_180_days",
+          "test_gap_longer_than_3_days"
+        ],
+        "test_calendar_days": 240
+      },
+      {
+        "anchor": "2026-08-31",
+        "blocks": {},
+        "fit_calendar_days": 315,
+        "ranges": {
+          "calibration": [
+            "2024-11-19",
+            "2025-05-17"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2024-11-10"
+          ],
+          "guard_1": [
+            "2024-11-11",
+            "2024-11-18"
+          ],
+          "guard_2": [
+            "2025-05-18",
+            "2025-05-25"
+          ],
+          "guard_3": [
+            "2025-08-24",
+            "2025-08-31"
+          ],
+          "test": [
+            "2025-09-01",
+            "2026-08-31"
+          ],
+          "validation": [
+            "2025-05-26",
+            "2025-08-23"
+          ]
+        },
+        "reasons": [
+          "fit_shorter_than_365_days"
+        ],
+        "test_calendar_days": 365
+      },
+      {
+        "anchor": "2026-08-31",
+        "blocks": {
+          "calibration": {
+            "calendar_days": 180,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 180
+            },
+            "expected_slots": 8638,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 180,
+            "seasons_calendar_complete": {
+              "2025-JJA": [
+                92,
+                0
+              ],
+              "2025-MAM": [
+                69,
+                0
+              ],
+              "2025-SON": [
+                19,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-09-27T09:00:00Z"
+          },
+          "fit": {
+            "calendar_days": 440,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 440
+            },
+            "expected_slots": 21120,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 440,
+            "seasons_calendar_complete": {
+              "2024-DJF": [
+                60,
+                0
+              ],
+              "2024-JJA": [
+                92,
+                0
+              ],
+              "2024-MAM": [
+                92,
+                0
+              ],
+              "2024-SON": [
+                91,
+                0
+              ],
+              "2025-DJF": [
+                90,
+                0
+              ],
+              "2025-MAM": [
+                15,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-03-23T10:00:00Z"
+          },
+          "test": {
+            "calendar_days": 240,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 240
+            },
+            "expected_slots": 11518,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 240,
+            "seasons_calendar_complete": {
+              "2026-DJF": [
+                56,
+                0
+              ],
+              "2026-JJA": [
+                92,
+                0
+              ],
+              "2026-MAM": [
+                92,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-12-01T17:25:08.107603Z"
+          },
+          "validation": {
+            "calendar_days": 90,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 90
+            },
+            "expected_slots": 4322,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 90,
+            "seasons_calendar_complete": {
+              "2025-SON": [
+                64,
+                0
+              ],
+              "2026-DJF": [
+                26,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-01-03T10:00:00Z"
+          }
+        },
+        "fit_calendar_days": 440,
+        "ranges": {
+          "calibration": [
+            "2025-03-24",
+            "2025-09-19"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2025-03-15"
+          ],
+          "guard_1": [
+            "2025-03-16",
+            "2025-03-23"
+          ],
+          "guard_2": [
+            "2025-09-20",
+            "2025-09-27"
+          ],
+          "guard_3": [
+            "2025-12-27",
+            "2026-01-03"
+          ],
+          "test": [
+            "2026-01-04",
+            "2026-08-31"
+          ],
+          "validation": [
+            "2025-09-28",
+            "2025-12-26"
+          ]
+        },
+        "reasons": [
+          "fit:matched_half_hours_below_95pct",
+          "fit:complete_days_below_95pct",
+          "fit:2024-DJF:complete_days_below_90pct",
+          "fit:2024-MAM:complete_days_below_90pct",
+          "fit:2024-JJA:complete_days_below_90pct",
+          "fit:2024-SON:complete_days_below_90pct",
+          "fit:2025-DJF:complete_days_below_90pct",
+          "fit:2025-MAM:complete_days_below_90pct",
+          "calibration:matched_half_hours_below_95pct",
+          "calibration:complete_days_below_95pct",
+          "calibration:2025-MAM:complete_days_below_90pct",
+          "calibration:2025-JJA:complete_days_below_90pct",
+          "calibration:2025-SON:complete_days_below_90pct",
+          "validation:matched_half_hours_below_95pct",
+          "validation:complete_days_below_95pct",
+          "validation:2025-SON:complete_days_below_90pct",
+          "validation:2026-DJF:complete_days_below_90pct",
+          "test:matched_half_hours_below_95pct",
+          "test:complete_days_below_95pct",
+          "test:2026-DJF:complete_days_below_90pct",
+          "test:2026-MAM:complete_days_below_90pct",
+          "test:2026-JJA:complete_days_below_90pct",
+          "test_complete_run_shorter_than_180_days",
+          "test_gap_longer_than_3_days"
+        ],
+        "test_calendar_days": 240
+      },
+      {
+        "anchor": "2026-07-31",
+        "blocks": {},
+        "fit_calendar_days": 284,
+        "ranges": {
+          "calibration": [
+            "2024-10-19",
+            "2025-04-16"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2024-10-10"
+          ],
+          "guard_1": [
+            "2024-10-11",
+            "2024-10-18"
+          ],
+          "guard_2": [
+            "2025-04-17",
+            "2025-04-24"
+          ],
+          "guard_3": [
+            "2025-07-24",
+            "2025-07-31"
+          ],
+          "test": [
+            "2025-08-01",
+            "2026-07-31"
+          ],
+          "validation": [
+            "2025-04-25",
+            "2025-07-23"
+          ]
+        },
+        "reasons": [
+          "fit_shorter_than_365_days"
+        ],
+        "test_calendar_days": 365
+      },
+      {
+        "anchor": "2026-07-31",
+        "blocks": {
+          "calibration": {
+            "calendar_days": 180,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 180
+            },
+            "expected_slots": 8638,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 180,
+            "seasons_calendar_complete": {
+              "2025-DJF": [
+                8,
+                0
+              ],
+              "2025-JJA": [
+                80,
+                0
+              ],
+              "2025-MAM": [
+                92,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-08-27T09:00:00Z"
+          },
+          "fit": {
+            "calendar_days": 409,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 409
+            },
+            "expected_slots": 19632,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 409,
+            "seasons_calendar_complete": {
+              "2024-DJF": [
+                60,
+                0
+              ],
+              "2024-JJA": [
+                92,
+                0
+              ],
+              "2024-MAM": [
+                92,
+                0
+              ],
+              "2024-SON": [
+                91,
+                0
+              ],
+              "2025-DJF": [
+                74,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-02-20T10:00:00Z"
+          },
+          "test": {
+            "calendar_days": 240,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 240
+            },
+            "expected_slots": 11518,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 240,
+            "seasons_calendar_complete": {
+              "2026-DJF": [
+                87,
+                0
+              ],
+              "2026-JJA": [
+                61,
+                0
+              ],
+              "2026-MAM": [
+                92,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-12-01T17:25:08.107603Z"
+          },
+          "validation": {
+            "calendar_days": 90,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 90
+            },
+            "expected_slots": 4322,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 90,
+            "seasons_calendar_complete": {
+              "2025-JJA": [
+                4,
+                0
+              ],
+              "2025-SON": [
+                86,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-12-03T10:00:00Z"
+          }
+        },
+        "fit_calendar_days": 409,
+        "ranges": {
+          "calibration": [
+            "2025-02-21",
+            "2025-08-19"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2025-02-12"
+          ],
+          "guard_1": [
+            "2025-02-13",
+            "2025-02-20"
+          ],
+          "guard_2": [
+            "2025-08-20",
+            "2025-08-27"
+          ],
+          "guard_3": [
+            "2025-11-26",
+            "2025-12-03"
+          ],
+          "test": [
+            "2025-12-04",
+            "2026-07-31"
+          ],
+          "validation": [
+            "2025-08-28",
+            "2025-11-25"
+          ]
+        },
+        "reasons": [
+          "fit:matched_half_hours_below_95pct",
+          "fit:complete_days_below_95pct",
+          "fit:2024-DJF:complete_days_below_90pct",
+          "fit:2024-MAM:complete_days_below_90pct",
+          "fit:2024-JJA:complete_days_below_90pct",
+          "fit:2024-SON:complete_days_below_90pct",
+          "fit:2025-DJF:complete_days_below_90pct",
+          "calibration:matched_half_hours_below_95pct",
+          "calibration:complete_days_below_95pct",
+          "calibration:2025-MAM:complete_days_below_90pct",
+          "calibration:2025-JJA:complete_days_below_90pct",
+          "validation:matched_half_hours_below_95pct",
+          "validation:complete_days_below_95pct",
+          "validation:2025-SON:complete_days_below_90pct",
+          "test:matched_half_hours_below_95pct",
+          "test:complete_days_below_95pct",
+          "test:2026-DJF:complete_days_below_90pct",
+          "test:2026-MAM:complete_days_below_90pct",
+          "test:2026-JJA:complete_days_below_90pct",
+          "test_complete_run_shorter_than_180_days",
+          "test_gap_longer_than_3_days"
+        ],
+        "test_calendar_days": 240
+      },
+      {
+        "anchor": "2026-06-30",
+        "blocks": {},
+        "fit_calendar_days": 253,
+        "ranges": {
+          "calibration": [
+            "2024-09-18",
+            "2025-03-16"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2024-09-09"
+          ],
+          "guard_1": [
+            "2024-09-10",
+            "2024-09-17"
+          ],
+          "guard_2": [
+            "2025-03-17",
+            "2025-03-24"
+          ],
+          "guard_3": [
+            "2025-06-23",
+            "2025-06-30"
+          ],
+          "test": [
+            "2025-07-01",
+            "2026-06-30"
+          ],
+          "validation": [
+            "2025-03-25",
+            "2025-06-22"
+          ]
+        },
+        "reasons": [
+          "fit_shorter_than_365_days"
+        ],
+        "test_calendar_days": 365
+      },
+      {
+        "anchor": "2026-06-30",
+        "blocks": {
+          "calibration": {
+            "calendar_days": 180,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 180
+            },
+            "expected_slots": 8638,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 180,
+            "seasons_calendar_complete": {
+              "2025-DJF": [
+                39,
+                0
+              ],
+              "2025-JJA": [
+                49,
+                0
+              ],
+              "2025-MAM": [
+                92,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-07-27T09:00:00Z"
+          },
+          "fit": {
+            "calendar_days": 378,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 378
+            },
+            "expected_slots": 18144,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 378,
+            "seasons_calendar_complete": {
+              "2024-DJF": [
+                60,
+                0
+              ],
+              "2024-JJA": [
+                92,
+                0
+              ],
+              "2024-MAM": [
+                92,
+                0
+              ],
+              "2024-SON": [
+                91,
+                0
+              ],
+              "2025-DJF": [
+                43,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-01-20T10:00:00Z"
+          },
+          "test": {
+            "calendar_days": 240,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 240
+            },
+            "expected_slots": 11518,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 240,
+            "seasons_calendar_complete": {
+              "2025-SON": [
+                28,
+                0
+              ],
+              "2026-DJF": [
+                90,
+                0
+              ],
+              "2026-JJA": [
+                30,
+                0
+              ],
+              "2026-MAM": [
+                92,
+                0
+              ]
+            },
+            "stage_clock_utc": "2026-12-01T17:25:08.107603Z"
+          },
+          "validation": {
+            "calendar_days": 90,
+            "complete_days": 0,
+            "excluded_days": {
+              "no_joint_slots": 90
+            },
+            "expected_slots": 4320,
+            "longest_complete_run": 0,
+            "matched_slots": 0,
+            "max_gap": 90,
+            "seasons_calendar_complete": {
+              "2025-JJA": [
+                35,
+                0
+              ],
+              "2025-SON": [
+                55,
+                0
+              ]
+            },
+            "stage_clock_utc": "2025-11-02T10:00:00Z"
+          }
+        },
+        "fit_calendar_days": 378,
+        "ranges": {
+          "calibration": [
+            "2025-01-21",
+            "2025-07-19"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2025-01-12"
+          ],
+          "guard_1": [
+            "2025-01-13",
+            "2025-01-20"
+          ],
+          "guard_2": [
+            "2025-07-20",
+            "2025-07-27"
+          ],
+          "guard_3": [
+            "2025-10-26",
+            "2025-11-02"
+          ],
+          "test": [
+            "2025-11-03",
+            "2026-06-30"
+          ],
+          "validation": [
+            "2025-07-28",
+            "2025-10-25"
+          ]
+        },
+        "reasons": [
+          "fit:matched_half_hours_below_95pct",
+          "fit:complete_days_below_95pct",
+          "fit:2024-DJF:complete_days_below_90pct",
+          "fit:2024-MAM:complete_days_below_90pct",
+          "fit:2024-JJA:complete_days_below_90pct",
+          "fit:2024-SON:complete_days_below_90pct",
+          "fit:2025-DJF:complete_days_below_90pct",
+          "calibration:matched_half_hours_below_95pct",
+          "calibration:complete_days_below_95pct",
+          "calibration:2025-DJF:complete_days_below_90pct",
+          "calibration:2025-MAM:complete_days_below_90pct",
+          "calibration:2025-JJA:complete_days_below_90pct",
+          "validation:matched_half_hours_below_95pct",
+          "validation:complete_days_below_95pct",
+          "validation:2025-JJA:complete_days_below_90pct",
+          "validation:2025-SON:complete_days_below_90pct",
+          "test:matched_half_hours_below_95pct",
+          "test:complete_days_below_95pct",
+          "test:2025-SON:complete_days_below_90pct",
+          "test:2026-DJF:complete_days_below_90pct",
+          "test:2026-MAM:complete_days_below_90pct",
+          "test:2026-JJA:complete_days_below_90pct",
+          "test_complete_run_shorter_than_180_days",
+          "test_gap_longer_than_3_days"
+        ],
+        "test_calendar_days": 240
+      },
+      {
+        "anchor": "2026-05-31",
+        "blocks": {},
+        "fit_calendar_days": 223,
+        "ranges": {
+          "calibration": [
+            "2024-08-19",
+            "2025-02-14"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2024-08-10"
+          ],
+          "guard_1": [
+            "2024-08-11",
+            "2024-08-18"
+          ],
+          "guard_2": [
+            "2025-02-15",
+            "2025-02-22"
+          ],
+          "guard_3": [
+            "2025-05-24",
+            "2025-05-31"
+          ],
+          "test": [
+            "2025-06-01",
+            "2026-05-31"
+          ],
+          "validation": [
+            "2025-02-23",
+            "2025-05-23"
+          ]
+        },
+        "reasons": [
+          "fit_shorter_than_365_days"
+        ],
+        "test_calendar_days": 365
+      },
+      {
+        "anchor": "2026-05-31",
+        "blocks": {},
+        "fit_calendar_days": 348,
+        "ranges": {
+          "calibration": [
+            "2024-12-22",
+            "2025-06-19"
+          ],
+          "fit": [
+            "2024-01-01",
+            "2024-12-13"
+          ],
+          "guard_1": [
+            "2024-12-14",
+            "2024-12-21"
+          ],
+          "guard_2": [
+            "2025-06-20",
+            "2025-06-27"
+          ],
+          "guard_3": [
+            "2025-09-26",
+            "2025-10-03"
+          ],
+          "test": [
+            "2025-10-04",
+            "2026-05-31"
+          ],
+          "validation": [
+            "2025-06-28",
+            "2025-09-25"
+          ]
+        },
+        "reasons": [
+          "fit_shorter_than_365_days"
+        ],
+        "test_calendar_days": 240
+      }
+    ],
+    "boundaries": null,
+    "coverage_start": "2024-01-01",
+    "eligible_days": null,
+    "exposed_days": [
+      "2018-04-17",
+      "2024-03-31",
+      "2024-10-27",
+      "2025-01-15"
+    ],
+    "inference_capacity": null,
+    "mature_calendar_end": "2026-11-24",
+    "ordered_utc_key_sha256": null,
+    "schema": "isobar.split-search/1",
+    "snapshot_utc": "2026-12-01T17:25:08.107603Z",
+    "status": "BLOCKED"
+  }
+}

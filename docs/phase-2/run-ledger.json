@@ -1,0 +1,161 @@
+{
+  "schema": "isobar.verification/1",
+  "evidence": "Local processes, offline installed-package replay; synthetic numerical inputs only.",
+  "wheel": {
+    "file": "isobar_research-0.2.0-py3-none-any.whl",
+    "sha256": "695535a026619a36d6dcf3478c037b7e03fb344cf7014c71cb09a23546c52750",
+    "install": "fresh CPython 3.13.2 venv with system-site-packages for preinstalled NumPy/SciPy, no index, no dependency downloads",
+    "venv_pip": "24.3.1"
+  },
+  "limits": {
+    "numeric_threads": 1,
+    "incremental_gbp": 0,
+    "paid_api_calls": 0,
+    "approved_max_rss_gib": 4,
+    "fit_cap_seconds": 3600,
+    "post_acquisition_cap_seconds": 14400
+  },
+  "real": {
+    "bulk_requests": 0,
+    "complete_days": 0,
+    "models_fitted": 0,
+    "calibrators": 0,
+    "validation_origins": 0,
+    "joint_paths": 0,
+    "holdout_joins": 0
+  },
+  "failed_or_superseded": [
+    "Direct HTTP GET produced errno 8 DNS resolution error; switched to supported browser samples.",
+    "Browser did not produce original downloads for all requests. Differentiated displayed JSON hashes and independently verified original downloaded files.",
+    "Initial direct test environment lacked setuptools. Built the pure-Python wheel with the already-installed pinned backend, then installed it into the runtime venv.",
+    "Initial development fixture tied lag values algebraically to same-day variables. Replaced with selection of actually earlier simulated observations under a two-day publication delay, added an independent lookup regression and reran both duration passes.",
+    "Initial specialist timing wrapper could not obtain kern.clockrate; process-level time and peak RSS in final runs came from Python monotonic/resource counters."
+  ],
+  "checks": {
+    "all_tests": {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "started": "2026-12-01T17:30:59.225435+00:00",
+      "elapsed_seconds": 3.469,
+      "exit": 0,
+      "stdout": "",
+      "stderr": "test_independent_pin_and_replay_and_reject_tampering (test_freeze.FreezeTests.test_independent_pin_and_replay_and_reject_tampering) ... ok\ntest_missing_evidence_untrusted_data_and_mutated_rules (test_freeze.FreezeTests.test_missing_evidence_untrusted_data_and_mutated_rules) ... ok\ntest_opened_holdout_or_relabelled_eligible_day_cannot_freeze (test_freeze.FreezeTests.test_opened_holdout_or_relabelled_eligible_day_cannot_freeze) ... ok\ntest_clocks_and_dst_are_physical_and_snap_to_local_noon (test_freeze.SplitTests.test_clocks_and_dst_are_physical_and_snap_to_local_noon) ... ok\ntest_exposure_invalidates_entire_calendar_even_on_missing_day (test_freeze.SplitTests.test_exposure_invalidates_entire_calendar_even_on_missing_day) ... ok\ntest_fraction_equality_and_short_season (test_freeze.SplitTests.test_fraction_equality_and_short_season) ... ok\ntest_longest_run_and_season_coverage (test_freeze.SplitTests.test_longest_run_and_season_coverage) ... ok\ntest_mask_rejects_values_duplicates_wrong_key_and_short_coverage (test_freeze.SplitTests.test_mask_rejects_values_duplicates_wrong_key_and_short_coverage) ... ok\ntest_preferred_window_and_guard_arithmetic (test_freeze.SplitTests.test_preferred_window_and_guard_arithmetic) ... ok\ntest_recent_gap_forces_month_end_search_and_preserves_recent_failures (test_freeze.SplitTests.test_recent_gap_forces_month_end_search_and_preserves_recent_failures) ... ok\ntest_slot_and_day_denominators_and_stage_maturity (test_freeze.SplitTests.test_slot_and_day_denominators_and_stage_maturity) ... ok\ntest_bounded_retry_and_failed_checkpoint (test_pipeline.TestAcquire.test_bounded_retry_and_failed_checkpoint) ... ok\ntest_decode_price_aliases_negative_missing_and_clock_conflict (test_pipeline.TestAcquire.test_decode_price_aliases_negative_missing_and_clock_conflict) ... ok\ntest_freeze_denies_before_reading_any_projection (test_pipeline.TestAcquire.test_freeze_denies_before_reading_any_projection) ... ok\ntest_plan_disallows_hidden_targets_or_broad_ranges (test_pipeline.TestAcquire.test_plan_disallows_hidden_targets_or_broad_ranges) ... ok\ntest_resume_and_changed_bytes (test_pipeline.TestAcquire.test_resume_and_changed_bytes) ... ok\ntest_bounds_no_observation_clipping (test_pipeline.TestVintage.test_bounds_no_observation_clipping) ... ok\ntest_duplicate_and_conflict (test_pipeline.TestVintage.test_duplicate_and_conflict) ... ok\ntest_eligible_latest_revision_late_unknown_and_immature (test_pipeline.TestVintage.test_eligible_latest_revision_late_unknown_and_immature) ... ok\ntest_integrated_day_dst_negative_prices_scopes_and_partial_keys (test_pipeline.TestVintage.test_integrated_day_dst_negative_prices_scopes_and_partial_keys) ... ok\ntest_lag_fold_and_asof_excludes_later_publication (test_pipeline.TestVintage.test_lag_fold_and_asof_excludes_later_publication) ... ok\ntest_atoms_calibration_and_pit (test_references.ReferenceTests.test_atoms_calibration_and_pit) ... ok\ntest_calendar_donor_support_and_replay (test_references.ReferenceTests.test_calendar_donor_support_and_replay) ... ok\ntest_chronological_seasonal_centre_excludes_unmatured_extreme (test_references.ReferenceTests.test_chronological_seasonal_centre_excludes_unmatured_extreme) ... ok\ntest_dst_paths_and_alignment (test_references.ReferenceTests.test_dst_paths_and_alignment) ... ok\ntest_empirical_reference_and_sparse_backoff (test_references.ReferenceTests.test_empirical_reference_and_sparse_backoff) ... ok\ntest_fixture_lags_replay_prior_released_observations (test_references.ReferenceTests.test_fixture_lags_replay_prior_released_observations) ... ok\ntest_independent_crps_and_validation_score (test_references.ReferenceTests.test_independent_crps_and_validation_score) ... ok\ntest_private_fixture_runner (test_references.ReferenceTests.test_private_fixture_runner) ... ok\ntest_real_entry_requires_independent_permit_before_input_read (test_references.ReferenceTests.test_real_entry_requires_independent_permit_before_input_read) ... ok\ntest_release_bounds_and_holdout_block (test_references.ReferenceTests.test_release_bounds_and_holdout_block) ... ok\ntest_signed_prices_and_physical_observations (test_references.ReferenceTests.test_signed_prices_and_physical_observations) ... ok\n\n----------------------------------------------------------------------\nRan 32 tests in 2.704s\n\nOK"
+    },
+    "arithmetic": {
+      "command": [
+        "python",
+        "docs/blueprint/checks/check_math.py"
+      ],
+      "started": "2026-12-01T17:31:02.694892+00:00",
+      "elapsed_seconds": 0.028,
+      "exit": 0,
+      "stdout": "PASS | 7 settlement oracles | 4 bound rejections | 3 fractional/tied/negative ES oracles | 3 DST calendars and cutoffs | 1 flat-objective identity",
+      "stderr": ""
+    },
+    "blueprint": {
+      "command": [
+        "python",
+        "docs/blueprint/checks/check_blueprint.py"
+      ],
+      "started": "2026-12-01T17:31:02.723542+00:00",
+      "elapsed_seconds": 0.045,
+      "exit": 0,
+      "stdout": "67 local document links resolve; Python syntax passes\n14 static SVGs carry fixture labels; both benchmark views withhold all scores\nDirect sum over 101 hedges and 4\u00d748 constructed outcomes: h=51%, mean=31804.924318, loss ES=-17284.724484\nProtocol exposure, sample-size, seed, synthetic and unfilled approval fields pass",
+      "stderr": ""
+    },
+    "phase1_replay": {
+      "command": [
+        "python",
+        "docs/blueprint/checks/recheck_samples.py",
+        "--from-dir",
+        "/tmp/isobar-phase1-captured"
+      ],
+      "started": "2026-12-01T17:31:02.768895+00:00",
+      "elapsed_seconds": 0.049,
+      "exit": 0,
+      "stdout": "4 private capture hashes and their source field checks MATCH.",
+      "stderr": ""
+    },
+    "visual_regression": {
+      "command": [
+        "python",
+        "docs/blueprint/mockups/verify-exports.py",
+        "--out",
+        "var/private-runs/verify/render"
+      ],
+      "started": "2026-12-01T17:31:02.818663+00:00",
+      "elapsed_seconds": 1.007,
+      "exit": 0,
+      "stdout": "Qt 6.10.2 unavailable typefaces []\n14 exports rendered, 666 text elements pass canvas and same-baseline checks.\nClosed-form fixture: h=0.51, E[R]=31804.924318, CVaR=-17284.724484, SP25 imbalance cashflow=-302.975687.",
+      "stderr": "Qt reported a missing generic Sans Serif alias and populated fallback font aliases. Rendering and text-bound checks passed."
+    },
+    "lint": {
+      "command": [
+        "ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "started": "2026-12-01T17:31:03.825986+00:00",
+      "elapsed_seconds": 0.045,
+      "exit": 0,
+      "stdout": "All checks passed!",
+      "stderr": ""
+    },
+    "duration_first": {
+      "command": [
+        "python",
+        "tests/test_references.py",
+        "--duration-fixture"
+      ],
+      "started": "2026-12-01T17:31:03.871518+00:00",
+      "elapsed_seconds": 14.227,
+      "exit": 0,
+      "result": {
+        "scope": "synthetic_fixture",
+        "fit_days": 365,
+        "calibration_days": 180,
+        "validation_days": 90,
+        "validation_periods": 4320,
+        "fit_seconds": 0.37250800000038,
+        "wall_seconds": 13.144319291925058,
+        "peak_rss_gib": 0.133758544921875,
+        "checked_private_artifacts": 289,
+        "official_model_sha256": "2bca83e48b981e0d38b249b58c498c295fbcb9af505766ee3c2bde23734f8b53",
+        "official_calibration_sha256": "ee66f9abc3a6aecf5b50fabd6ba4ba5b7f960a1ef2f5bf101146b4de7eea4acc",
+        "scores_sha256": "d0f4b288d8d6a839b5163185b85b74f4048609e2863b0352ca14386539ae4486"
+      }
+    },
+    "duration_repeat": {
+      "command": [
+        "python",
+        "tests/test_references.py",
+        "--duration-fixture"
+      ],
+      "started": "2026-12-01T17:31:18.098864+00:00",
+      "elapsed_seconds": 14.911,
+      "exit": 0,
+      "result": {
+        "scope": "synthetic_fixture",
+        "fit_days": 365,
+        "calibration_days": 180,
+        "validation_days": 90,
+        "validation_periods": 4320,
+        "fit_seconds": 0.3682240420021117,
+        "wall_seconds": 13.722189042018726,
+        "peak_rss_gib": 0.1309814453125,
+        "checked_private_artifacts": 289,
+        "official_model_sha256": "2bca83e48b981e0d38b249b58c498c295fbcb9af505766ee3c2bde23734f8b53",
+        "official_calibration_sha256": "ee66f9abc3a6aecf5b50fabd6ba4ba5b7f960a1ef2f5bf101146b4de7eea4acc",
+        "scores_sha256": "d0f4b288d8d6a839b5163185b85b74f4048609e2863b0352ca14386539ae4486"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "isobar.source-policy/1",
+  "status": "BLOCKED",
+  "reviewed_utc_date": "2026-12-01",
+  "sources": {
+    "NESO incentive forecast and capacity": {
+      "units": "MW",
+      "role": "Mandatory predictor F and denominator Q at D-1 10:00 Europe/London",
+      "scope": "Incentive forecast for operationally metered wind. Archive schema describes Q as operational wind capacity connected to the transmission network. The BMU forecast documentation excludes licence-exempt wind farms.",
+      "version_policy": "Require the same F/Q vintage, historically documented issue timezone and version-specific release by cutoff. A schedule or current CKAN row id is insufficient.",
+      "rights": "NESO Open Data Licence; attribution and excluded rights apply.",
+      "attribution": "Supported by National Energy SO Open Data",
+      "docs": ["https://www.neso.energy/data-portal/day-ahead-wind-forecast/historic_day_ahead_wind_forecasts","https://www.neso.energy/data-portal/day-ahead-wind-forecast/day_ahead_wind_forecast","https://www.neso.energy/data-portal/day-ahead-wind-forecast/day_ahead_wind_bmu_forecast","https://www.neso.energy/data-portal/neso-open-licence"]
+    },
+    "Elexon FUELHH WIND": {
+      "units": "half-hour average MW",
+      "role": "Metered outturn A, subject to matching fleet and D+7 vintage; separately vintage lag observations",
+      "scope": "Operational transmission-system metering aggregated by fuel type. A WIND classification does not identify every included generator or date of entry/exit.",
+      "version_policy": "Publish-time and settlement-time selections both returned the same SP1 payload. A single observed publication cannot rule out any subsequent corrections before D+7 noon.",
+      "docs": ["https://bmrs.elexon.co.uk/api-documentation/endpoint/datasets/FUELHH","https://www.elexon.co.uk/bsc/glossary/half-hourly-generation-by-fuel-type/"]
+    },
+    "Elexon DISEBSP": {
+      "units": "GBP/MWh",
+      "role": "Signed indicative price P. Keep final settlement and Market Index Price outside the comparison.",
+      "version_policy": "Both dated endpoint forms serve latest run only. CreatedDateTime is calculation creation. Initial publication and D+1 refresh are documented. Require complete dissemination history through D+7 noon or a demonstrated immutable upper-bound rule.",
+      "docs": ["https://bmrs.elexon.co.uk/api-documentation/endpoint/balancing/settlement/system-prices/%7BsettlementDate%7D","https://bmrs.elexon.co.uk/api-documentation/endpoint/balancing/settlement/system-prices/%7BsettlementDate%7D/%7BsettlementPeriod%7D","https://bmrs.elexon.co.uk/detailed-system-prices"]
+    },
+    "Elexon alternatives checked": {
+      "wind": "WINDFOR publications had hourly UTC keys and two vintages, different values and no Q for matched generation. No replacement authorised.",
+      "price": "Settlement calculation summary for same date and period gave the same revision creation time as the price endpoint and no historic run selector.",
+      "docs": ["https://developer.data.elexon.co.uk/","https://bmrs.elexon.co.uk/api-documentation/endpoint/datasets/WINDFOR","https://bmrs.elexon.co.uk/api-documentation/endpoint/balancing/settlement/summary/%7BsettlementDate%7D/%7BsettlementPeriod%7D"]
+    }
+  },
+  "common_elexon_rights": {
+    "licence": "BMRS data terms for non-BSC parties, subject to covered rights and third-party exclusions",
+    "url": "https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/",
+    "attribution": "Contains BMRS data © Elexon Limited copyright and database right 2026."
+  },
+  "release_scope": "Public metadata, counts, hashes, methods, the small attributed January check and synthetic tests. Archive exports, target series, raw payloads, weights and customer-facing distribution have no artifact-level release clearance here.",
+  "active_population_mappings": [],
+  "coverage_break": {"provider_archive": "NESO documents a 2018 archive start. The April 16 date query was empty and April 17 returned five anomalously late rows in the bounded sample; continuity before or after these dates is unverified.", "transport_change": "Elexon retired legacy BMRS on 31 May 2024. No loss of meter coverage is inferred from that service transition.", "url": "https://www.elexon.co.uk/bsc/article/legacy-balancing-mechanism-reporting-service-to-be-switched-off-today/"}
+}

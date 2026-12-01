@@ -1,0 +1,14 @@
+{
+  "schema": "isobar.phase2.negative-access-record/1",
+  "status": "NO_TEST_PARTITION_CREATED",
+  "exposed_days": ["2018-04-17","2024-03-31","2024-10-27","2025-01-15"],
+  "attested_by": "ISOBAR Lead Engineer and independent computational source reviewer",
+  "reason": "Preserve the previously inspected January prices/outturn and conservatively exclude the 2018 and DST sample dates. November 24 was forecast-only. The extra FUELHH query returned the already-exposed January SP1 row.",
+  "test_range": null,
+  "test_target_joins": 0,
+  "real_validation_origins": 0,
+  "qualified_modeller_projections": 0,
+  "holdout_target_files_created": 0,
+  "access_design": "Private receipt/object vault and auditor catalogue. A future isolated modelling worker receives only reviewed ordered keys, independently anchored freeze digest and hash-bound fit/calibration/validation projections. It must have no mount of the auditor vault or test outcomes. The CLI validates the permit before opening projections and has no test join.",
+  "operational_isolation": "Only exposed or forecast-only probes and temporary invented projections exist. Separate operating-system accounts/mount restrictions for a live qualified run remain untested."
+}

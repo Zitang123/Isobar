@@ -1,0 +1,7 @@
+{
+  "code_commit": "e9e8f25106ca712e48fabe9b2fb6eebc51414cff",
+  "code_tree": "194e4a33e2ccb65ba45b975f35b24355b09dd03c",
+  "dependency_lock_sha256": "75279e8670fd9e59dd576377bd08e3401adb2f0576bac80c012d32e32fee2467",
+  "protocol_template_sha256": "62f70f2d3c5eb0131fe87149c23d01c2a87221900b728ea4871536d5b87c0775",
+  "independent_review_sha256": "b8691af9b1052024806bf373e23d3dcf27d7bb0d715bb3ef5764f959d62467a7"
+}

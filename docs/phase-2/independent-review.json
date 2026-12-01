@@ -1,0 +1,274 @@
+{
+  "schema": "isobar.phase2.independent-review/1",
+  "reviewed_utc": "2026-12-01T17:21:24.972614Z",
+  "scope": "Independent computational replay by split/verification specialist. Metadata and previously exposed Jan 15 outcomes only. No human verification or real-fit authorisation.",
+  "decision": "WITHHOLD_FIT_APPROVAL",
+  "registered_source_requests": "preflight-requests.json",
+  "representation_bundle_sha256": "015a6053779225f720a675225487a437b16a192f29e9c0218a4b89a31f04fa16",
+  "displayed_json_recomputed": {
+    "spring": {
+      "sha256_utf8_display": "b83ccba720de949207a7c1823139d88a4d7c908742647e60976e26c6ce4d1122",
+      "displayed_bytes": 10387,
+      "rows": 46,
+      "captured_utc": "2026-12-01T17:17:24.749Z",
+      "request_key": "spring"
+    },
+    "autumn": {
+      "sha256_utf8_display": "5e6aacd7c04b8daf5bcc5e239408a4c6490c2936ea1d31f2d0b4755c5ce0a796",
+      "displayed_bytes": 11115,
+      "rows": 50,
+      "captured_utc": "2026-12-01T17:17:25.369Z",
+      "request_key": "autumn"
+    },
+    "recent": {
+      "sha256_utf8_display": "58b9667a72bc337dbc109246fa3f577e17d4c0b44b08543ec012ba4008fc05ed",
+      "displayed_bytes": 2428,
+      "rows": 2,
+      "captured_utc": "2026-12-01T17:17:34.833Z",
+      "request_key": "recent"
+    },
+    "prearchive": {
+      "sha256_utf8_display": "552881818fc9ccf60e033e885ce5ff1e4191b79a54dc8c9b6816a834fefb3dc4",
+      "displayed_bytes": 2066,
+      "rows": 0,
+      "captured_utc": "2026-12-01T17:17:35.182Z",
+      "request_key": "prearchive"
+    },
+    "late": {
+      "sha256_utf8_display": "00b7227083bf75c128bf99124e1bc30c8afca609730610f08a8b0d4e33818614",
+      "displayed_bytes": 2822,
+      "rows": 5,
+      "captured_utc": "2026-12-01T17:17:35.463Z",
+      "request_key": "late"
+    },
+    "matched": {
+      "sha256_utf8_display": "e1b9e9c7f47904cf35b0d393fbbfe58cf32f92caf98a3935472401d2b0ea209b",
+      "displayed_bytes": 2606,
+      "rows": 3,
+      "captured_utc": "2026-12-01T17:17:35.864Z",
+      "request_key": "matched"
+    },
+    "summary": {
+      "sha256_utf8_display": "705c0a22c8e318a80dcde448b9407b4609347407b0bfbdf31ffb6158f6c7a522",
+      "displayed_bytes": 440,
+      "rows": 1,
+      "captured_utc": "2026-12-01T17:17:36.660Z",
+      "request_key": "summary"
+    },
+    "windfor_wide": {
+      "sha256_utf8_display": "0510f4d19e3b77bed5d0518367804fbc6c74aeb3c3dfd81467a60dc802f804a3",
+      "displayed_bytes": 16406,
+      "rows": 146,
+      "captured_utc": "2026-12-01T17:17:47.894Z",
+      "request_key": "windfor_wide"
+    }
+  },
+  "safari_downloads_recomputed": {
+    "price": {
+      "sha256_downloaded_file": "263d0941e521893e1d8b9e753706fe0f05082051fb256e8ff2b90d5bef03d12a",
+      "downloaded_bytes": 944,
+      "rows": 1,
+      "origin_url_equals_request": true,
+      "download_metadata_utc": "2026-12-01T17:15:22.162686Z",
+      "request_key": "price"
+    },
+    "outturn": {
+      "sha256_downloaded_file": "e95e36c6ac79b02991e9ca4e367322821753660acafb4f3bd79da713c823794f",
+      "downloaded_bytes": 190,
+      "rows": 1,
+      "origin_url_equals_request": true,
+      "download_metadata_utc": "2026-12-01T17:16:09.302484Z",
+      "request_key": "outturn"
+    },
+    "windfor": {
+      "sha256_downloaded_file": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0",
+      "downloaded_bytes": 11,
+      "rows": 0,
+      "origin_url_equals_request": true,
+      "download_metadata_utc": "2026-12-01T17:16:12.477313Z",
+      "request_key": "windfor"
+    },
+    "windfor_wide": {
+      "sha256_downloaded_file": "0510f4d19e3b77bed5d0518367804fbc6c74aeb3c3dfd81467a60dc802f804a3",
+      "downloaded_bytes": 16406,
+      "rows": 146,
+      "origin_url_equals_request": true,
+      "download_metadata_utc": "2026-12-01T17:17:04.890724Z",
+      "request_key": "windfor_wide"
+    }
+  },
+  "prior_representation_hashes_replayed": {
+    "neso_late": "00b7227083bf75c128bf99124e1bc30c8afca609730610f08a8b0d4e33818614",
+    "neso_day": "e1b9e9c7f47904cf35b0d393fbbfe58cf32f92caf98a3935472401d2b0ea209b",
+    "elexon_prices": "45a880fde31cf641952b5686cf5c033f2ea76a9be3d656fdb33646948557f2c9",
+    "elexon_wind": "e95e36c6ac79b02991e9ca4e367322821753660acafb4f3bd79da713c823794f"
+  },
+  "sample_lineage": {
+    "row_selection": "For each named nonempty NESO capture choose smallest hex SHA-256 of UTF-8 isobar/phase2/independent/1729|<sample>|<provider _id>. Row hashes are compact sorted UTF-8 JSON with ensure_ascii=False, separators comma and colon. Original parent hashes use unchanged displayed text.",
+    "cases": [
+      {
+        "source": "spring",
+        "record_id": 104414,
+        "settlement_date": "2024-03-31",
+        "settlement_period": 18,
+        "delivery_utc": "2024-03-31T08:30:00Z",
+        "issue_offsetless_provider_field": "2024-03-30T08:50:32",
+        "canonical_row_sha256": "2aadd4ef7b9183b50f56179e929545ce9096fcc0f79148d1d34c3dec67f786a3",
+        "parent_digest": "b83ccba720de949207a7c1823139d88a4d7c908742647e60976e26c6ce4d1122"
+      },
+      {
+        "source": "autumn",
+        "record_id": 114485,
+        "settlement_date": "2024-10-27",
+        "settlement_period": 11,
+        "delivery_utc": "2024-10-27T04:00:00Z",
+        "issue_offsetless_provider_field": "2024-10-26T08:49:36",
+        "canonical_row_sha256": "ee6c8200b59f08f4f8409f29dd04b13d00bd78e7e898a04d5e333cf13d50a657",
+        "parent_digest": "5e6aacd7c04b8daf5bcc5e239408a4c6490c2936ea1d31f2d0b4755c5ce0a796"
+      },
+      {
+        "source": "matched",
+        "record_id": 118319,
+        "settlement_date": "2025-01-15",
+        "settlement_period": 3,
+        "delivery_utc": "2025-01-15T01:00:00Z",
+        "issue_offsetless_provider_field": "2025-01-14T08:49:37",
+        "canonical_row_sha256": "c0f23b72582d5682e97ddcdb72518dcc96d6bf742e17c323d9b284f36f1dd6ad",
+        "parent_digest": "e1b9e9c7f47904cf35b0d393fbbfe58cf32f92caf98a3935472401d2b0ea209b"
+      },
+      {
+        "source": "late",
+        "record_id": 3,
+        "settlement_date": "2018-04-17",
+        "settlement_period": 3,
+        "delivery_utc": "2018-04-17T00:00:00Z",
+        "issue_offsetless_provider_field": "2018-04-19T08:05:35",
+        "canonical_row_sha256": "cdc3421f1b447f27ffbe544d846e506085f5320b0d7d6be6945f605485a7756d",
+        "parent_digest": "00b7227083bf75c128bf99124e1bc30c8afca609730610f08a8b0d4e33818614"
+      },
+      {
+        "source": "recent",
+        "record_id": 151037,
+        "settlement_date": "2026-11-24",
+        "settlement_period": 2,
+        "delivery_utc": "2026-11-24T00:30:00Z",
+        "issue_offsetless_provider_field": "2026-11-24T08:45:00",
+        "canonical_row_sha256": "073bc3a366b1de97e658f8fb917f9d650ff390fecf5a50384993dc951201f4c7",
+        "parent_digest": "58b9667a72bc337dbc109246fa3f577e17d4c0b44b08543ec012ba4008fc05ed"
+      }
+    ]
+  },
+  "calendar_recalculated": {
+    "spring": {
+      "day": "2024-03-31",
+      "slots": 46,
+      "provider_response_chronological": false,
+      "first_three_provider_periods": [
+        44,
+        45,
+        46
+      ],
+      "utc_first": "2024-03-31T00:00:00Z",
+      "utc_last": "2024-03-31T22:30:00Z",
+      "local_01xx_fold_offset": []
+    },
+    "autumn": {
+      "day": "2024-10-27",
+      "slots": 50,
+      "provider_response_chronological": false,
+      "first_three_provider_periods": [
+        16,
+        1,
+        2
+      ],
+      "utc_first": "2024-10-26T23:00:00Z",
+      "utc_last": "2024-10-27T23:30:00Z",
+      "local_01xx_fold_offset": [
+        [
+          "01:00",
+          0,
+          "+0100"
+        ],
+        [
+          "01:30",
+          0,
+          "+0100"
+        ],
+        [
+          "01:00",
+          1,
+          "+0000"
+        ],
+        [
+          "01:30",
+          1,
+          "+0000"
+        ]
+      ]
+    }
+  },
+  "review_correction": "The initial independent assertion assumed provider row order was chronological and failed. Both payloads are out of order. Checking the explicit UTC/local date/period relation row by row, then sorting canonical UTC keys, reproduces both full days.",
+  "after_delivery_issues": [
+    {
+      "sample": "late",
+      "rejected_count": 5,
+      "local_delivery_day": "2018-04-17",
+      "candidate_cutoff_utc": "2018-04-16T09:00:00Z",
+      "issue_values_without_offset": [
+        "2018-04-19T08:05:35"
+      ],
+      "result": "After delivery and cutoff under either UTC or Europe/London interpretation."
+    },
+    {
+      "sample": "recent",
+      "rejected_count": 2,
+      "local_delivery_day": "2026-11-24",
+      "candidate_cutoff_utc": "2026-11-23T10:00:00Z",
+      "issue_values_without_offset": [
+        "2026-11-24T08:45:00"
+      ],
+      "result": "After delivery and cutoff under either UTC or Europe/London interpretation."
+    }
+  ],
+  "prearchive_observation": "2018-04-16 exact date filter returned zero. The following day has records. This bounded absence alone does not prove a continuous archive start.",
+  "matched_preexposed_observation": {
+    "utc": "2025-01-15T00:00:00Z",
+    "neso_issue_offsetless": "2025-01-14T08:49:37",
+    "neso_forecast_mw": 7867,
+    "neso_capacity_mw": 22052,
+    "fuelhh_mw": 6462,
+    "fuelhh_publish_utc": "2025-01-15T00:30:00Z",
+    "indicative_sp1_gbp_mwh": 77,
+    "price_and_summary_created_utc": "2025-01-16T00:44:43Z",
+    "matched_detailed_and_summary_values": true,
+    "negative_price_evidence": "No negative price in the 48 previously exposed Jan 15 indicative periods. The negative cost and volume fields in the summary do not establish a negative system price. Use the signed-price fixture as synthetic only."
+  },
+  "windfor_crosscheck": {
+    "wide_rows": 146,
+    "narrow_rows": 0,
+    "unique_hourly_starts": 73,
+    "rows_per_release": {
+      "2025-01-14T09:30:00Z": 73,
+      "2025-01-14T07:30:00Z": 73
+    },
+    "matched_start_versions_mw": [
+      [
+        "2025-01-14T07:30:00Z",
+        8450
+      ],
+      [
+        "2025-01-14T09:30:00Z",
+        8186
+      ]
+    ],
+    "capacity_field_present": false,
+    "conclusion": "Publication times are explicit for this hourly series. Neither matched version equals the NESO half-hourly incentive forecast. No common capacity or source population crosswalk was shown."
+  },
+  "limitations": [
+    "Only the Safari download hashes identify bytes of saved files. Displayed JSON hashes identify the UTF-8 representation. Browser download metadata identify origin and acquisition time, not historical version completeness.",
+    "The two price views reproduce one D+1 creation time. They do not independently enumerate all price revisions available by D+7 noon. The sampled FUELHH publication also does not establish the complete historical revision chain.",
+    "NESO timestamps describe issue time. Matched pre-cutoff issue, current served response and matching fields do not prove decision-time release of that value or coverage of the candidate archive.",
+    "Signed scope/rights, pre-cutoff version availability, complete label histories and a qualifying outcome-blind calendar are outstanding. No fit receipt was issued."
+  ],
+  "attribution": "Supported by National Energy SO Open Data. Contains BMRS data © Elexon Limited copyright and database right 2026."
+}
