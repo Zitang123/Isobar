@@ -1,0 +1,14 @@
+{
+  "outcome_exposed_dates": [
+    "2018-04-17",
+    "2024-01-01",
+    "2024-03-31",
+    "2024-10-27",
+    "2025-01-15",
+    "2026-11-24"
+  ],
+  "parent_registry_sha256": "d16b1ff07b667fd4dc3e5c689379fd5e9c750e7d496d07976dee60366d520310",
+  "pilot_dates": "2024-01-08 through 2024-01-14, machine-only eligibility/hashes; add to exposure before selection if any outcome disclosed",
+  "registered_utc": "2026-12-01T18:31:17.400853+00:00",
+  "schema": "isobar.exposures/1.2"
+}

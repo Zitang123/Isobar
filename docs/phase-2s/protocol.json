@@ -1,0 +1,193 @@
+{
+  "brief_sha256": "22379b0b903588f2b5f9edcebb37ce8bd6f01aa4b7e3160a6545a0ebd8451e98",
+  "budget": {
+    "allow_gpu_or_api_requirement": false,
+    "bulk_minutes_max": 90,
+    "cpu_threads_max": 4,
+    "failed_request_retries_max": 2,
+    "feasibility_minutes_max": 30,
+    "fit_minutes_max": 60,
+    "incremental_gbp": 0,
+    "mandatory_post_acquisition_wall_hours_max": 4,
+    "max_optional_external_comparators": 1,
+    "rss_gib_max": 4
+  },
+  "calibration": "per target pooled calibration-block randomized PIT CDF with monotone piecewise linear midrank mapping and endpoint anchors",
+  "chronology": {
+    "candidate_first_day": "2024-01-01",
+    "candidate_last_day": "2026-11-29",
+    "common_complete_day_mask": true,
+    "complete_days_fraction_min_per_season_with_at_least_14_calendar_days": 0.9,
+    "complete_days_fraction_min_per_split": 0.95,
+    "consecutive_complete_test_days": [
+      180,
+      180,
+      60
+    ],
+    "descriptive_fallbacks": [
+      240,
+      90
+    ],
+    "guard_days_each": 8,
+    "matched_period_fraction_min_per_split": 0.95,
+    "maturity_guard": "D+7 noon Europe/London",
+    "max_consecutive_ineligible_test_days": 3,
+    "pilot_fit_cal_val_test": [
+      180,
+      120,
+      60,
+      90
+    ],
+    "regular_fit_cal_val_test": [
+      365,
+      180,
+      90,
+      [
+        365,
+        240
+      ]
+    ],
+    "split_order": [
+      "fit",
+      "guard_1",
+      "calibration",
+      "guard_2",
+      "validation",
+      "guard_3",
+      "test"
+    ],
+    "stage_cutoffs": [
+      "origin of first scheduled calibration day",
+      "origin of first scheduled validation day",
+      "frozen snapshot",
+      "frozen snapshot"
+    ],
+    "test_date_overlap_with_preexposed_outcomes_max": 0,
+    "window_order": "latest mature end then descending month ends, 365 then 240 at each anchor; pilot only after regular tiers fail coverage/duration. No target-based reselection."
+  },
+  "class": "retrospective_snapshot_experiment",
+  "contract_policy": "offer same latest pre-cutoff hour-start signal at both half-hour decisions: B=clip(F/400,0,50) MWh. No provider-interval claim.",
+  "economics": {
+    "B_MWh": "min(50,max(0,F_hour_MW/400))",
+    "C_MWh": "h*B",
+    "ES_boundary": "fractional mass",
+    "G_MWh": "A_MW/400; nonnegative, no upper bound",
+    "K_GBP_per_MWh": [
+      70,
+      50,
+      90
+    ],
+    "R_GBP": "sum(K*C+P*(G-C))",
+    "contract_limit_MWh": 50,
+    "expected_shortfall_alpha": 0.95,
+    "hedge_grid": "0 to 1 inclusive by .01",
+    "loss": "-daily revenue",
+    "risk_aversion": 0.25,
+    "share": "1/200 of retrospective FUELHH WIND",
+    "tie": "smallest h within GBP 0.01 of maximum"
+  },
+  "features": [
+    "published WINDFOR",
+    "UTC native key",
+    "0/30 minute offset",
+    "deterministic calendar",
+    "horizon"
+  ],
+  "labels": {
+    "lag_features": false,
+    "snapshot": "pin source-specific bytes, versions and observed retrieval time; FUELHH publishTime and DISEBSP createdDateTime required no later than applicable stage. No backfill to an earlier label version.",
+    "source_features": [
+      "WINDFOR exact archived hour-start",
+      "0/30 offset",
+      "calendar",
+      "horizon"
+    ],
+    "source_targets": [
+      "FUELHH WIND",
+      "DISEBSP"
+    ],
+    "training_public_availability": "unproved"
+  },
+  "lineage": [
+    "delivery_utc",
+    "native_start_utc",
+    "publish_utc",
+    "offset_minutes",
+    "source_body_sha256",
+    "source_row_index",
+    "signal_version: selected source row SHA256"
+  ],
+  "models": {
+    "comparison": "seasonal G and P with existing sparse backoff. Censor negative energy draws only.",
+    "evaluation": "combined and separately at 0 and 30 minutes on shared eligible days. Positive signed bias = prediction minus actual. Raw signal energy bias and calibrated predictive mean bias. Pinball at registered quantiles, ensemble CRPS and central coverage/width for G and P. Descriptive offset contrast. No threshold tuning.",
+    "persistence": "unavailable unless separately qualified, omitted here",
+    "primary": "archived hour-start F/400 plus empirical generation errors by local day type+half-hour, half-hour, then same offset; min 30 at each pool, otherwise unavailable. Seasonal price with existing sparse backoff."
+  },
+  "origin": "D-1 at 10:00 Europe/London. UTC key k=floor_hour(t). Select latest exact WINDFOR[k] with recorded publishTime <= origin. Offset minutes=(t-k)/60s in {0,30}. Missing version, key, conflict or invalid selected wind rejects the key; no interpolation.",
+  "parent_protocol_sha256": "32c478fa47a53a48fde5ad44152797d1d4c3d165b5f40e15a9d7d858ca15608b",
+  "pilot": {
+    "bulk_cap_seconds": 5400,
+    "data_access": "machine-only metadata and hashes; no new raw outcomes displayed or inspected",
+    "first": "2024-01-08",
+    "last": "2024-01-14",
+    "preflight_cap_seconds": 1800,
+    "request_counts": {
+      "DISEBSP": 7,
+      "FUELHH": 1,
+      "WINDFOR": 1
+    },
+    "sample": "same aligned seven-day batch length as the bulk plan. Full UTC forecast and target coordinate coverage. Replay 5 earlier exposed dates separately.",
+    "time_estimate": "wall seconds per completed request including retries, setup of channel and receipt capture, extrapolated over missing request IDs times 1.25 for rate limits/retries. Use same channel and an available scalable serial execution path. A shorter field-only/export route needs byte and version equivalence as well as a new measurement."
+  },
+  "predictor": "Use selected hour-start signal as an explanatory variable for both offset groups by fixed modelling convention. No statement of source interval validity or forecast accuracy at either offset.",
+  "registered_utc": "2026-12-01T18:31:17.400853+00:00",
+  "release": "Review source rights, measured transport, blind chronological search, data provenance and independent signed permit before model access. Test targets remain segregated. No neural fitting, test scoring or production programme in this phase.",
+  "scenario": {
+    "dst_fallback": "use H contiguous UTC halves from calibration midnight, all inside calibration; flag approximation",
+    "method": "paired half-hourly calibration PIT paths reordered into calibrated marginal quantiles by donor rank",
+    "paths": 1000,
+    "unique_eligible_start_days_min": 100
+  },
+  "schema": "isobar.hour-start-protocol/1.2",
+  "scoring": {
+    "bootstrap_method": "paired overlapping moving calendar-day blocks with masks; percentile interval",
+    "bootstrap_replicates": 2000,
+    "central_90_calibration_warning_abs_error_gt": 0.05,
+    "central_coverage": [
+      0.5,
+      0.8,
+      0.9
+    ],
+    "confidence": 0.95,
+    "confirmatory_rule": "CI lower>0 higher utility; CI upper<0 lower; else inconclusive. All eligibility, tail and stability gates apply.",
+    "joint_energy_score_mc_pairs": 512,
+    "pinball_quantiles": [
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95
+    ],
+    "primary_block_days": 7,
+    "sensitivity_block_days": [
+      3,
+      14
+    ],
+    "sparse_diagnostic_cell_below_days": 30,
+    "tail_regime_training_quantiles": [
+      0.1,
+      0.9
+    ]
+  },
+  "seeds": {
+    "donor_paths": 1731,
+    "joint_energy_score": 1734,
+    "model": 1729,
+    "optional_augmentation": 1735,
+    "paired_bootstrap": 1733,
+    "pit_ties": 1730,
+    "validation_scenario_sensitivity": 1732
+  }
+}
