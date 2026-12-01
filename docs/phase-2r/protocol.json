@@ -1,0 +1,180 @@
+{
+  "schema": "isobar.retrospective-protocol/1.1",
+  "evidence_class": "retrospective_snapshot_experiment",
+  "parent_protocol_sha256": "62f70f2d3c5eb0131fe87149c23d01c2a87221900b728ea4871536d5b87c0775",
+  "origin": {
+    "timezone": "Europe/London",
+    "local_time": "D-1 10:00",
+    "keys": "exact UTC settlement starts",
+    "admit": "latest published WINDFOR per native key at or before origin. Map each hour to two consecutive settlement starts only on affirmative interval evidence."
+  },
+  "market": {
+    "source_features": [
+      "WINDFOR",
+      "calendar",
+      "horizon"
+    ],
+    "source_targets": [
+      "FUELHH WIND",
+      "DISEBSP"
+    ],
+    "lag_features": false,
+    "training_public_availability": "unproved",
+    "snapshot": "pin source-specific bytes, versions and observed retrieval time; FUELHH publishTime and DISEBSP createdDateTime required no later than applicable stage. No backfill to an earlier label version."
+  },
+  "economics": {
+    "share": "1/200 of retrospective FUELHH WIND",
+    "G_MWh": "A_MW/400; nonnegative, no upper bound",
+    "B_MWh": "min(50,max(0,F_hour_MW/400))",
+    "contract_limit_MWh": 50,
+    "C_MWh": "h*B",
+    "R_GBP": "sum(K*C+P*(G-C))",
+    "K_GBP_per_MWh": [
+      70,
+      50,
+      90
+    ],
+    "hedge_grid": "0 to 1 inclusive by .01",
+    "loss": "-daily revenue",
+    "expected_shortfall_alpha": 0.95,
+    "risk_aversion": 0.25,
+    "tie": "smallest h within GBP 0.01 of maximum",
+    "ES_boundary": "fractional mass"
+  },
+  "chronology": {
+    "candidate_first_day": "2024-01-01",
+    "candidate_last_day": "2026-11-29",
+    "split_order": [
+      "fit",
+      "guard_1",
+      "calibration",
+      "guard_2",
+      "validation",
+      "guard_3",
+      "test"
+    ],
+    "guard_days_each": 8,
+    "matched_period_fraction_min_per_split": 0.95,
+    "complete_days_fraction_min_per_split": 0.95,
+    "complete_days_fraction_min_per_season_with_at_least_14_calendar_days": 0.9,
+    "max_consecutive_ineligible_test_days": 3,
+    "test_date_overlap_with_preexposed_outcomes_max": 0,
+    "window_order": "latest mature end then descending month ends, 365 then 240 at each anchor; pilot only after regular tiers fail coverage/duration. No target-based reselection.",
+    "maturity_guard": "D+7 noon Europe/London",
+    "regular_fit_cal_val_test": [
+      365,
+      180,
+      90,
+      [
+        365,
+        240
+      ]
+    ],
+    "pilot_fit_cal_val_test": [
+      180,
+      120,
+      60,
+      90
+    ],
+    "consecutive_complete_test_days": [
+      180,
+      180,
+      60
+    ],
+    "descriptive_fallbacks": [
+      240,
+      90
+    ],
+    "common_complete_day_mask": true,
+    "stage_cutoffs": [
+      "origin of first scheduled calibration day",
+      "origin of first scheduled validation day",
+      "frozen snapshot",
+      "frozen snapshot"
+    ]
+  },
+  "references": {
+    "primary": "windfor_residual",
+    "other": "seasonal",
+    "persistence": "omit without separately qualified prior stream",
+    "residual_min_cell": 30,
+    "energy_draw_floor_MWh": 0,
+    "energy_draw_ceiling": null
+  },
+  "future_neural_only": {
+    "hidden": [
+      32,
+      32
+    ],
+    "activation": "tanh",
+    "features": "precutoff F/400, local slot/day-of-year cyclic coordinates, weekend and horizon in hours; training-only z-score, SD floor 1e-6",
+    "energy": "point mass sigmoid(a) at 0, positive lognormal(mu,.01+softplus(b)); natural log G in MWh",
+    "price": "train-standardised signed location-scale Student-t, df=4, scale=.01+softplus(c)",
+    "objective": "mean per-day mean per-slot of 0.5 * (energy NLL + price NLL); include train-scale Jacobian for price density in original units",
+    "inverse": "Q_G(u)=0 for u<=pi else exp(mu+sigma*Phi^-1((u-pi)/(1-pi))); Q_P(u)=mean_fit+sd_fit*(loc+scale*t4^-1(u)); scenario probability strictly between 0 and 1",
+    "optimizer": "Adam, lr=.001, 20 epochs, day batches of 32, 0 tuning trials",
+    "training_in_2r": false
+  },
+  "calibration": "per target pooled calibration-block randomized PIT CDF with monotone piecewise linear midrank mapping and endpoint anchors",
+  "scenario": {
+    "method": "paired half-hourly calibration PIT paths reordered into calibrated marginal quantiles by donor rank",
+    "paths": 1000,
+    "unique_eligible_start_days_min": 100,
+    "dst_fallback": "use H contiguous UTC halves from calibration midnight, all inside calibration; flag approximation"
+  },
+  "scoring": {
+    "pinball_quantiles": [
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95
+    ],
+    "central_coverage": [
+      0.5,
+      0.8,
+      0.9
+    ],
+    "central_90_calibration_warning_abs_error_gt": 0.05,
+    "sparse_diagnostic_cell_below_days": 30,
+    "bootstrap_method": "paired overlapping moving calendar-day blocks with masks; percentile interval",
+    "bootstrap_replicates": 2000,
+    "primary_block_days": 7,
+    "sensitivity_block_days": [
+      3,
+      14
+    ],
+    "confidence": 0.95,
+    "confirmatory_rule": "CI lower>0 higher utility; CI upper<0 lower; else inconclusive. All eligibility, tail and stability gates apply.",
+    "joint_energy_score_mc_pairs": 512,
+    "tail_regime_training_quantiles": [
+      0.1,
+      0.9
+    ]
+  },
+  "seeds": {
+    "model": 1729,
+    "pit_ties": 1730,
+    "donor_paths": 1731,
+    "validation_scenario_sensitivity": 1732,
+    "paired_bootstrap": 1733,
+    "joint_energy_score": 1734,
+    "optional_augmentation": 1735
+  },
+  "seed_derivation": "First 8 bytes of SHA-256 over UTF-8 JSON array [purpose_seed, UTC_day_or_split_id, variable_or_common, model_or_common, UTC_slot_or_index] serialized with no whitespace, interpreted unsigned big-endian; use PCG64 for NumPy draws and log library version. Model seed is the literal integer. Paired methods share donor draws and bootstrap indices.",
+  "budget": {
+    "incremental_gbp": 0,
+    "cpu_threads_max": 4,
+    "rss_gib_max": 4,
+    "fit_minutes_max": 60,
+    "mandatory_post_acquisition_wall_hours_max": 4,
+    "max_optional_external_comparators": 1,
+    "allow_gpu_or_api_requirement": false,
+    "feasibility_minutes_max": 30,
+    "bulk_minutes_max": 90,
+    "failed_request_retries_max": 2
+  },
+  "release": "immutable independent approval before fitting; modeller reads only fit/calibration/validation; no test evaluation in 2R"
+}
