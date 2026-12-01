@@ -128,6 +128,33 @@ class SourceAdapters(unittest.TestCase):
         with self.assertRaises(ValueError):
             d.projected_day(self.day, native, {}, "test")
 
+    def test_interval_register_requires_review_and_effective_dates(self):
+        signals = {self.key: object()}
+        rule = {
+            "first": "2024-10-26",
+            "last": "2024-10-27",
+            "dataset": "WINDFOR",
+            "meaning": "applies_from_start_through_two_settlement_periods",
+            "provider_document_url": "fixture reference",
+            "provider_document_section": "fixture section",
+        }
+        self.assertEqual(
+            d.supported_hours(self.day, signals, [rule]),
+            {self.key: self.key + 2 * STEP},
+        )
+        self.assertFalse(
+            d.supported_hours(self.day + timedelta(days=1), signals, [rule])
+        )
+        with self.assertRaises(ValueError):
+            d.supported_hours(self.day, signals, [rule, rule])
+        with self.assertRaises(ValueError):
+            d.supported_hours(self.day, signals, [dict(rule, meaning="hourly cadence")])
+        with tempfile.TemporaryDirectory() as directory:
+            p = Path(directory) / "policy.json"
+            p.write_text(json.dumps({"reviewed_hourly_support": [rule]}))
+            with self.assertRaisesRegex(ValueError, "unreviewed"):
+                d.preflight_audit(Path(directory), p)
+
     def test_immutable_receipt_plan_and_bulk_barrier(self):
         specs = a.plan(True)
         self.assertEqual(len({r["id"] for r in specs}), len(specs))

@@ -1,0 +1,64 @@
+{
+  "schema": "isobar.source-review/1.1",
+  "review_date": "2026-12-01",
+  "feature_families": [
+    "WINDFOR",
+    "calendar",
+    "horizon"
+  ],
+  "no_target_lags": true,
+  "hour_interval_semantics_verified": false,
+  "sources": {
+    "WINDFOR": {
+      "bound": "Publication-time dataset, latest release per native key at or before D-1 10:00 London. Observed timestamps explicitly UTC. Every hard case had a qualifying update 30 minutes before cutoff.",
+      "scope": "Forecast of wind visible through operational metering. National signal for predicting the FUELHH target. No required equality of asset membership.",
+      "remaining_gap": "The official OpenAPI data row defines dataset, publishTime, startTime and nullable generation. It omits duration, endTime and any definition of support over the next half-hour. Elexon's plot and glossary establish an hourly series. The NETA message specification describes selected half-hour periods. The investigation found no authoritative two-period validity statement.",
+      "urls": [
+        "https://data.elexon.co.uk/swagger/v1/swagger.json",
+        "https://developer.data.elexon.co.uk/",
+        "https://bmrs.elexon.co.uk/wind-generation",
+        "https://www.elexon.co.uk/bsc/glossary/wind-generation-forecast/",
+        "https://bscdocs.elexon.co.uk/bsc-module/interface-definition-documents/neta-interface-definition-and-design-document-part-1-interfaces-with-bsc-parties-and-their-agents"
+      ]
+    },
+    "FUELHH": {
+      "bound": "WIND, half-hour average MW. Check settlement date/period aliases against UTC. Select latest publication returned in this exact snapshot; pin row index and response hash. Privileged audit only.",
+      "scope": "Transmission-system aggregate measured or estimated from operational metering. Embedded, non-visible wind and changing meter coverage prevent a physical portfolio interpretation. No wind-farm census or asset-level attribution.",
+      "urls": [
+        "https://bmrs.elexon.co.uk/api-documentation/endpoint/datasets/FUELHH",
+        "https://www.elexon.co.uk/bsc/glossary/half-hourly-generation-by-fuel-type/"
+      ]
+    },
+    "DISEBSP": {
+      "bound": "Date-scoped latest indicative settlement run for each period. Equal finite systemBuyPrice and systemSellPrice required. Store signed GBP/MWh.",
+      "scope": "createdDateTime is creation, not proven first release. Retrospective labels can be revised. No historic D+7 revision or final invoice claim.",
+      "urls": [
+        "https://bmrs.elexon.co.uk/api-documentation/endpoint/balancing/settlement/system-prices/%7BsettlementDate%7D",
+        "https://bmrs.elexon.co.uk/system-prices"
+      ]
+    }
+  },
+  "breaks": [
+    "Legacy BMRS transport retired 31 May 2024. The five probes span that date. Two-sided sample availability does not establish continuous values, constant fleet membership or equivalence across interfaces."
+  ],
+  "break_url": "https://www.elexon.co.uk/bsc/article/balancing-mechanism-reporting-service-will-be-switched-off-on-31-may-2024/",
+  "bulk": {
+    "official_alternative": "Public IRIS archive stores issued messages. An archive replay would require proving equivalence to the frozen latest label for each key, plus historical coverage. A different transport supplies no missing forecast semantics.",
+    "url": "https://github.com/elexon-data/insights-docs/blob/main/docs/iris_archive.md",
+    "implemented_plan": "Serial publication-window WINDFOR and settlement-date FUELHH in at most seven delivery-day batches. Daily latest-run DISEBSP. Preflight used one day at a time. Seven-day throughput and service-imposed maxima were not measured. No demonstrated multi-date export for the exact latest-run price route."
+  },
+  "rights": {
+    "status": "PASS_PRIVATE_RESEARCH_AND_ATTRIBUTED_AGGREGATES",
+    "private_research_allowed": true,
+    "sources": [
+      "WINDFOR",
+      "FUELHH",
+      "DISEBSP"
+    ],
+    "url": "https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/",
+    "developer_terms_url": "https://developer.data.elexon.co.uk/",
+    "scope": "BMRS terms for non-BSC parties, subject to third-party rights and exclusions. Private response bodies and row-level outcomes. Public counts, timings, non-reconstructive provenance hashes, methods and aggregate evidence. No clearance for product redistribution is asserted.",
+    "attribution": "Contains BMRS data © Elexon Limited copyright and database right 2026."
+  },
+  "reviewed_hourly_support": []
+}

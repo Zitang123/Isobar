@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import math
+from pathlib import Path
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import date, datetime
@@ -161,11 +162,49 @@ def projected_day(day, native, hour_ends, split=None):
     }
 
 
-def preflight_audit(root):
+def supported_hours(day, forecasts, rules):
+    """Resolve only reviewed WINDFOR validity contracts covering this delivery date."""
+    applicable = [
+        rule
+        for rule in rules
+        if date.fromisoformat(rule["first"]) <= day <= date.fromisoformat(rule["last"])
+    ]
+    if not applicable:
+        return {}
+    if len(applicable) != 1:
+        raise ValueError("overlapping interval interpretations")
+    rule = applicable[0]
+    if (
+        rule["dataset"] != "WINDFOR"
+        or rule["meaning"] != "applies_from_start_through_two_settlement_periods"
+        or not rule.get("provider_document_url")
+        or not rule.get("provider_document_section")
+    ):
+        raise ValueError("incomplete interval evidence")
+    return {key: key + 2 * STEP for key in forecasts}
+
+
+def preflight_audit(root, policy_path=None):
+    # A market-data refresh cannot alter the study's interpretation. New authoritative
+    # documentation can be admitted in a separately reviewed source-policy revision.
+    if policy_path is None:
+        policy_path = (
+            Path(__file__).resolve().parents[2] / "docs/phase-2r/source-policy.json"
+        )
+    document = Path(policy_path).read_bytes()
+    if (
+        sha(document)
+        != "045f09f1bd7f7c45463ce213d387f7b7591d6f2fb7c2e4fb756dd6c3fbb82b45"
+    ):
+        raise ValueError("unreviewed source-policy revision")
+    policy = json.loads(document)
+    rules = policy["reviewed_hourly_support"]
     requests = plan()
     days = []
     receipts = []
-    failures = [INTERVAL_VERDICT]
+    failures = []
+    if policy["rights"]["status"] != "PASS_PRIVATE_RESEARCH_AND_ATTRIBUTED_AGGREGATES":
+        failures.append("SOURCE_RIGHTS_UNQUALIFIED")
     for d in map(date.fromisoformat, PREFLIGHT):
         keys = slots(d)
         native = {}
@@ -186,8 +225,10 @@ def preflight_audit(root):
             except (OSError, TypeError, ValueError, KeyError) as exc:
                 failures.append(f"{d}/{source}: {exc}")
                 native[source] = {}
-        # Current provider documentation supplies no valid-until mapping.
-        mask = projected_day(d, native, {})
+        ends = supported_hours(d, native["WINDFOR"], rules)
+        if not set(keys[::2]).issubset(ends) and INTERVAL_VERDICT not in failures:
+            failures.append(INTERVAL_VERDICT)
+        mask = projected_day(d, native, ends)
         days.append(
             {
                 "date": str(d),
