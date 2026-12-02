@@ -1,0 +1,39 @@
+{
+  "private_objects": [
+    {
+      "pathname": "phase4/2026-12-02/predictors.tar.gz",
+      "access": "private",
+      "size": 498051,
+      "sha256": "3e32676c67ae0d725bce11cccd4d4809bdfbd35e1faba6410e734f981af42080",
+      "private_restore_http_status": 200
+    },
+    {
+      "pathname": "phase4/2026-12-02/frozen-decisions.tar.gz",
+      "access": "private",
+      "size": 5673113,
+      "sha256": "ea22a1a9fa589bf9e3cfe2f0070c4bbd61d8740f3b894724b88349da6c963c14",
+      "private_restore_http_status": 200
+    },
+    {
+      "pathname": "phase4/2026-12-02/validation-ledger.tar.gz",
+      "access": "private",
+      "size": 126577,
+      "sha256": "5fbe9472bf072172e126e8cb51816314f42d5173763b211daabc320b4da91dbc",
+      "private_restore_http_status": 200
+    },
+    {
+      "pathname": "phase4/2026-12-02/scored-ledger-and-event.tar.gz",
+      "access": "private",
+      "size": 495367,
+      "sha256": "2b8d3abeea496e39b78350395d83b96aa50648c5ee83b5e927809c884d86a3be",
+      "private_restore_http_status": 200
+    }
+  ],
+  "frozen_parent_archives": "../phase-3/run.json",
+  "research_worker_vcpus": 2,
+  "research_worker_memory_gib": 4,
+  "number_of_scoring_events": 1,
+  "scoring_wall_seconds": 6.384359384,
+  "scoring_peak_rss_kib": 126812,
+  "incremental_gbp": 0
+}
