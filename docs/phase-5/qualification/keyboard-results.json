@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "browser": "147.0.7727.15",
+  "public_html_sha256": "9cbc9e37d9bc1c61aad21c7975f8918d37f0061da4d8f1a76c74d944716c9471",
+  "mode": "Public standalone, no pointer input",
+  "checks": {
+    "overview": {
+      "keyboard_section_reached": true,
+      "expanded_details": true,
+      "expanded_navigation": 1,
+      "main": 1,
+      "tables": 1
+    },
+    "forecast": {
+      "keyboard_section_reached": true,
+      "expanded_details": true,
+      "expanded_navigation": 1,
+      "main": 1,
+      "tables": 1
+    },
+    "scenarios": {
+      "keyboard_section_reached": true,
+      "expanded_details": true,
+      "expanded_navigation": 1,
+      "main": 1,
+      "tables": 1
+    },
+    "decision": {
+      "keyboard_section_reached": true,
+      "expanded_details": true,
+      "expanded_navigation": 1,
+      "main": 1,
+      "tables": 1
+    },
+    "benchmarks": {
+      "keyboard_section_reached": true,
+      "expanded_details": true,
+      "expanded_navigation": 1,
+      "main": 1,
+      "tables": 4
+    },
+    "evidence": {
+      "keyboard_section_reached": true,
+      "expanded_details": true,
+      "expanded_navigation": 1,
+      "main": 1,
+      "tables": 0
+    }
+  },
+  "assistance": "Automated Chromium accessibility tree inspection. Human assistive-technology testing remains unmeasured."
+}

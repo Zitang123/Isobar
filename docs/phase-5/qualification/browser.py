@@ -176,15 +176,27 @@ def main(args):
         assert all(term in page.locator("#views").inner_text() for term in ["874.83","1,691.58","3,092.18","Inconclusive"])
         open_view(page,url,"decision",date=FIRST,period=trace["utc"])
         frozen=page.locator('[data-value="frozen-hedge"]').inner_text()
-        original=page.locator("#preview-mean").inner_text()
+        frozen_panel = page.locator("aside").filter(has=page.locator('[data-value="frozen-hedge"]'))
+        frozen_metrics = frozen_panel.locator(".value, .sub, dl").all_inner_texts()
+        def displayed_tradeoff():
+            return {key: page.locator("#preview-" + key).inner_text() for key in ("mean", "es")}
+        original = displayed_tradeoff()
+        assert page.locator("#hedge").input_value() == "80" and frozen == "80%"
         hedge(page,51)
-        assert original!=page.locator("#preview-mean").inner_text()
+        manual = displayed_tradeoff()
+        assert all(original[key] != manual[key] for key in original)
+        assert manual == {"mean": "£139,297", "es": "−£80,826"}
+        assert frozen_panel.locator(".value, .sub, dl").all_inner_texts() == frozen_metrics
         assert page.locator('[data-value="frozen-hedge"]').inner_text()==frozen
         page.locator("#exact-hedge-grid summary").click()
         tr=page.locator("#exact-hedge-grid tbody tr").nth(51).inner_text()
         for v in ("mean_gbp_day","es_loss_gbp_day"): assert str(trace["decision"][v]) in tr
         assert page.locator("#decision-chart [data-hedge]").count()==101
         url51=page.url
+        section(page,"benchmarks")
+        assert page.locator("#benchmark-table").inner_text() == base
+        page.goto(url51)
+        page.wait_for_selector("#hedge")
         page.locator(".next a").click()
         assert str(trace["decision"]["mean_gbp_day"]) in page.locator("#views").inner_text()
         assert trace["frontier_source_sha256"] in page.locator("#views").inner_text()
@@ -203,6 +215,8 @@ def main(args):
                 assert page.locator('[data-value="frozen-hedge"]').inner_text()==f"{selected}%"
         section(page,"benchmarks")
         assert page.locator("#benchmark-table").inner_text()==base
+        ok("manual_hedge", {"frozen_hedge": frozen, "manual_hedge": "51%", "original": original,
+                            "manual": manual, "frozen_metrics_equal": True, "benchmark_table_equal": True})
         ok("grid_and_benchmark",{"points":101,"term_combinations":15,"trace":trace["decision"],"frozen_benchmark_equal":True})
         ok("deep_link_history","Reload, back and forward retained the 51% manual preview")
         open_view(page,url,"scenarios",date=FIRST)
