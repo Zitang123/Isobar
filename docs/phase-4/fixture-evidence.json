@@ -1,0 +1,18 @@
+{
+  "base_commit": "1e6fe92beec5eff4531713dd0196f67c01265f27",
+  "inherited_cases": 72,
+  "inherited_seconds": 8.419,
+  "inherited_exit": 0,
+  "phase4_cases": 9,
+  "suite_cases": 81,
+  "suite_exit": 0,
+  "suite_seconds": 9.442,
+  "fixture_command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=src python3 -m unittest discover -s tests",
+  "log_sha256": "839c834f8b9a4ffa9d53d4af2ad47b754a667d8b081067ca4cc35cad122b0da6",
+  "inherited_log_sha256": "487f8d171ec6c81772c2baf7ee876e18d4f354d84a024ba9639ad3e6d16b1c4e",
+  "fixture_source_sha256": {
+    "tests/test_decision.py": "b5dddea10d5e5f7f46c629a13f4f7fd7d31ee94655181dffef3009001b3b9e9f",
+    "tests/test_decision_scores.py": "e30aa6834a526792012ac075eefc3b683ff2b3e910f4ff806120750d7375a829"
+  },
+  "inherited_signature_check": "Phase 3 verifier passed both SSH signatures, source, baseline map (189) and neural map (93)."
+}

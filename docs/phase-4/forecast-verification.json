@@ -1,0 +1,734 @@
+{
+  "test": {
+    "freeze": {
+      "eligible_days": 365,
+      "eligible_slots": 17520,
+      "files_sha256": {
+        "decisions.jsonl": "4e2cdd1096e3f3de733ca0be51ba2f94250ae567782285556297d04275c1f84e",
+        "frontiers.jsonl": "f6c8dffbe4d6593ed82c5e939f170b8c1b202c064d5e2e9d3e643033d4843615",
+        "scenarios.jsonl": "f81a7a3c4d4d316ad543e5ee405031fb4154f4c0d8a4083967240bc6ee9149d0"
+      },
+      "fit_calls": 0,
+      "fit_thresholds": {
+        "generation_p10_mwh": 5.341,
+        "price_p90_gbp_per_mwh": 118.0
+      },
+      "frozen_artifact_maps": {
+        "neural": "ca3c984c8b93a6919426e2654bab5dec636d9a218222f4c5367129d9b5b2c804",
+        "windfor_residual": "65f1338144c7e40e06475c9abe694d2d2659735fe8edf82fb3e619a40dbced92"
+      },
+      "inputs_sha256": "0538abc9b8e612ef1d0f661c5323027c63bd2a7f8cd9632db157672e6b56d009",
+      "ordered_dates_sha256": "4fff014b70106efbf8b598502d13eac3717df4aec0350ec77d861c5a75bbfea1",
+      "parent_permit_sha256": "9d2b53b78d2d358a44afbb70a8fea78f3258e3ff204e6e2d01ce72d60dd97d87",
+      "resources": {
+        "peak_rss_gib": 0.13306427001953125,
+        "wall_seconds": 21.017025727000032
+      },
+      "schema": "isobar.decision-freeze/1",
+      "split": "test",
+      "test_target_reads": 0,
+      "verification": {
+        "neural": {
+          "alternate_seed_changed_days": 0,
+          "alternate_seed_max_abs_hedge_pct": 0,
+          "alternate_seed_total_abs_hedge_pct": 0,
+          "validation_path_replays": 0
+        },
+        "windfor_residual": {
+          "alternate_seed_changed_days": 0,
+          "alternate_seed_max_abs_hedge_pct": 0,
+          "alternate_seed_total_abs_hedge_pct": 0,
+          "validation_path_replays": 0
+        }
+      }
+    },
+    "models": {
+      "neural": {
+        "by_strike": {
+          "50": {
+            "nondominated_choices_per_day": {
+              "max": 67,
+              "mean": 11.112328767123287,
+              "median": 1,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 0,
+                "mean": 0,
+                "median": 0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 0,
+                "mean": 0,
+                "median": 0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 21,
+                "mean": 0.06575342465753424,
+                "median": 0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 41,
+                "mean": 1.178082191780822,
+                "median": 0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 57,
+                "mean": 2.350684931506849,
+                "median": 0,
+                "min": 0
+              }
+            }
+          },
+          "70": {
+            "nondominated_choices_per_day": {
+              "max": 74,
+              "mean": 24.19178082191781,
+              "median": 21,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 100,
+                "mean": 4.657534246575342,
+                "median": 0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 100,
+                "mean": 6.147945205479452,
+                "median": 0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 100,
+                "mean": 7.712328767123288,
+                "median": 0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 100,
+                "mean": 9.868493150684932,
+                "median": 0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 100,
+                "mean": 13.893150684931507,
+                "median": 0,
+                "min": 0
+              }
+            }
+          },
+          "90": {
+            "nondominated_choices_per_day": {
+              "max": 84,
+              "mean": 41.37260273972603,
+              "median": 44,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 100,
+                "mean": 48.49315068493151,
+                "median": 0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 100,
+                "mean": 50.46849315068493,
+                "median": 44,
+                "min": 0
+              },
+              "0.25": {
+                "max": 100,
+                "mean": 52.87945205479452,
+                "median": 54,
+                "min": 0
+              },
+              "0.50": {
+                "max": 100,
+                "mean": 54.986301369863014,
+                "median": 56,
+                "min": 0
+              },
+              "1.00": {
+                "max": 100,
+                "mean": 54.104109589041094,
+                "median": 53,
+                "min": 0
+              }
+            }
+          }
+        },
+        "distinct_drawn_donor_starts": {
+          "max": 180,
+          "mean": 178.33972602739726,
+          "median": 179,
+          "min": 176
+        },
+        "dst_fallback_days": 2,
+        "eligible_donor_starts": {
+          "max": 180,
+          "mean": 179.0027397260274,
+          "median": 179,
+          "min": 179
+        },
+        "share_drawn_outside_origin_calendar_quarter": 0.7517178082191781,
+        "worst_five_percent_primary": {
+          "distinct": {
+            "max": 16,
+            "mean": 10.871232876712329,
+            "median": 11,
+            "min": 7
+          },
+          "effective": {
+            "max": 11.904761904761914,
+            "mean": 8.676845633282003,
+            "median": 8.62068965517242,
+            "min": 5.341880341880349
+          },
+          "largest_share": {
+            "max": 0.3199999999999998,
+            "mean": 0.1766027397260273,
+            "median": 0.17999999999999988,
+            "min": 0.11999999999999993
+          }
+        }
+      },
+      "windfor_residual": {
+        "by_strike": {
+          "50": {
+            "nondominated_choices_per_day": {
+              "max": 90,
+              "mean": 50.83287671232877,
+              "median": 57,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 0,
+                "mean": 0,
+                "median": 0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 0,
+                "mean": 0,
+                "median": 0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 0,
+                "mean": 0,
+                "median": 0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 72,
+                "mean": 2.5863013698630137,
+                "median": 0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 83,
+                "mean": 13.038356164383561,
+                "median": 0,
+                "min": 0
+              }
+            }
+          },
+          "70": {
+            "nondominated_choices_per_day": {
+              "max": 95,
+              "mean": 59.47671232876712,
+              "median": 65,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 100,
+                "mean": 2.73972602739726,
+                "median": 0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 100,
+                "mean": 15.098630136986301,
+                "median": 0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 99,
+                "mean": 16.315068493150687,
+                "median": 0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 88,
+                "mean": 18.454794520547946,
+                "median": 0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 90,
+                "mean": 45.50958904109589,
+                "median": 52,
+                "min": 0
+              }
+            }
+          },
+          "90": {
+            "nondominated_choices_per_day": {
+              "max": 94,
+              "mean": 51.605479452054794,
+              "median": 66,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 100,
+                "mean": 30.684931506849313,
+                "median": 0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 100,
+                "mean": 38.515068493150686,
+                "median": 0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 100,
+                "mean": 63.62465753424657,
+                "median": 69,
+                "min": 0
+              },
+              "0.50": {
+                "max": 100,
+                "mean": 71.2904109589041,
+                "median": 75,
+                "min": 0
+              },
+              "1.00": {
+                "max": 100,
+                "mean": 74.66575342465754,
+                "median": 78,
+                "min": 1
+              }
+            }
+          }
+        },
+        "distinct_drawn_donor_starts": {
+          "max": 180,
+          "mean": 178.33972602739726,
+          "median": 179,
+          "min": 176
+        },
+        "dst_fallback_days": 2,
+        "eligible_donor_starts": {
+          "max": 180,
+          "mean": 179.0027397260274,
+          "median": 179,
+          "min": 179
+        },
+        "share_drawn_outside_origin_calendar_quarter": 0.7517178082191781,
+        "worst_five_percent_primary": {
+          "distinct": {
+            "max": 16,
+            "mean": 10.824657534246576,
+            "median": 11,
+            "min": 7
+          },
+          "effective": {
+            "max": 12.62626262626264,
+            "mean": 8.66638278833278,
+            "median": 8.62068965517242,
+            "min": 5.530973451327442
+          },
+          "largest_share": {
+            "max": 0.3199999999999998,
+            "mean": 0.17769750902147627,
+            "median": 0.17999999999999988,
+            "min": 0.11999999999999993
+          }
+        }
+      }
+    },
+    "slots_per_day": {
+      "46": 1,
+      "48": 363,
+      "50": 1
+    }
+  },
+  "validation": {
+    "freeze": {
+      "eligible_days": 90,
+      "eligible_slots": 4320,
+      "files_sha256": {
+        "decisions.jsonl": "89d7e105395f0d659e5afbe37617167edeec0e2883bf8ac11d22559b1ad4eecd",
+        "frontiers.jsonl": "4fad0baabe1972f71e82ad8233158cae66eb752d079ddceb92b4237897d7e57b",
+        "scenarios.jsonl": "06f034bc8907ecf536a06ad3d33f14ace273b02f0186039012c5f4e624b0eddf"
+      },
+      "fit_calls": 0,
+      "fit_thresholds": {
+        "generation_p10_mwh": 5.341,
+        "price_p90_gbp_per_mwh": 118.0
+      },
+      "frozen_artifact_maps": {
+        "neural": "ca3c984c8b93a6919426e2654bab5dec636d9a218222f4c5367129d9b5b2c804",
+        "windfor_residual": "65f1338144c7e40e06475c9abe694d2d2659735fe8edf82fb3e619a40dbced92"
+      },
+      "inputs_sha256": "95787d25847d903a53d9b517f29e8e8ebb32a6cc04940087b021dcc4b3ac907a",
+      "ordered_dates_sha256": "dccbedc2ae0890a8fbd6559b22ad3830c5c5ea10294d18989bf603ca9a4e61d0",
+      "parent_permit_sha256": "9d2b53b78d2d358a44afbb70a8fea78f3258e3ff204e6e2d01ce72d60dd97d87",
+      "resources": {
+        "peak_rss_gib": 0.1359710693359375,
+        "wall_seconds": 10.238008293999997
+      },
+      "schema": "isobar.decision-freeze/1",
+      "split": "validation",
+      "test_target_reads": 0,
+      "verification": {
+        "neural": {
+          "alternate_seed_changed_days": 2,
+          "alternate_seed_max_abs_hedge_pct": 6,
+          "alternate_seed_total_abs_hedge_pct": 9,
+          "validation_path_replays": 90
+        },
+        "windfor_residual": {
+          "alternate_seed_changed_days": 22,
+          "alternate_seed_max_abs_hedge_pct": 10,
+          "alternate_seed_total_abs_hedge_pct": 61,
+          "validation_path_replays": 90
+        }
+      }
+    },
+    "models": {
+      "neural": {
+        "by_strike": {
+          "50": {
+            "nondominated_choices_per_day": {
+              "max": 61,
+              "mean": 9.977777777777778,
+              "median": 1.0,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 37,
+                "mean": 0.5777777777777777,
+                "median": 0.0,
+                "min": 0
+              }
+            }
+          },
+          "70": {
+            "nondominated_choices_per_day": {
+              "max": 71,
+              "mean": 24.92222222222222,
+              "median": 23.0,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 50,
+                "mean": 0.6666666666666666,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 55,
+                "mean": 1.8111111111111111,
+                "median": 0.0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 59,
+                "mean": 6.911111111111111,
+                "median": 0.0,
+                "min": 0
+              }
+            }
+          },
+          "90": {
+            "nondominated_choices_per_day": {
+              "max": 85,
+              "mean": 46.56666666666667,
+              "median": 49.5,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 100,
+                "mean": 12.222222222222221,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 100,
+                "mean": 11.966666666666667,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 100,
+                "mean": 18.11111111111111,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 100,
+                "mean": 26.511111111111113,
+                "median": 25.0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 100,
+                "mean": 33.98888888888889,
+                "median": 36.5,
+                "min": 0
+              }
+            }
+          }
+        },
+        "distinct_drawn_donor_starts": {
+          "max": 179,
+          "mean": 178.34444444444443,
+          "median": 179.0,
+          "min": 175
+        },
+        "dst_fallback_days": 0,
+        "eligible_donor_starts": {
+          "max": 179,
+          "mean": 179,
+          "median": 179.0,
+          "min": 179
+        },
+        "share_drawn_outside_origin_calendar_quarter": 0.9294777777777778,
+        "worst_five_percent_primary": {
+          "distinct": {
+            "max": 14,
+            "mean": 10.955555555555556,
+            "median": 11.0,
+            "min": 8
+          },
+          "effective": {
+            "max": 12.019230769230775,
+            "mean": 8.737846539464856,
+            "median": 8.561643835616444,
+            "min": 6.067961165048548
+          },
+          "largest_share": {
+            "max": 0.2799999999999998,
+            "mean": 0.17555555555555544,
+            "median": 0.17999999999999988,
+            "min": 0.09999999999999995
+          }
+        }
+      },
+      "windfor_residual": {
+        "by_strike": {
+          "50": {
+            "nondominated_choices_per_day": {
+              "max": 83,
+              "mean": 41.63333333333333,
+              "median": 49.5,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 0,
+                "mean": 0,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 76,
+                "mean": 1.9666666666666666,
+                "median": 0.0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 80,
+                "mean": 10.222222222222221,
+                "median": 0.0,
+                "min": 0
+              }
+            }
+          },
+          "70": {
+            "nondominated_choices_per_day": {
+              "max": 100,
+              "mean": 51.022222222222226,
+              "median": 61.0,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 100,
+                "mean": 3.3333333333333335,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 100,
+                "mean": 10.977777777777778,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 83,
+                "mean": 13.6,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 83,
+                "mean": 14.677777777777777,
+                "median": 0.0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 83,
+                "mean": 36.36666666666667,
+                "median": 44.5,
+                "min": 0
+              }
+            }
+          },
+          "90": {
+            "nondominated_choices_per_day": {
+              "max": 95,
+              "mean": 46.78888888888889,
+              "median": 56.5,
+              "min": 1
+            },
+            "selected_hedge_pct": {
+              "0.00": {
+                "max": 100,
+                "mean": 30,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.10": {
+                "max": 100,
+                "mean": 36.91111111111111,
+                "median": 0.0,
+                "min": 0
+              },
+              "0.25": {
+                "max": 100,
+                "mean": 55.13333333333333,
+                "median": 61.0,
+                "min": 0
+              },
+              "0.50": {
+                "max": 100,
+                "mean": 63.266666666666666,
+                "median": 68.0,
+                "min": 0
+              },
+              "1.00": {
+                "max": 100,
+                "mean": 66.07777777777778,
+                "median": 71.5,
+                "min": 0
+              }
+            }
+          }
+        },
+        "distinct_drawn_donor_starts": {
+          "max": 179,
+          "mean": 178.34444444444443,
+          "median": 179.0,
+          "min": 175
+        },
+        "dst_fallback_days": 0,
+        "eligible_donor_starts": {
+          "max": 179,
+          "mean": 179,
+          "median": 179.0,
+          "min": 179
+        },
+        "share_drawn_outside_origin_calendar_quarter": 0.9294777777777778,
+        "worst_five_percent_primary": {
+          "distinct": {
+            "max": 21,
+            "mean": 10.61111111111111,
+            "median": 11.0,
+            "min": 6
+          },
+          "effective": {
+            "max": 14.539221119564909,
+            "mean": 8.518443620616145,
+            "median": 8.474673653245091,
+            "min": 5.605381165919283
+          },
+          "largest_share": {
+            "max": 0.2799999999999998,
+            "mean": 0.18059555555555545,
+            "median": 0.17999999999999988,
+            "min": 0.11999999999999993
+          }
+        }
+      }
+    },
+    "slots_per_day": {
+      "48": 90
+    }
+  }
+}
