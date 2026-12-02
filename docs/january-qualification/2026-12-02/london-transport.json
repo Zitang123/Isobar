@@ -1,0 +1,252 @@
+{
+  "archive_counts_including_pilot": {
+    "attempts": 1358,
+    "body_bytes": 117608680,
+    "fresh_http": 1358,
+    "retries": 0,
+    "reused": 5
+  },
+  "archive_hash_serialization": "UTF-8 compact JSON of ordered [request ID,receipt SHA-256,body SHA-256] arrays in plan(True) order; no newline",
+  "archive_http_statuses": {
+    "200": 1358,
+    "None": 5
+  },
+  "archive_request_and_receipt_hash_list_sha256": "4e79316e188cb47fa363e79daba06d3dc7bec93537303c3a212e9ef9197d22fe",
+  "archive_throughput_seconds": 449.406717,
+  "bulk_job": {
+    "command": "PYTHONPATH=src .venv/bin/python -m isobar.signal_acquire bulk --store var/raw/v1_2/london-direct-20261202 --old var/raw/v1_1/study-20261201",
+    "duration_ms": 449577,
+    "end_utc": "2026-12-02T10:21:15.625Z",
+    "exit_code": 0,
+    "source": "Vercel session command startedAt + durationMs, millisecond resolution",
+    "start_utc": "2026-12-02T10:13:46.048Z"
+  },
+  "bulk_session": {
+    "limit_seconds": 5400,
+    "opened_utc": "2026-12-02T10:13:46.218283+00:00"
+  },
+  "gate_before_bulk": {
+    "elapsed_seconds": 2.629951,
+    "estimated_seconds_with_headroom": 492.75054152777784,
+    "pilot_coordinate_check": true,
+    "remaining_ids": 1349,
+    "route": "http",
+    "serial_download_route_measured": true,
+    "status": "PASS",
+    "unique_new_requests": 9
+  },
+  "host_region": "lhr1",
+  "pilot_observation": {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "isobar.signal_acquire",
+      "pilot",
+      "--store",
+      "var/raw/v1_2/london-direct-20261202"
+    ],
+    "attempts": {
+      "DISEBSP_2024-01-08_2024-01-08": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      },
+      "DISEBSP_2024-01-09_2024-01-09": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      },
+      "DISEBSP_2024-01-10_2024-01-10": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      },
+      "DISEBSP_2024-01-11_2024-01-11": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      },
+      "DISEBSP_2024-01-12_2024-01-12": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      },
+      "DISEBSP_2024-01-13_2024-01-13": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      },
+      "DISEBSP_2024-01-14_2024-01-14": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      },
+      "FUELHH_2024-01-08_2024-01-14": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      },
+      "WINDFOR_2024-01-08_2024-01-14": {
+        "attempts": 1,
+        "errors": [],
+        "http_status": 200
+      }
+    },
+    "dns": {
+      "addresses": [
+        "20.90.140.202"
+      ],
+      "elapsed_seconds": 0.0022801549999940107,
+      "started_utc": "2026-12-02T10:12:15.298637+00:00",
+      "status": "PASS"
+    },
+    "ended_utc": "2026-12-02T10:12:15.298618+00:00",
+    "exit_code": 0,
+    "started_utc": "2026-12-02T10:12:12.606312+00:00",
+    "terminal_line": [
+      "complete"
+    ],
+    "wall_seconds": 2.692289388000006
+  },
+  "pilot_receipts": [
+    {
+      "body_bytes": 307597,
+      "capture": "http_body",
+      "receipt_sha256": "6a643f2f78de993d8717b96a87dd22fab9f559b3cb6ede159fa8a25bbf9a4ec3",
+      "request": {
+        "first": "2024-01-08",
+        "id": "WINDFOR_2024-01-08_2024-01-14",
+        "last": "2024-01-14",
+        "source": "WINDFOR",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2024-01-06T10%3A00%3A00Z&publishDateTimeTo=2024-01-13T10%3A00%3A00Z"
+      },
+      "retrieved_utc": "2026-12-02T10:12:12.741801+00:00",
+      "rows": 2744,
+      "sha256": "6294322ce0a3c4f687b094890f6093e9e7fb5170c9122e0dd5ca959f10835495"
+    },
+    {
+      "body_bytes": 60861,
+      "capture": "http_body",
+      "receipt_sha256": "2d1c405132207f2aa23249c5cc05f9a1167437b9ebac7601c4cdb18a8b5594af",
+      "request": {
+        "first": "2024-01-08",
+        "id": "FUELHH_2024-01-08_2024-01-14",
+        "last": "2024-01-14",
+        "source": "FUELHH",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH?settlementDateFrom=2024-01-08&settlementDateTo=2024-01-14&fuelType=WIND"
+      },
+      "retrieved_utc": "2026-12-02T10:12:13.036995+00:00",
+      "rows": 336,
+      "sha256": "6639abf6da5ec6c91332668dc907737045e1c4be43c68e2f22c427f9be6e13a1"
+    },
+    {
+      "body_bytes": 42712,
+      "capture": "http_body",
+      "receipt_sha256": "31dd2a7737f0a5acc8c8d0483030fa46e36ab2696c96b259c70f311f59ee1077",
+      "request": {
+        "first": "2024-01-08",
+        "id": "DISEBSP_2024-01-08_2024-01-08",
+        "last": "2024-01-08",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-08"
+      },
+      "retrieved_utc": "2026-12-02T10:12:13.315933+00:00",
+      "rows": 48,
+      "sha256": "a29efb8da7a341740d66fd4a73732bb5e802416d7e808ed7f20fe89711c8c412"
+    },
+    {
+      "body_bytes": 42973,
+      "capture": "http_body",
+      "receipt_sha256": "c47d8250d67a7bf1828f0224faa0e69f7f74bc889d11aa88aea4eb5ad5c030e7",
+      "request": {
+        "first": "2024-01-09",
+        "id": "DISEBSP_2024-01-09_2024-01-09",
+        "last": "2024-01-09",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-09"
+      },
+      "retrieved_utc": "2026-12-02T10:12:13.598238+00:00",
+      "rows": 48,
+      "sha256": "a236e4b4f9ea5015bf31d636af70a1ea4ca16d5405d4f49bf0879c9565390221"
+    },
+    {
+      "body_bytes": 42662,
+      "capture": "http_body",
+      "receipt_sha256": "ac45841cde52e7cc6c7483f3c9a874164ea25f1ba5aca67bd4df8d25ca84305e",
+      "request": {
+        "first": "2024-01-10",
+        "id": "DISEBSP_2024-01-10_2024-01-10",
+        "last": "2024-01-10",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-10"
+      },
+      "retrieved_utc": "2026-12-02T10:12:13.884853+00:00",
+      "rows": 48,
+      "sha256": "4e37f96aa8868d572941327041a70d3d7d1b40e5463f00ea94cf17cd4ebb9f99"
+    },
+    {
+      "body_bytes": 42757,
+      "capture": "http_body",
+      "receipt_sha256": "86b9679343645b4f978e4e6d3f71a0652d54b110c92af765b028d2504d8843ef",
+      "request": {
+        "first": "2024-01-11",
+        "id": "DISEBSP_2024-01-11_2024-01-11",
+        "last": "2024-01-11",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-11"
+      },
+      "retrieved_utc": "2026-12-02T10:12:14.172330+00:00",
+      "rows": 48,
+      "sha256": "4486aa8d158391bcec16ef31dc49075352b1de69984d7c731af691882a959967"
+    },
+    {
+      "body_bytes": 42611,
+      "capture": "http_body",
+      "receipt_sha256": "4875a7fd45b6efb7525e12d3a351082d14fe1104beab9df531bb45b207bf7353",
+      "request": {
+        "first": "2024-01-12",
+        "id": "DISEBSP_2024-01-12_2024-01-12",
+        "last": "2024-01-12",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-12"
+      },
+      "retrieved_utc": "2026-12-02T10:12:14.468604+00:00",
+      "rows": 48,
+      "sha256": "5a582e1c2899f431536164e0c290e97c14bac111fd5875fbe074f8bc44877ac5"
+    },
+    {
+      "body_bytes": 42580,
+      "capture": "http_body",
+      "receipt_sha256": "872d47a2aafc0bd5173260c1a1a6fdfa2c1f7a87f1723d3c89fbe864bdd7de49",
+      "request": {
+        "first": "2024-01-13",
+        "id": "DISEBSP_2024-01-13_2024-01-13",
+        "last": "2024-01-13",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-13"
+      },
+      "retrieved_utc": "2026-12-02T10:12:14.753407+00:00",
+      "rows": 48,
+      "sha256": "fc86920331f70d0bd744e212592f95157dc02f657f859eb9d2bdf54e9c927832"
+    },
+    {
+      "body_bytes": 42767,
+      "capture": "http_body",
+      "receipt_sha256": "6e07cc59fe38267cd0df491f29a9f93e7ef2fb6a798534c89708a27720e88562",
+      "request": {
+        "first": "2024-01-14",
+        "id": "DISEBSP_2024-01-14_2024-01-14",
+        "last": "2024-01-14",
+        "source": "DISEBSP",
+        "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2024-01-14"
+      },
+      "retrieved_utc": "2026-12-02T10:12:15.032683+00:00",
+      "rows": 48,
+      "sha256": "9b205febdc7369769ee06835c9f3b28400100b8a9b1000727dccf4045c8e8eef"
+    }
+  ],
+  "pinned_main": "b7efa7d8564e6357d87e66dcaa0b180a6b453588",
+  "planned_requests": 1363,
+  "provider": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026.",
+  "schema": "isobar.january-transport/1"
+}

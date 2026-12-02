@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "reviewer": "isobar-january-computational-reviewer",
+  "class": "Independent computational replay on two isolated VMs, retrospective validation only.",
+  "script_sha256": "bf3065a1078a97d6fe83ece90e83dba859f8fc0a0e6677429df402c87b8baae8",
+  "entry_sha256": "e531bb13daafadd74d76dafb62aad72fdbf323940eed9baef6261df7d2ce2bda",
+  "prefit_sha256": "a09bc678c1987b72e2455f5289a3bfbad1120cdb6908c80deeedc0e9a80ab138",
+  "workers": [
+    {
+      "role": "primary",
+      "started_utc": "2026-12-02T10:45:28.865Z",
+      "duration_ms": 2933,
+      "exit": 0
+    },
+    {
+      "role": "independent_reproduction",
+      "started_utc": "2026-12-02T10:45:28.353Z",
+      "duration_ms": 2220,
+      "exit": 0
+    }
+  ],
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python docs/phase-3/review_results.py --bundle /vercel/model-inputs --output /vercel/model-results/neural",
+  "common_result": {
+    "artifact_files": 93,
+    "artifact_map_sha256": "ca3c984c8b93a6919426e2654bab5dec636d9a218222f4c5367129d9b5b2c804",
+    "calibration": "44a7457c3b614782dcac4bc390d157c0db3948acfd0909a0bd74d305b45ae142",
+    "fit": "dd3c600cda7f3c98b23da3818d939d213c9e86ecadc4af07fcf49c31dbaf81e5",
+    "independent_analytic_quantiles": 672,
+    "independent_marginal_aggregates": 18,
+    "independent_neural_trajectory_values": 96,
+    "test_rows_read": 0,
+    "validation": "67c7976ed7f408b32bb6137a80513fa63d4cb52f7ed4e19311c55ac66d3fde34",
+    "validation_periods": 4320
+  },
+  "methods": [
+    "Rehash all artifacts and compare the complete name-to-digest map across both executions.",
+    "For the first chronological validation origin, independently rebuild eight input columns, both tanh hidden layers, marginal laws and the calibration inverse from stored fit parameters. Verify the seven analytic quantiles at each of 48 slots for both targets with independent SciPy normal/t4 inverse CDFs.",
+    "Reconstruct the registered PCG64 donor draw and replica tie order, then reconstruct every bivariate half-hour value of the first generated trajectory at that origin.",
+    "Across all 90 validation days, independently recompute ensemble CRPS via sorted order-statistic weights, mean seven-level pinball, and central 90% coverage. Compare both targets in both offset groups and combined at absolute and relative tolerance 1e-10."
+  ],
+  "access": "The reviewer opened only the signed train/calibration/validation bundle and neural model-side artifacts. No test targets were available.",
+  "fixture_results": "72 regression tests passed on the review workstation before historical fitting, including five new neural fixtures. The pre-fit CDF and inverse-survival numerical fixes were verified."
+}

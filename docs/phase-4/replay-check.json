@@ -1,0 +1,22 @@
+{
+  "all_match": true,
+  "eligible_days": 365,
+  "eligible_slots": 17520,
+  "fit_calls": 0,
+  "inputs_sha256": "0538abc9b8e612ef1d0f661c5323027c63bd2a7f8cd9632db157672e6b56d009",
+  "ordered_dates_sha256": "4fff014b70106efbf8b598502d13eac3717df4aec0350ec77d861c5a75bbfea1",
+  "primary_files_sha256": {
+    "decisions.jsonl": "4e2cdd1096e3f3de733ca0be51ba2f94250ae567782285556297d04275c1f84e",
+    "frontiers.jsonl": "f6c8dffbe4d6593ed82c5e939f170b8c1b202c064d5e2e9d3e643033d4843615",
+    "scenarios.jsonl": "f81a7a3c4d4d316ad543e5ee405031fb4154f4c0d8a4083967240bc6ee9149d0"
+  },
+  "replay_files_sha256": {
+    "decisions.jsonl": "4e2cdd1096e3f3de733ca0be51ba2f94250ae567782285556297d04275c1f84e",
+    "frontiers.jsonl": "f6c8dffbe4d6593ed82c5e939f170b8c1b202c064d5e2e9d3e643033d4843615",
+    "scenarios.jsonl": "f81a7a3c4d4d316ad543e5ee405031fb4154f4c0d8a4083967240bc6ee9149d0"
+  },
+  "schema": "isobar.phase4-deterministic-replay/1",
+  "split": "test",
+  "test_target_reads": 0,
+  "verified": true
+}

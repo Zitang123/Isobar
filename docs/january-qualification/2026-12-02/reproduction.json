@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "private_hashes_checked_per_run": 189,
+  "identical_private_hash_map_sha256": "65f1338144c7e40e06475c9abe694d2d2659735fe8edf82fb3e619a40dbced92",
+  "independent": {
+    "file_count": 189,
+    "digest_map": "65f1338144c7e40e06475c9abe694d2d2659735fe8edf82fb3e619a40dbced92",
+    "validation_sha": "bee54000a94305c7272194fc972ed0dfb05b03988f427899a81700048ed4d11d",
+    "fit_seconds": 1.0253871749999917,
+    "wall_seconds": 20.68068706799997,
+    "rss_gib": 0.14630508422851562,
+    "report_sha": "e7344bae8d0fa919d22483139a98b63e6b6425efac500a8245462c816b7cc51f"
+  },
+  "primary": {
+    "file_count": 189,
+    "digest_map": "65f1338144c7e40e06475c9abe694d2d2659735fe8edf82fb3e619a40dbced92",
+    "validation_sha": "bee54000a94305c7272194fc972ed0dfb05b03988f427899a81700048ed4d11d",
+    "fit_seconds": 1.7122752029999901,
+    "wall_seconds": 28.373579362999976,
+    "rss_gib": 0.14510345458984375,
+    "report_sha": "e7344bae8d0fa919d22483139a98b63e6b6425efac500a8245462c816b7cc51f"
+  },
+  "independent_wall_ms": 31137,
+  "isolated_source": "Separate clean London microVM, no raw store or storage credentials. Pinned Git tree and wrapper, clean CPython 3.13.18 virtual environment, numpy 2.3.4, scipy 1.17.1, one numerical thread, deny-all egress for validation.",
+  "private_backups": [
+    {
+      "storage": "private Vercel Blob, ISOBAR research project",
+      "pathname": "january/2026-12-02/registered-receipts-20261202.tar.gz",
+      "size": 8950812,
+      "sha256": "8ab736fd4d6880200bb4d7fc55f4f18eb66ffa2f324245fcbc66cb98d937e834",
+      "private_restore_http_status": 200
+    },
+    {
+      "storage": "private Vercel Blob, ISOBAR research project",
+      "pathname": "january/2026-12-02/approved-model-inputs.tar.gz",
+      "size": 1327288,
+      "sha256": "4d55f1ab24705ce52c61d34fc40f978aebb10d94644fb9fd15e1b117bd1f0f96",
+      "private_restore_http_status": 200
+    },
+    {
+      "pathname": "january/2026-12-02/baselines-primary.tar.gz",
+      "access": "private",
+      "size": 64675096,
+      "sha256": "56461fbb2db3f5074dcf5f2f4c8ce0486752bd43bc30021c83bfac1e63f44e09",
+      "private_restore_http_status": 200
+    }
+  ],
+  "test_outcomes_scored": 0
+}

@@ -1,0 +1,19 @@
+{
+  "phase": "ISOBAR V1 Phase 4",
+  "parent": "1e6fe92beec5eff4531713dd0196f67c01265f27",
+  "population": "Previously signed v1.2 common eligible calendar, Europe/London settlement days and UTC half-hours, no post-hoc exclusions. Ground truth is the uncapped national wind 1/200 proxy in MWh and signed indicative imbalance price.",
+  "inputs": "D-1 as-of published hour-start WINDFOR serves :00/:30. B=clip(WINDFOR_MW/400,0,50) MWh. One daily h chosen at 0.01 increments across [0,1]. Constant 50 MW means 25 MWh per interval.",
+  "models": ["windfor_residual","neural"],
+  "frozen": "Phase 3 fits, transforms, calibration, eligible donor ranks, draw seeds and 1000 paired paths. No refit, selection or tuning.",
+  "revenue": "sum(K*C + P*(G-C)) in GBP per delivery day",
+  "strikes_gbp_mwh": [50,70,90],
+  "risk_weights": [0,0.1,0.25,0.5,1],
+  "tail": "exact worst 1/20 mass on signed loss=-revenue; VaR is the lower inverse CDF; equal realised day weights",
+  "decision": "maximise mean revenue minus lambda*ES; smallest hedge within 0.01 GBP/day of best; nondominance compares mean up and loss ES down",
+  "primary": "neural minus windfor_residual realised utility, K=70, lambda=0.25",
+  "fixed": ["none","constant","full"],
+  "bootstrap": {"replicates":2000,"blocks_calendar_days":[7,3,14],"generator":"rng_for(1733, split_id), reset for each block size; PCG64. Uniform starts 0 through n-L inclusive, overlapping noncircular calendar blocks. Sample with replacement, concatenate, truncate to n, keep eligibility mask and pairings. Recompute both means and exact ES in every replicate.","indices":"SHA256 contiguous row-major little-endian int32. Calendar endpoints are signed block boundaries inclusive. Percentiles 2.5 and 97.5, linear NumPy quantiles."},
+  "interpretation": "Primary CI above/below zero supports higher/lower utility. Flag block sensitivity when alternate blocks lose or reverse directional significance. Fewer than 15 tail-day equivalents is descriptive. All secondary comparisons descriptive.",
+  "stress": {"thresholds":"fit-only 10th percentile G and 90th percentile P inclusive, joint event within same slot; any such slot marks day","negative":"at least one P<0","top_loss":"poorest ceil(N/20) days by primary reference revenue, shared across all strategies","largest_week":"remove common complete contiguous seven-day window with highest sum of abs(P*G) across all half-hours; earliest start breaks ties","clock":"46/48/50 slots; count zero-basis slots and days, P=K, shortfall/surplus at both price signs","dependence":"pair days at exact calendar lag 1 or 7, Pearson loss correlation","quarters":"calendar quarters, descriptive points and paired seven-day intervals within quarter; quarter label included in bootstrap split seed"},
+  "privacy": "No sealed targets in decision worker. Independent reviewer verifies commitments, signs phase-specific one-event permit before target joins. Durable private no-overwrite event before access. Only aggregate outcomes go to public Git."
+}

@@ -1,0 +1,36 @@
+{
+  "execution": {
+    "argv": [
+      ".venv/bin/python",
+      "docs/january-qualification/run_baselines.py",
+      "--bundle",
+      "/vercel/model-inputs",
+      "--permit-sha256",
+      "9d2b53b78d2d358a44afbb70a8fea78f3258e3ff204e6e2d01ce72d60dd97d87",
+      "--output",
+      "/vercel/model-results/primary"
+    ],
+    "started_utc": "2026-12-02T10:30:19.946608+00:00",
+    "finished_utc": "2026-12-02T10:31:02.237308+00:00",
+    "wall_seconds": 42.29073150399995,
+    "user_cpu_seconds": 41.791398,
+    "system_cpu_seconds": 0.399742,
+    "max_rss_kib": 152152,
+    "exit": 0
+  },
+  "model_worker": {
+    "fit_seconds": 1.7122752029999901,
+    "wall_seconds": 28.373579362999976,
+    "peak_rss_gib": 0.14510345458984375,
+    "fit_asof_utc": "2025-01-18T10:00:00+00:00",
+    "calibration_asof_utc": "2025-07-25T09:00:00+00:00",
+    "snapshot_utc": "2026-12-02T10:21:15.625000+00:00"
+  },
+  "private_artifact_count": 189,
+  "private_manifest_sha256": "7fa719755f499aae99de6e7ca3289b93acc04c02b362b1683c0d75447f521828",
+  "engine_validation_sha256": "bee54000a94305c7272194fc972ed0dfb05b03988f427899a81700048ed4d11d",
+  "aggregate_sha256": "e7344bae8d0fa919d22483139a98b63e6b6425efac500a8245462c816b7cc51f",
+  "private_archive_sha256": "56461fbb2db3f5074dcf5f2f4c8ce0486752bd43bc30021c83bfac1e63f44e09",
+  "private_archive_bytes": 64675096,
+  "initial_launch": "Optional /usr/bin/time executable absent. Wrapper stopped before invoking a model. Retried via Python subprocess with monotonic and child resource counters."
+}
