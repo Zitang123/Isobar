@@ -1,0 +1,77 @@
+{
+  "primary": {
+    "resources": {
+      "fit_seconds": 0.8756612649999624,
+      "peak_rss_gib": 0.14935302734375,
+      "wall_seconds": 20.24093489300003
+    },
+    "total_reopened": 93,
+    "all_match": true,
+    "map": "ca3c984c8b93a6919426e2654bab5dec636d9a218222f4c5367129d9b5b2c804",
+    "host_region": "lhr1",
+    "process_wall_ms": 22326,
+    "started_utc": "2026-12-02T10:44:03.188Z",
+    "exit_code": 0,
+    "fixture_seconds": 22.036,
+    "fixture_tests": 72
+  },
+  "independent": {
+    "resources": {
+      "fit_seconds": 0.7369914220000737,
+      "peak_rss_gib": 0.14904022216796875,
+      "wall_seconds": 15.002018203000034
+    },
+    "total_reopened": 93,
+    "all_match": true,
+    "map": "ca3c984c8b93a6919426e2654bab5dec636d9a218222f4c5367129d9b5b2c804",
+    "host_region": "lhr1",
+    "process_wall_ms": 16028,
+    "started_utc": "2026-12-02T10:44:51.742Z",
+    "exit_code": 0,
+    "fixture_seconds": 15.735,
+    "fixture_tests": 72
+  },
+  "private_objects": [
+    {
+      "storage": "private Vercel Blob, ISOBAR research project",
+      "pathname": "january/2026-12-02/registered-receipts-20261202.tar.gz",
+      "size": 8950812,
+      "sha256": "8ab736fd4d6880200bb4d7fc55f4f18eb66ffa2f324245fcbc66cb98d937e834",
+      "private_restore_http_status": 200
+    },
+    {
+      "storage": "private Vercel Blob, ISOBAR research project",
+      "pathname": "january/2026-12-02/qualification-bundle.tar.gz",
+      "size": 3454547,
+      "sha256": "2582622f23f854cf84e8a157557a201e0845fabbb8e5a3cab4937cac3aa24bce",
+      "private_restore_http_status": 200
+    },
+    {
+      "storage": "private Vercel Blob, ISOBAR research project",
+      "pathname": "january/2026-12-02/approved-model-inputs.tar.gz",
+      "size": 1327288,
+      "sha256": "4d55f1ab24705ce52c61d34fc40f978aebb10d94644fb9fd15e1b117bd1f0f96",
+      "private_restore_http_status": 200
+    },
+    {
+      "pathname": "january/2026-12-02/baselines-primary.tar.gz",
+      "access": "private",
+      "size": 64675096,
+      "sha256": "56461fbb2db3f5074dcf5f2f4c8ce0486752bd43bc30021c83bfac1e63f44e09",
+      "private_restore_http_status": 200
+    },
+    {
+      "pathname": "january/2026-12-02/neural-primary.tar.gz",
+      "access": "private",
+      "size": 67467975,
+      "sha256": "c9a75e93a10b79a29f84bd69a970f912a92ee0fce1242e30aa07409bc0b4e376",
+      "private_restore_http_status": 200
+    }
+  ],
+  "source_commit": "c9280898596325f9e8ff7dd94ecf18c8a97714fe",
+  "entry_commit": "d59514c9747a4e152e4dc52ed61f1de59628343a",
+  "fit_threads_per_worker": 1,
+  "gpu": false,
+  "incremental_gbp": 0,
+  "test_scores": 0
+}
