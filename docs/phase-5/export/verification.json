@@ -1,0 +1,78 @@
+{
+  "phase4_parent": "dadd0331f70d89ddde1cb6325a77ec411e24d975",
+  "environment": {
+    "python": "3.13",
+    "numpy": "2.3.4",
+    "scipy": "1.17.1",
+    "network": "disabled during numerical export",
+    "private_inputs": [
+      "verified Phase 4 predictor-only archive",
+      "verified Phase 4 decision freeze",
+      "Phase 3 WINDFOR fit/calibration in verified conventional archive"
+    ]
+  },
+  "public": {
+    "access": "public",
+    "resources": 9,
+    "eligible_dates": 365,
+    "exported_dates": [
+      "2025-11-01",
+      "2026-01-19",
+      "2026-03-29",
+      "2026-10-25"
+    ],
+    "periods": 192,
+    "grid_rows": 1212,
+    "individual_paths": 0,
+    "catalog_sha256": "71ab5dc7c81f46ca621f6e986bac529f6b67923215511db8cf6f6540cf3a56f6"
+  },
+  "authorised": {
+    "access": "local",
+    "resources": 9,
+    "eligible_dates": 365,
+    "exported_dates": [
+      "2025-11-01",
+      "2026-01-19",
+      "2026-03-29",
+      "2026-10-25"
+    ],
+    "periods": 192,
+    "grid_rows": 1212,
+    "individual_paths": 8,
+    "catalog_sha256": "966773ca5d0c86c9684e1f1eaaabc042e14595ce0e66aacd48d69f0d785f413e"
+  },
+  "checks": {
+    "scope": "Retrospective replay only",
+    "complete_tensor_sha256_replays": 4,
+    "scenario_count_per_case": 1000,
+    "target_joins": 0,
+    "model_fits": 0,
+    "new_scoring_events": 0,
+    "complete_data_tree_second_run": "Both entire data trees byte-identical with diff -qr exit 0",
+    "additional_requested_date": {
+      "date": "2026-07-09",
+      "periods": 48,
+      "grid_rows": 303,
+      "public_catalog_sha256": "80d95423f43ce382c18a46b5312a2b1dbd588e56ed9801896f87799184170c95"
+    },
+    "outside_mask_requested_date": {
+      "date": "2025-10-30",
+      "outcome": "Rejected before model restore; no output directory"
+    },
+    "reader_adverse_fixtures": {
+      "missing": "Missing resource or symlink escape",
+      "corrupt": "ARTIFACT_HASH_MISMATCH: 2026-10-25.json",
+      "unreferenced": "Unreferenced files in data release"
+    }
+  },
+  "archive_transfers": {
+    "public": {
+      "bytes": 68705,
+      "sha256": "1f2183de1cde7c16b6eabc5471bd8a887f0cf9646387be8ecdeeb68a4b02b55e"
+    },
+    "local": {
+      "bytes": 125004,
+      "sha256": "78226bfdb32320d3c0e86176b167c797ee13906a10ae25189cffb08ee337fc8b"
+    }
+  }
+}
