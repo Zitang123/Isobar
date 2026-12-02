@@ -1,0 +1,173 @@
+{
+  "actual_request_attempts": 1,
+  "base_main": "b7efa7d8564e6357d87e66dcaa0b180a6b453588",
+  "base_tree": "f20b2ec2487c8a07d7f9c00a164acee1e2871c7d",
+  "completed_requests": 0,
+  "dns_probe": {
+    "address_count": 0,
+    "elapsed_seconds": 0.001762084080837667,
+    "error_code": 8,
+    "host": "data.elexon.co.uk",
+    "message": "nodename nor servname provided, or not known",
+    "port": 443,
+    "started_utc": "2026-12-02T10:01:54.799294+00:00",
+    "status": "FAILED"
+  },
+  "first_request": {
+    "first": "2024-01-08",
+    "id": "WINDFOR_2024-01-08_2024-01-14",
+    "last": "2024-01-14",
+    "source": "WINDFOR",
+    "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR?publishDateTimeFrom=2024-01-06T10%3A00%3A00Z&publishDateTimeTo=2024-01-13T10%3A00%3A00Z"
+  },
+  "gate_output": {
+    "reason": "no completed measured pilot channel",
+    "status": "BLOCKED"
+  },
+  "http_responses": 0,
+  "http_status": null,
+  "independently_network_enabled_host_tested": false,
+  "machine": "available managed local macOS execution environment",
+  "pilot_clock": {
+    "opened_utc": "2026-12-02T10:01:09.450127+00:00",
+    "seconds_until_error": 0.013745,
+    "stopped_on_error_utc": "2026-12-02T10:01:09.463872+00:00"
+  },
+  "pilot_command": {
+    "command": "PYTHONPATH=src python3 -m isobar.signal_acquire pilot --store var/raw/v1_2/january-qualification-20261202",
+    "ended_utc": "2026-12-02T10:01:09.478079+00:00",
+    "exit_code": 1,
+    "last_error": [
+      "urllib.error.URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    ],
+    "started_utc": "2026-12-02T10:01:09.388273+00:00",
+    "stdout": "",
+    "wall_seconds": 0.08921037497930229
+  },
+  "plan": {
+    "bulk_cap_seconds": 5400,
+    "direct_http_seconds_per_request": null,
+    "headroom_multiplier": 1.25,
+    "projected_direct_http_bulk_seconds": null,
+    "rational_seconds_per_request_upper_bound": "4320/1349",
+    "remaining_unique_ids": 1349,
+    "request_ids": 1363,
+    "reusable_request_metadata": {
+      "DISEBSP_2024-01-01_2024-01-01": {
+        "body_sha256": "3c6a38804c278c180be340b37c6f27024fd123a5d071029ae1ebce674f3ca276",
+        "receipt_sha256": "5493898e0bb6489d85fb17e4d943d1b5ab4b2e3efd8a360d295f593bb26705a6",
+        "store": "var/raw/v1_1/study-20261201"
+      },
+      "DISEBSP_2024-01-08_2024-01-08": {
+        "body_sha256": "a29efb8da7a341740d66fd4a73732bb5e802416d7e808ed7f20fe89711c8c412",
+        "receipt_sha256": "0d2e805b6ef64c7052ad5b9b48aa2e90025834a09e2ae7c125729efb62fd0a42",
+        "store": "var/raw/v1_2/study-20261201"
+      },
+      "DISEBSP_2024-01-09_2024-01-09": {
+        "body_sha256": "a236e4b4f9ea5015bf31d636af70a1ea4ca16d5405d4f49bf0879c9565390221",
+        "receipt_sha256": "e6e93e91aa27af7f238eaf5fd9cdaa7c6f1a45b1bac8d3b5dceaa131683fac64",
+        "store": "var/raw/v1_2/study-20261201"
+      },
+      "DISEBSP_2024-01-10_2024-01-10": {
+        "body_sha256": "4e37f96aa8868d572941327041a70d3d7d1b40e5463f00ea94cf17cd4ebb9f99",
+        "receipt_sha256": "acd9b17d9f03c1f4cffebcf977d29a51e237f764e1be49608d04e63a45727190",
+        "store": "var/raw/v1_2/study-20261201"
+      },
+      "DISEBSP_2024-01-11_2024-01-11": {
+        "body_sha256": "4486aa8d158391bcec16ef31dc49075352b1de69984d7c731af691882a959967",
+        "receipt_sha256": "31a0c5d9b5d36a0c56cda24efab918d7861fa23b59c1b116052da04cdfbde2f3",
+        "store": "var/raw/v1_2/study-20261201"
+      },
+      "DISEBSP_2024-01-12_2024-01-12": {
+        "body_sha256": "5a582e1c2899f431536164e0c290e97c14bac111fd5875fbe074f8bc44877ac5",
+        "receipt_sha256": "1239f4a59d3bed2cc664c392707b2a6a5a730425eb4d505a7011c4e9ddc36401",
+        "store": "var/raw/v1_2/study-20261201"
+      },
+      "DISEBSP_2024-01-13_2024-01-13": {
+        "body_sha256": "fc86920331f70d0bd744e212592f95157dc02f657f859eb9d2bdf54e9c927832",
+        "receipt_sha256": "59d42a4359b819518e1b1f8cd8c2da6a99f6a2f36134d4ae3f329cf0588fa7ba",
+        "store": "var/raw/v1_2/study-20261201"
+      },
+      "DISEBSP_2024-01-14_2024-01-14": {
+        "body_sha256": "9b205febdc7369769ee06835c9f3b28400100b8a9b1000727dccf4045c8e8eef",
+        "receipt_sha256": "1f36c73d9d8985b39f445f9622a431ab740f184c9b247565f878dde2f9a1ed37",
+        "store": "var/raw/v1_2/study-20261201"
+      },
+      "DISEBSP_2024-03-31_2024-03-31": {
+        "body_sha256": "4045783ec3b458efe81c3add4f58eae3b3290502c3141768af3547c33b0875e5",
+        "receipt_sha256": "4c099cbf0520bb9478857816bb717c238f32bbaa259d2e17b7807009934efd0c",
+        "store": "var/raw/v1_1/study-20261201"
+      },
+      "DISEBSP_2024-10-27_2024-10-27": {
+        "body_sha256": "d37f6c0c670c05f92f8b05f8e02b2bf373db4dad6beffdb6840f6a97fe387381",
+        "receipt_sha256": "861e955a2114c0ba29964c3a03de82c39a3a285e38ec301c541b713c992b5058",
+        "store": "var/raw/v1_1/study-20261201"
+      },
+      "DISEBSP_2025-01-15_2025-01-15": {
+        "body_sha256": "45a880fde31cf641952b5686cf5c033f2ea76a9be3d656fdb33646948557f2c9",
+        "receipt_sha256": "1e77e998512b34e2b4df0f6b9a86fc7074f8c2f3b8d1db4e375cc1e34cc9ed7f",
+        "store": "var/raw/v1_1/study-20261201"
+      },
+      "DISEBSP_2026-11-24_2026-11-24": {
+        "body_sha256": "cd5358874996ff5e6da559e70fcb9a44132434dfbef1176879a20c50abe65110",
+        "receipt_sha256": "772fb11826035607dd48226993701000e81f2b1cf6e0bd6404c2a5fe74ecdd18",
+        "store": "var/raw/v1_1/study-20261201"
+      },
+      "FUELHH_2024-01-08_2024-01-14": {
+        "body_sha256": "6639abf6da5ec6c91332668dc907737045e1c4be43c68e2f22c427f9be6e13a1",
+        "receipt_sha256": "16fd5d6d6290aaf5bd2460217b94f66ff28560724ef7ad9eae2dba345b673a4b",
+        "store": "var/raw/v1_2/study-20261201"
+      },
+      "WINDFOR_2024-01-08_2024-01-14": {
+        "body_sha256": "6294322ce0a3c4f687b094890f6093e9e7fb5170c9122e0dd5ca959f10835495",
+        "receipt_sha256": "18fefae57c6337dc29f7ccfbb51e70735b34859f92dc58458de8e769a41207b4",
+        "store": "var/raw/v1_2/study-20261201"
+      }
+    },
+    "seconds_for_nine_upper_bound": 28.821349147516678,
+    "seconds_per_request_upper_bound": 3.202372127501853
+  },
+  "previous_negative_fit_freeze_sha256": "ce044d345e03b52e96c2adfc8befe42cbc82e9d871567cfa89c1b1d295df1104",
+  "private_attempt_snapshot_manifest_sha256": "cbf695ad5f6a0276f0e02b8daedc948e01b62c693cbc5990eb43b026a0ca4105",
+  "protocol_sha256": "c6f3b20e3b5399bafea254ac00db9ec68f3a02e55a4b68b44b8bebc5ce8e977e",
+  "registered_request_ids": [
+    "WINDFOR_2024-01-08_2024-01-14",
+    "FUELHH_2024-01-08_2024-01-14",
+    "DISEBSP_2024-01-08_2024-01-08",
+    "DISEBSP_2024-01-09_2024-01-09",
+    "DISEBSP_2024-01-10_2024-01-10",
+    "DISEBSP_2024-01-11_2024-01-11",
+    "DISEBSP_2024-01-12_2024-01-12",
+    "DISEBSP_2024-01-13_2024-01-13",
+    "DISEBSP_2024-01-14_2024-01-14"
+  ],
+  "regressions": {
+    "december_snapshot_replayed_bytes": 1211740,
+    "interpretation": "December archive replay and software tests only.",
+    "old_matched_half_hours": 576,
+    "old_slots_at_each_offset": 288,
+    "test_elapsed_seconds": 7.438,
+    "tests_executed": 67,
+    "tests_passed": 67
+  },
+  "response_headers": null,
+  "retries": 0,
+  "schema": "isobar.january-entry-gate/1",
+  "stop": {
+    "archive_requests": 0,
+    "calibration_runs": 0,
+    "combined_metrics": null,
+    "incremental_spend_gbp": 0,
+    "model_fits": 0,
+    "new_fit_permit": null,
+    "new_research_freeze_sha256": null,
+    "new_split": null,
+    "offset_00_metrics": null,
+    "offset_30_metrics": null,
+    "real_scenarios": 0,
+    "real_validation_days": 0,
+    "test_outcomes_unsealed": 0
+  },
+  "unattempted_requests": 8,
+  "workstream": "January data qualification; executed early on 2026-12-02 as requested"
+}

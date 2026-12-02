@@ -1,0 +1,19 @@
+{
+  "body_sha256": [],
+  "control_files_sha256": {
+    "attempts/WINDFOR_2024-01-08_2024-01-14/1": "0b5ed3f1d7ab32a348ec102edb8a607f4ae23f8a2b9b510fd5163b01098fae74",
+    "attempts/WINDFOR_2024-01-08_2024-01-14/1.error": "c7e8ffa7a6bef89ada1282ab4083953b40a81cf0dede1422041b11d8d9707549",
+    "dns.json": "911440fe7edfac6046d1be08920119305d25dcead5140ce898d6b686212160b3",
+    "measurements/http-error.json": "dffd744b807bc5093a40331a2c40deef39139bdb6138836b8c9cb9eb6b16d9df",
+    "measurements/http-start.json": "0b91ce288ff819fdd64564e281638889afe3532600f3fd2bfd14e7977b83f698",
+    "process.json": "56432a86b5883d479c71484c7b8cf651736a05f621202b8de61bc91dc805a674",
+    "sessions/preflight.json": "81152ddaf6245ed8546fa1b5413569c60e9a31e7da4bc5ae1a249ce4d6bfc93d"
+  },
+  "dataset_sha256": null,
+  "fresh_at_start": true,
+  "kind": "failed_direct_http_attempt_metadata",
+  "raw_provider_bytes": 0,
+  "receipt_sha256": [],
+  "root": "var/raw/v1_2/january-qualification-20261202",
+  "schema": "isobar.transport-attempt-snapshot/1"
+}

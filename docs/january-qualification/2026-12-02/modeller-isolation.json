@@ -1,0 +1,31 @@
+{
+  "scope": "dedicated private model-worker isolation before signed input transfer or fitting",
+  "session_id": "sbx_7qjqkGsnfgvJDQlDljf5FqUx64T3",
+  "region": "lhr1",
+  "public_routes": [],
+  "public_base_commit": "b7efa7d8564e6357d87e66dcaa0b180a6b453588",
+  "additional_code_sha256": "1f3f9574eee28bb5df888bacd24a312c249d0628a3f0d786cdcb6aad80ec79e4",
+  "python": "3.13.18",
+  "numpy": "2.3.4",
+  "scipy": "1.17.1",
+  "provision_source": "pinned public Git checkout; no mounts specified",
+  "private_dest": "/vercel/model-inputs",
+  "model_command_cwd": "/vercel/Isobar",
+  "network_policy": {
+    "mode": "deny-all"
+  },
+  "checked_at_utc": "2026-12-02T10:24:23.805273+00:00",
+  "endpoint_probes_without_body_read": {
+    "https://data.elexon.co.uk": "URLError",
+    "https://github.com": "URLError"
+  },
+  "absent_archive_and_credential_paths": {
+    "/vercel/Isobar/var/raw": true,
+    "/vercel/Isobar/var/restricted": true,
+    "/vercel/model-inputs/test.json": true,
+    "/vercel/.aws/credentials": true,
+    "/vercel/.ssh/id_ed25519": true
+  },
+  "listed_provider_credential_variables_present": [],
+  "input_dir_count": 0
+}
