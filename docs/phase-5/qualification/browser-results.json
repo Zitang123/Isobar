@@ -1,0 +1,100 @@
+{
+  "actual_browser": true,
+  "browser": "Chromium 147.0.7727.15",
+  "checks": {
+    "authorised_paired_workflows": "Two historical origins. Checked shared IDs, shared UTC, signed negative price, basis, imbalance and cashflow against private exported bytes.",
+    "corrupt": "Explicit state; affected values withheld; retry loaded frozen case",
+    "deep_link_history": "Reload, back and forward retained the 51% manual preview",
+    "desktop_six_screens": "Six rendered routes at 1360 \u00d7 900",
+    "evidence_links_local": {
+      "benchmarks": "f30b6a322cdee1bd1a77234a59390044d48e29b334862a5fbcdebd6009381a9f",
+      "forecast": "9d2b53b78d2d358a44afbb70a8fea78f3258e3ff204e6e2d01ce72d60dd97d87",
+      "neural_validation": "67c7976ed7f408b32bb6137a80513fa63d4cb52f7ed4e19311c55ac66d3fde34"
+    },
+    "evidence_links_public": {
+      "benchmarks": "f30b6a322cdee1bd1a77234a59390044d48e29b334862a5fbcdebd6009381a9f",
+      "forecast": "9d2b53b78d2d358a44afbb70a8fea78f3258e3ff204e6e2d01ce72d60dd97d87",
+      "neural_validation": "67c7976ed7f408b32bb6137a80513fa63d4cb52f7ed4e19311c55ac66d3fde34"
+    },
+    "excluded_and_unbundled": "Both reasons distinguished; no fixture fallback",
+    "figure_source_trace": {
+      "mwh": 44.315,
+      "order_statistic": 500,
+      "paths": 1000,
+      "quantile": 0.5,
+      "sp": 25
+    },
+    "grid_and_benchmark": {
+      "frozen_benchmark_equal": true,
+      "points": 101,
+      "term_combinations": 15,
+      "trace": {
+        "es_loss_gbp_day": -80826.03744001163,
+        "hedge_pct": 51,
+        "mean_gbp_day": 139296.7213861564,
+        "strike": 70
+      }
+    },
+    "keyboard_and_reduced_motion": "Tab, visible focus, menu open/escape, section, Home/End/Right, exact table; reduced-motion media query active",
+    "loading": "Delayed genuine response marked busy with values withheld",
+    "manual_hedge": {
+      "benchmark_table_equal": true,
+      "frozen_hedge": "80%",
+      "frozen_metrics_equal": true,
+      "manual": {
+        "es": "\u2212\u00a380,826",
+        "mean": "\u00a3139,297"
+      },
+      "manual_hedge": "51%",
+      "original": {
+        "es": "\u2212\u00a3114,063",
+        "mean": "\u00a3138,029"
+      }
+    },
+    "missing": "Explicit state; affected values withheld; retry loaded frozen case",
+    "offline_local_files": "All six routes worked in both double-clickable HTML editions with zero HTTP requests.",
+    "page_errors": 0,
+    "public_restriction": "Paired aggregate axes available, private scenario selector and numerics withheld",
+    "reflow_320": "All six routes, exact tables and menu rendered at 320 CSS pixels",
+    "reflow_390": "All six routes, exact tables and menu rendered at 390 CSS pixels",
+    "stale_records": "Archival status visible; conflicting day revision withheld in correctly rehashed QA replicas",
+    "unsupported_version": "Conflicting schema withheld in otherwise intact, hash-verified QA edition",
+    "workflow_2025-11-01": {
+      "ordered_utc_keys_unique": true,
+      "screens": 6,
+      "slots": 48
+    },
+    "workflow_2026-01-19": {
+      "ordered_utc_keys_unique": true,
+      "screens": 6,
+      "slots": 48
+    },
+    "workflow_2026-03-29": {
+      "ordered_utc_keys_unique": true,
+      "screens": 6,
+      "slots": 46
+    },
+    "workflow_2026-10-25": {
+      "ordered_utc_keys_unique": true,
+      "screens": 6,
+      "slots": 50
+    },
+    "zoom": "Measured Chromium visual viewport scale 2.0 and tested 680 CSS-pixel reflow for a 1360-pixel desktop on every route."
+  },
+  "counterexample_class": "simulated negative price in precommitted joint scenarios",
+  "local_manifest_sha256": "3db7daaf6b92849097b2d28032ef78066e8cded36b547295b73dc49cfd46250d",
+  "public_manifest_sha256": "a7e8d0c98c22b7e1cfbe09ef07d326f804bec8fec6c86a1727149cb6f3b450e7",
+  "screenshots": {
+    "320-decision.webp": "c9a045e7d4ea6f6305fae3d71938029b7c4e93c860b05a957875f83d73cfcaa1",
+    "320-overview.webp": "6fdfb48c252f9d69bc23fd93acf3f48a33695119014bb3c99ec43cb75d15b4f8",
+    "390-decision.webp": "51df961407a58f83bdab2650a5ae9bdb306cb2deab0ee260a9620d67f6a8f708",
+    "390-overview.webp": "8f92816f5c77f77dfc3f682aa10162725664c84063a98e37408ae38d2c2c67ab",
+    "desktop-benchmarks.webp": "ed0b1ff5486ebbdbbb895d477cf9298bb021ca28ab52599bd53af3ade99e523d",
+    "desktop-decision.webp": "31416b9af65ce6899791e59a993d349b7907a5fb9255ff8a6ba7ee73d9913ea7",
+    "desktop-evidence.webp": "7c387cdf89bf820496019993d4ca14bb5bd4af955baa1cdb517d12bd7b21bf4a",
+    "desktop-forecast.webp": "5877821491e424f060a1684d7e332f00ca60f541f6ae319716c9cfa136b7d0c3",
+    "desktop-overview.webp": "87bdfb2871435c41c20f409b125f0090ff1be863c29fc367f06ba03c357a343d",
+    "desktop-scenarios.webp": "e5c75c085ef5ae1ab29a8c7ba9701e91936e0bfe839975baca9b6c17dfe94259"
+  },
+  "status": "PASS"
+}

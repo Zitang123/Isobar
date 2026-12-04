@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "chromium": "147.0.7727.15",
+  "mechanism": "chrome.tabs.setZoom/getZoom",
+  "native_tab_zoom": 2,
+  "before": {
+    "width": 1360,
+    "ratio": 1
+  },
+  "after": {
+    "width": 680,
+    "ratio": 2
+  },
+  "reflow_checked": {
+    "overview": true,
+    "forecast": true,
+    "scenarios": true,
+    "decision": true,
+    "benchmarks": true,
+    "evidence": true
+  }
+}
