@@ -14,6 +14,8 @@ from typing import TypedDict
 
 import numpy as np
 
+from research_sources import REV, research_sources
+
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "docs/phase-4"))
@@ -24,9 +26,7 @@ from predict import PARENT_PERMIT, array_sha, features, file_sha, restore, verif
 
 P4 = ROOT / "docs/phase-4"
 QUALIFICATION = ROOT / "docs/january-qualification/2026-12-02"
-REV = "dadd0331f70d89ddde1cb6325a77ec411e24d975"
 MODEL = "windfor_residual"
-BASE_URL = f"https://github.com/Zitang123/Isobar/blob/{REV}/"
 ATTRIBUTION = "Contains BMRS data © Elexon Limited copyright and database right 2026."
 RIGHTS = ROOT / "docs/phase-2r/source-policy.json"
 CASE_ROLES = {
@@ -461,51 +461,7 @@ def provenance(context, decision_hashes, permit):
                 ),
             }
         )
-    public_files = (
-        ("model", "WINDFOR residual fit and calibration", "docs/phase-3/entry.json"),
-        (
-            "decision",
-            "All 101 choices and the committed policy",
-            "docs/phase-4/test-audit.json",
-        ),
-        (
-            "forecast",
-            "Predictor-only UTC and publication audit",
-            "docs/phase-4/predictor-evidence.json",
-        ),
-        (
-            "benchmark",
-            "Five-policy common-day ledger aggregate",
-            "docs/phase-4/test.json",
-        ),
-        (
-            "review",
-            "Independent reproduction of realised cashflows",
-            "docs/phase-4/independent-score.json",
-        ),
-        (
-            "validation",
-            "Frozen Phase 3 model validation results",
-            "docs/phase-3/validation.json",
-        ),
-        (
-            "rights",
-            "Private-research and aggregate rights register",
-            "docs/phase-2r/source-policy.json",
-        ),
-        ("protocol", "Qualified hour-start protocol", "docs/phase-2s/protocol.json"),
-    )
-    for identifier, title, rel in public_files:
-        sources.append(
-            {
-                "id": identifier,
-                "title": title,
-                "url": BASE_URL + rel,
-                "revision": REV,
-                "sha256": file_sha(ROOT / rel),
-                "attribution": "ISOBAR research, derived from Elexon BMRS.",
-            }
-        )
+    sources.extend(research_sources())
     return {
         **context,
         "schema": "isobar.evidence/1",

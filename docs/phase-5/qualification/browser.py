@@ -13,6 +13,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlencode
 
+from evidence_links import evidence_links
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
@@ -131,6 +132,8 @@ def main(args):
     pixels=[(1360,900),(390,844),(320,780)]
     with sync_playwright() as pw, origin(public) as url,origin(private) as local,pw.chromium.launch() as browser:
         version=browser.version
+        for mode, edition in (("public", url), ("local", local)):
+            ok("evidence_links_" + mode, evidence_links(browser, edition))
         page=browser.new_page(viewport={"width":1360,"height":900},reduced_motion="reduce",locale="en-GB")
         page.on("pageerror",lambda e:errors.append(str(e)))
         for screen in SCREENS:
@@ -334,10 +337,18 @@ def main(args):
             p=ctx.new_page()
             open_view(p,url,"overview",date=FIRST,period=trace["utc"])
             for s in SCREENS:
-                if s!="overview":section(p,s)
+                if s == "evidence":
+                    p.get_by_role("link", name="Trace the held-out result").click()
+                    p.wait_for_selector(".trace-source a")
+                elif s != "overview":
+                    section(p, s)
                 if s=="decision": hedge(p,51)
                 if s=="forecast":p.locator("#period").select_option(trace["utc"])
                 p.wait_for_timeout(2000)
+                if s == "forecast":
+                    p.get_by_role("link", name="Trace the forecast value").click()
+                    p.locator(".trace-source a").scroll_into_view_if_needed()
+                    p.wait_for_timeout(2000)
             vid=p.video
             ctx.close()
             vid.save_as(str(out/"walkthrough.webm"))

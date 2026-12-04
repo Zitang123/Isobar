@@ -8,7 +8,7 @@
     "private_inputs": [
       "verified Phase 4 predictor-only archive",
       "verified Phase 4 decision freeze",
-      "Phase 3 WINDFOR fit/calibration in verified conventional archive"
+      "Frozen conventional WINDFOR fit and calibration archive"
     ]
   },
   "public": {
@@ -24,7 +24,7 @@
     "periods": 192,
     "grid_rows": 1212,
     "individual_paths": 0,
-    "catalog_sha256": "71ab5dc7c81f46ca621f6e986bac529f6b67923215511db8cf6f6540cf3a56f6"
+    "catalog_sha256": "a7e8d0c98c22b7e1cfbe09ef07d326f804bec8fec6c86a1727149cb6f3b450e7"
   },
   "authorised": {
     "access": "local",
@@ -39,9 +39,9 @@
     "periods": 192,
     "grid_rows": 1212,
     "individual_paths": 8,
-    "catalog_sha256": "966773ca5d0c86c9684e1f1eaaabc042e14595ce0e66aacd48d69f0d785f413e"
+    "catalog_sha256": "3db7daaf6b92849097b2d28032ef78066e8cded36b547295b73dc49cfd46250d"
   },
-  "checks": {
+  "original_numerical_replay_checks": {
     "scope": "Retrospective replay only",
     "complete_tensor_sha256_replays": 4,
     "scenario_count_per_case": 1000,
@@ -65,7 +65,7 @@
       "unreferenced": "Unreferenced files in data release"
     }
   },
-  "archive_transfers": {
+  "original_archive_transfers": {
     "public": {
       "bytes": 68705,
       "sha256": "1f2183de1cde7c16b6eabc5471bd8a887f0cf9646387be8ecdeeb68a4b02b55e"
@@ -74,5 +74,76 @@
       "bytes": 125004,
       "sha256": "78226bfdb32320d3c0e86176b167c797ee13906a10ae25189cffb08ee337fc8b"
     }
+  },
+  "provenance_repair": {
+    "reviewed_phase5_revision": "79761edf67e3b0519cbd3c98e0d93fee63384067",
+    "brief_revision": "8e6a4fd4d1402ada2c36984fbc4258fa750ee8af",
+    "editions": {
+      "public": {
+        "catalogue_before": "71ab5dc7c81f46ca621f6e986bac529f6b67923215511db8cf6f6540cf3a56f6",
+        "catalogue_after": "a7e8d0c98c22b7e1cfbe09ef07d326f804bec8fec6c86a1727149cb6f3b450e7",
+        "evidence_before": "865bd01b55910044a1bd9630844e0c1735fbc176e3f958ba5ec8b662da784953",
+        "evidence_after": "a17ac24deafaae00c6e131509c7a266b71ebfae251da683d4b7122a7b8bb7331",
+        "eligible_calendar_byte_identical": true,
+        "frozen_payloads_byte_identical": [
+          "metrics.json",
+          "2025-11-01.json",
+          "2026-01-19.json",
+          "2026-03-29.json",
+          "2026-10-25.json"
+        ],
+        "benchmark_sha256": "41b0ab72b58527fd0699dc09860a45940976da604d853ff90cafec6468615e5c"
+      },
+      "local": {
+        "catalogue_before": "966773ca5d0c86c9684e1f1eaaabc042e14595ce0e66aacd48d69f0d785f413e",
+        "catalogue_after": "3db7daaf6b92849097b2d28032ef78066e8cded36b547295b73dc49cfd46250d",
+        "evidence_before": "865bd01b55910044a1bd9630844e0c1735fbc176e3f958ba5ec8b662da784953",
+        "evidence_after": "a17ac24deafaae00c6e131509c7a266b71ebfae251da683d4b7122a7b8bb7331",
+        "eligible_calendar_byte_identical": true,
+        "frozen_payloads_byte_identical": [
+          "metrics.json",
+          "2025-11-01.json",
+          "2026-01-19.json",
+          "2026-03-29.json",
+          "2026-10-25.json"
+        ],
+        "benchmark_sha256": "41b0ab72b58527fd0699dc09860a45940976da604d853ff90cafec6468615e5c"
+      }
+    },
+    "source_revision": "dadd0331f70d89ddde1cb6325a77ec411e24d975",
+    "cited_research_sha256": {
+      "model": "9d2b53b78d2d358a44afbb70a8fea78f3258e3ff204e6e2d01ce72d60dd97d87",
+      "baseline-validation": "e7344bae8d0fa919d22483139a98b63e6b6425efac500a8245462c816b7cc51f",
+      "neural-entry": "e531bb13daafadd74d76dafb62aad72fdbf323940eed9baef6261df7d2ce2bda",
+      "decision": "e8c969b35681eab2d8fceef6248ccb6f7c93b3fa9b6d93342d6e5b6a46a43290",
+      "forecast": "9cd6bea4117111d94b9cc6d947779b98e3e574a39a58203d51b7faa2a3381342",
+      "benchmark": "f30b6a322cdee1bd1a77234a59390044d48e29b334862a5fbcdebd6009381a9f",
+      "review": "c0df4f1f372996ec8aacb6e09fee3a0ec13411e2e5e1c5b7c6c3b09f5336f442",
+      "validation": "67c7976ed7f408b32bb6137a80513fa63d4cb52f7ed4e19311c55ac66d3fde34",
+      "rights": "045f09f1bd7f7c45463ce213d387f7b7591d6f2fb7c2e4fb756dd6c3fbb82b45",
+      "protocol": "c6f3b20e3b5399bafea254ac00db9ec68f3a02e55a4b68b44b8bebc5ce8e977e"
+    },
+    "duplicate_builds_byte_identical": [
+      "public data",
+      "authorised data",
+      "public HTML",
+      "public ZIP",
+      "public inventory"
+    ],
+    "local_standalone_sha256": "06f0eef030bf8ebdfc75215e0eb503e4654782bf7d33e57ecf929fab9e7a024d",
+    "public_inventory_sha256": "a96f0fc088f8491b9ca4223c3c85fb14b26082ee3932f14a2353e7a03a47917d",
+    "public_distribution": {
+      "Decision-Journal.html": {
+        "bytes": 510218,
+        "sha256": "7d144f0f936610c7b971e248e704a50ad98ef183989492141b668927035dfdbd"
+      },
+      "ISOBAR-Phase-5-static.zip": {
+        "bytes": 92105,
+        "sha256": "941886897aad45a06a054249ebfd6fbf5504abe37321545898ddd6e7a699e3a7"
+      }
+    },
+    "new_fits": 0,
+    "new_target_joins": 0,
+    "new_scoring_events": 0
   }
 }

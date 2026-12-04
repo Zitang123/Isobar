@@ -11,6 +11,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from research_sources import REV, verify_research_sources
+
 SHA = re.compile(r"^[0-9a-f]{64}$")
 STRIKES = {"50", "70", "90"}
 WEIGHTS = {"0.00", "0.10", "0.25", "0.50", "1.00"}
@@ -108,7 +110,7 @@ def verify_bundle(directory, access):
         "Index scope differs",
     )
     check(
-        re.fullmatch(r"[0-9a-f]{40}", idx["study_revision"]), "Unknown study revision"
+        idx["study_revision"] == REV, "Unknown study revision"
     )
     eligible = idx["eligible_dates"]
     check(
@@ -131,6 +133,7 @@ def verify_bundle(directory, access):
         and proofs["study_revision"] == idx["study_revision"],
         "Invalid evidence resource",
     )
+    verify_research_sources(proofs["sources"])
     for src in proofs["sources"]:
         check(
             src["url"].startswith("https://")

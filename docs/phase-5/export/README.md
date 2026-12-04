@@ -22,9 +22,33 @@ export OPENBLAS_NUM_THREADS=1 PYTHONPATH=src
   --baseline /vercel/p5/primary --frozen /vercel/p5/test \
   --predictors /vercel/p5/predictors.json --output /vercel/p5/replay-export
 python3 docs/phase-5/export/verify.py --data docs/phase-5/site/data --access public
-python3 docs/phase-5/export/verify.py --data var/private-runs/phase5/data --access local
+python3 docs/phase-5/export/verify.py --data var/private-runs/phase5/provenance-repair/data --access local
 ```
 
 The verifier checks all referenced files and rejects extras, mismatched hashes, malformed fields, nonfinite numbers, mismatched UTC calendars, incompatible conditional selections and disclosure of private paths or basis. A second numerical export in a separate process yielded byte-identical public and authorised JSON trees. An additional export of 9 July 2026 verified all 303 grid points. A request for 30 October 2025 failed the signed common calendar gate.
 
 Contains BMRS data © Elexon Limited copyright and database right 2026.
+
+### Reproduce the evidence-link repair
+
+The complete numerical exporter and the provenance-only rebuild use the same evidence and catalogue writers. The latter accepts the two pinned Phase 5 replay outputs at `79761edf67e3b0519cbd3c98e0d93fee63384067`. It verifies their resource graphs, rebuilds the evidence and compares all frozen case and benchmark bytes. Run on an authorised machine with the original local edition. The output directory contains private data.
+
+```sh
+set -e
+umask 077
+q=docs/phase-5
+repair_dir=$(mktemp -d)
+git archive 79761edf67e3b0519cbd3c98e0d93fee63384067 "$q/site/data" > "$repair_dir/before.tar"
+tar -xf "$repair_dir/before.tar" -C "$repair_dir"
+OPENBLAS_NUM_THREADS=1 python3 "$q/export/refresh_provenance.py" \
+  --public-data "$repair_dir/$q/site/data" \
+  --local-data "${ISOBAR_REVIEWED_LOCAL_DATA:-var/private-runs/phase5/data}" \
+  --output "$repair_dir/editions"
+diff -r "$q/site/data" "$repair_dir/editions/public"
+python3 "$q/export/verify.py" --data "$repair_dir/editions/public" --access public
+python3 "$q/export/verify.py" --data "$repair_dir/editions/local" --access local
+python3 "$q/package.py" offline --private-data "$repair_dir/editions/local" --output "$repair_dir/authorised.html"
+python3 "$q/package.py" package --output "$repair_dir/public-preview"
+cmp "$q/preview/inventory.json" "$repair_dir/public-preview/inventory.json"
+cmp "$q/preview/Decision-Journal.html" "$repair_dir/public-preview/Decision-Journal.html"
+```

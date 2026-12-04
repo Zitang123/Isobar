@@ -2,28 +2,28 @@
   "access": "public",
   "distribution": {
     "Decision-Journal.html": {
-      "bytes": 508856,
-      "sha256": "9cbc9e37d9bc1c61aad21c7975f8918d37f0061da4d8f1a76c74d944716c9471"
+      "bytes": 510218,
+      "sha256": "7d144f0f936610c7b971e248e704a50ad98ef183989492141b668927035dfdbd"
     },
     "ISOBAR-Phase-5-static.zip": {
-      "bytes": 91847,
-      "sha256": "3ffb84ae8c68f6e674250608cd733dfc63ff1ae388ba63a7dd6cc000ba9550a2"
+      "bytes": 92105,
+      "sha256": "941886897aad45a06a054249ebfd6fbf5504abe37321545898ddd6e7a699e3a7"
     }
   },
   "revision": "dadd0331f70d89ddde1cb6325a77ec411e24d975",
   "sha256": {
     "charts.js": "601e1046dad0152247d39e120076d43fe2a4a67c81ddc390524883c8137d77d5",
-    "data/release.json": "813e0725d33a79a89b183cc8c384ec190fe8c9bdb3b2d87bcb1cba1daa5b06df",
-    "data/v1/manifest.json": "71ab5dc7c81f46ca621f6e986bac529f6b67923215511db8cf6f6540cf3a56f6",
+    "data/release.json": "84378bcafd329a3c0f7e0750028b0fed69fc874a8093609263c170b13393598c",
+    "data/v1/manifest.json": "a7e8d0c98c22b7e1cfbe09ef07d326f804bec8fec6c86a1727149cb6f3b450e7",
     "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/days/2025-11-01.json": "b15038678f13e844fabfb547f0d3c3c50a3251b5d9e1d9fe8bda909da2f68c41",
     "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/days/2026-01-19.json": "776107db912692c33c55ba4aa5ceba1671a11a647b735a916597b05786d9902d",
     "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/days/2026-03-29.json": "34c76e09ae58bf4c292b66f4103d2c721f68b5e2722a63b4b1c798ad638fad38",
     "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/days/2026-10-25.json": "6b1157713908cbaf178e518c646a8916e82b91ba1b06f49ea4ab7438edf08550",
-    "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/evidence/865bd01b55910044a1bd9630844e0c1735fbc176e3f958ba5ec8b662da784953.json": "865bd01b55910044a1bd9630844e0c1735fbc176e3f958ba5ec8b662da784953",
-    "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/index.json": "2916809a5445252ebdf9ca7267bb17e8893375a880ae68c70787e5fc6fe266b0",
+    "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/evidence/a17ac24deafaae00c6e131509c7a266b71ebfae251da683d4b7122a7b8bb7331.json": "a17ac24deafaae00c6e131509c7a266b71ebfae251da683d4b7122a7b8bb7331",
+    "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/index.json": "a869dadbae56ef65fb9abbcbc1d84cf9d35ad58914fea44d6445f7c7bed38c5a",
     "data/v1/runs/isobar-v1-phase4-1e6fe92-holdout-01/metrics.json": "41b0ab72b58527fd0699dc09860a45940976da604d853ff90cafec6468615e5c",
-    "index.html": "4e855e164b62ae572a178895264129069e409aacc1541c1f83e12022b1d60f21",
+    "index.html": "6349297928f63f0e86f3f4eeb7261abe66f4b463b0b99f78b02f8e3273a63994",
     "journal.css": "c10b6ba723d3a382ee087431f6fa82f9d3833a2f08dc71ea135a85258f746989",
-    "journal.js": "f176b8a4a8acd7007c8e5b8cf5dfeae7e305658ac7c4c98145ae9cd1f06475d2"
+    "journal.js": "0d9247c30b118e108ac0b695d004cb3fbd2b5a78e9eb6ff13527ffa1aba7b2af"
   }
 }

@@ -1192,9 +1192,8 @@
       entry = index.dates.find((x) => x.date === S.date),
       isBench = S.trace === "benchmarks",
       isGrid = S.trace === "decision",
-      source = isBench
-        ? evidence.sources.find((x) => x.id === "benchmark")
-        : null;
+      sourceId = isBench ? "benchmark" : isGrid ? "decision" : "model",
+      source = evidence.sources.find((record) => record.id === sourceId);
     const focus = isBench
       ? "Held-out comparison"
       : isGrid
@@ -1243,7 +1242,9 @@
       ) +
       "</h3><code>SHA-256 " +
       esc(parent) +
-      '</code></div><details class="values"><summary>Manifest chain</summary>' +
+      "</code></div><p class=\"trace-source\">" +
+      safeLink(source.url, source.title) +
+      '</p><details class="values"><summary>Manifest chain</summary>' +
       specs(
         [
           ["Run", index.run_id],
