@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "date": "2025-11-01",
+  "utc": "2025-11-01T12:00:00Z",
+  "model": "windfor_residual",
+  "scenario_sha256": "57513369312bf384d81a4a88816d65aaf7c957dd3731efde73976de97d6ef592",
+  "chart": {
+    "sp": 25,
+    "quantile": 0.5,
+    "order_statistic": 500,
+    "paths": 1000,
+    "mwh": 44.315
+  },
+  "decision": {
+    "hedge_pct": 51,
+    "strike": 70,
+    "mean_gbp_day": 139296.7213861564,
+    "es_loss_gbp_day": -80826.03744001163
+  },
+  "frontier_source_sha256": "f6c8dffbe4d6593ed82c5e939f170b8c1b202c064d5e2e9d3e643033d4843615",
+  "public_case_sha256": "b15038678f13e844fabfb547f0d3c3c50a3251b5d9e1d9fe8bda909da2f68c41",
+  "fits": 0,
+  "target_joins": 0,
+  "scoring_events": 0
+}
